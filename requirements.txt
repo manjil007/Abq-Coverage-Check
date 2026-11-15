@@ -1,0 +1,17 @@
+# Install with: pip install -r requirements.txt   (tested with Python 3.12)
+
+# Downloads (scripts/download_data.py)
+requests>=2.31
+pandas>=2.0
+pyarrow>=14.0
+
+# Spatial clipping and joins
+geopandas>=1.0
+pyogrio>=0.7
+shapely>=2.0
+
+# Filtering the Ookla parquet remotely instead of downloading ~180 MB per quarter
+duckdb>=1.0
+
+# Figures and maps (boxplot tick_labels needs matplotlib 3.9+)
+matplotlib>=3.9

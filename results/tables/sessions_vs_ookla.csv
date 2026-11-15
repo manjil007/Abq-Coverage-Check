@@ -1,0 +1,5 @@
+session_id,quarter,tile_dl_mbps,tile_ul_mbps,tile_lat_ms,tile_tests,nbhd_dl_mbps,nbhd_ul_mbps,nbhd_lat_ms,nbhd_tiles,nbhd_tests,carrier,technology,download,upload,latency,dl_vs_ookla,ul_vs_ookla,lat_vs_ookla
+db018181-edab-4899-a964-d9680f3ab95f,2026Q2,642.0,20.9,33.0,1,109.8,13.1,33.0,5,35,Verizon,4G,39.946272,1.993064,511.4,0.36,0.15,15.5
+db018181-edab-4899-a964-d9680f3ab95f,2026Q1,,,,0,517.6,31.8,39.8,6,6,Verizon,4G,39.946272,1.993064,511.4,0.08,0.06,12.85
+db018181-edab-4899-a964-d9680f3ab95f,2025Q4,48.7,2.8,85.0,2,328.9,39.2,54.1,5,7,Verizon,4G,39.946272,1.993064,511.4,0.12,0.05,9.45
+db018181-edab-4899-a964-d9680f3ab95f,2025Q3,,,,0,405.0,30.8,41.3,7,14,Verizon,4G,39.946272,1.993064,511.4,0.1,0.06,12.38

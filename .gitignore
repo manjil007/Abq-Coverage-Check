@@ -1,0 +1,46 @@
+# --- Local only ---------------------------------------------------------------------
+# Old notebooks and superseded files, kept on disk but not in the repository.
+archive/
+
+# Python virtual environment. Recreate it from requirements.txt (see README).
+venv/
+.venv/
+
+# Exact package versions from one machine; not needed (requirements.txt is enough).
+requirements-lock.txt
+
+# --- Credentials --------------------------------------------------------------------
+# FCC API token. Copy .env.example to .env and fill it in; never commit .env.
+.env
+secrets.py
+
+# --- Data ---------------------------------------------------------------------------
+# Downloaded and derived data (about 1 GB). Rebuild it with scripts/download_data.py.
+# MANIFEST.json (URL, size and SHA-256 of every download) is kept, so the exact data
+# version we analysed is on record. Git cannot re-include a file inside an ignored
+# folder, so the folders are ignored by their contents instead.
+/data/*
+!/data/raw/
+/data/raw/*
+!/data/raw/MANIFEST.json
+*.part
+
+# Raw CellWatch exports hold the submitter's name, email and phone number.
+# scripts/cellwatch_json_to_csv.py drops those fields; the CSV it writes is committed.
+measurements/raw/
+*cellwatch*.json
+
+# --- Python, notebooks, LaTeX, macOS ------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.fdb_latexmk
+report/*.fls
+report/*.log
+report/*.out
+report/*.synctex.gz
+report/*.toc
+.DS_Store

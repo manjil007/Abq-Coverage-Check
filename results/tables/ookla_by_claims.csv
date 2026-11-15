@@ -1,0 +1,4 @@
+band,block_groups,median_dl_mbps,median_lat_ms,total_tests
+under 1,4,117.4,38.3,17.0
+1 to 2,13,191.6,34.8,390.0
+2 to 3,258,275.0,34.0,1791.0

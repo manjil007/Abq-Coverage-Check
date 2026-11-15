@@ -1,0 +1,10 @@
+carrier,tier,hex_in_bbox,km2_in_city,in_vehicle_pct,pct_of_city
+AT&T,4G LTE 5/1,16342,470.1,83.4,96.1
+T-Mobile,4G LTE 5/1,16687,489.2,72.2,100.0
+Verizon,4G LTE 5/1,16790,489.2,67.0,100.0
+AT&T,5G-NR 7/1,12169,416.9,54.0,85.2
+T-Mobile,5G-NR 7/1,16189,488.6,58.3,99.8
+Verizon,5G-NR 7/1,12616,484.3,38.3,99.0
+AT&T,5G-NR 35/3,7053,244.5,56.6,50.0
+T-Mobile,5G-NR 35/3,13650,458.9,40.5,93.8
+Verizon,5G-NR 35/3,10823,454.3,25.1,92.8

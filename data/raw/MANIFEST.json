@@ -1,0 +1,417 @@
+{
+  "interim/ookla/ookla_mobile_abq_2025Q3.parquet": {
+    "bytes": 91766,
+    "recorded_utc": "2026-09-17T21:58:40+00:00",
+    "rows": 1021,
+    "url": "https://ookla-open-data.s3.amazonaws.com/parquet/performance/type=mobile/year=2025/quarter=3/2025-07-01_performance_mobile_tiles.parquet"
+  },
+  "interim/ookla/ookla_mobile_abq_2025Q4.parquet": {
+    "bytes": 86355,
+    "recorded_utc": "2026-09-17T21:58:31+00:00",
+    "rows": 952,
+    "url": "https://ookla-open-data.s3.amazonaws.com/parquet/performance/type=mobile/year=2025/quarter=4/2025-10-01_performance_mobile_tiles.parquet"
+  },
+  "interim/ookla/ookla_mobile_abq_2026Q1.parquet": {
+    "bytes": 85941,
+    "recorded_utc": "2026-09-17T21:58:24+00:00",
+    "rows": 943,
+    "url": "https://ookla-open-data.s3.amazonaws.com/parquet/performance/type=mobile/year=2026/quarter=1/2026-01-01_performance_mobile_tiles.parquet"
+  },
+  "interim/ookla/ookla_mobile_abq_2026Q2.parquet": {
+    "bytes": 85338,
+    "recorded_utc": "2026-09-17T21:58:11+00:00",
+    "rows": 926,
+    "url": "https://ookla-open-data.s3.amazonaws.com/parquet/performance/type=mobile/year=2026/quarter=2/2026-04-01_performance_mobile_tiles.parquet"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_130077_4GLTE_mobile_broadband_h3_D25_15sep2026.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bdc_record": {
+      "category": "Provider",
+      "file_id": 1794311,
+      "file_name": "bdc_35_130077_4GLTE_mobile_broadband_h3_D25_15sep2026",
+      "file_type": "gis",
+      "provider_id": "130077",
+      "provider_name": "AT&T Inc.",
+      "record_count": "1851612",
+      "speed_tier": null,
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "subcategory": "Hexagon Coverage",
+      "technology_code": "400",
+      "technology_code_desc": "4G LTE",
+      "technology_type": "Mobile Broadband"
+    },
+    "bytes": 119629146,
+    "recorded_utc": "2026-09-17T22:10:05+00:00",
+    "sha256": "d126b213b6799284b9f068db280c77d2a0b31dfbe6c3555dfef696d1649a5753",
+    "url": "file_id=1794311"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_130077_4GLTE_mobile_broadband_h3_D25_23jun2026.shp.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bytes": 119629146,
+    "file_id": 1794311,
+    "provider": "AT&T Inc.",
+    "record_count": "1851612",
+    "recorded_utc": "2026-09-17T21:46:32+00:00",
+    "sha256": "d126b213b6799284b9f068db280c77d2a0b31dfbe6c3555dfef696d1649a5753",
+    "speed_tier": null,
+    "subcategory": "Hexagon Coverage",
+    "technology": "4G LTE"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_130077_5GNR_35_3_mobile_broadband_h3_D25_15sep2026.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bdc_record": {
+      "category": "Provider",
+      "file_id": 1794827,
+      "file_name": "bdc_35_130077_5GNR_35_3_mobile_broadband_h3_D25_15sep2026",
+      "file_type": "gis",
+      "provider_id": "130077",
+      "provider_name": "AT&T Inc.",
+      "record_count": "610207",
+      "speed_tier": "35/3",
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "subcategory": "Hexagon Coverage",
+      "technology_code": "500",
+      "technology_code_desc": "5G-NR",
+      "technology_type": "Mobile Broadband"
+    },
+    "bytes": 41922053,
+    "recorded_utc": "2026-09-17T22:10:05+00:00",
+    "sha256": "cd24af1aaf796ba30c5c22f7d1100d2e70e028390ca24e1451c296356e229b75",
+    "url": "file_id=1794827"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_130077_5GNR_35_3_mobile_broadband_h3_D25_23jun2026.shp.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bytes": 41922053,
+    "file_id": 1794827,
+    "provider": "AT&T Inc.",
+    "record_count": "610207",
+    "recorded_utc": "2026-09-17T21:46:47+00:00",
+    "sha256": "cd24af1aaf796ba30c5c22f7d1100d2e70e028390ca24e1451c296356e229b75",
+    "speed_tier": "35/3",
+    "subcategory": "Hexagon Coverage",
+    "technology": "5G-NR"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_130077_5GNR_7_1_mobile_broadband_h3_D25_15sep2026.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bdc_record": {
+      "category": "Provider",
+      "file_id": 1794635,
+      "file_name": "bdc_35_130077_5GNR_7_1_mobile_broadband_h3_D25_15sep2026",
+      "file_type": "gis",
+      "provider_id": "130077",
+      "provider_name": "AT&T Inc.",
+      "record_count": "856517",
+      "speed_tier": "7/1",
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "subcategory": "Hexagon Coverage",
+      "technology_code": "500",
+      "technology_code_desc": "5G-NR",
+      "technology_type": "Mobile Broadband"
+    },
+    "bytes": 56951551,
+    "recorded_utc": "2026-09-17T22:10:05+00:00",
+    "sha256": "f5af35cef57cf8bb80a5fb28d7e3d98f23641ac6857b09c889499c4dfc1485b2",
+    "url": "file_id=1794635"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_130077_5GNR_7_1_mobile_broadband_h3_D25_23jun2026.shp.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bytes": 56951551,
+    "file_id": 1794635,
+    "provider": "AT&T Inc.",
+    "record_count": "856517",
+    "recorded_utc": "2026-09-17T21:46:39+00:00",
+    "sha256": "f5af35cef57cf8bb80a5fb28d7e3d98f23641ac6857b09c889499c4dfc1485b2",
+    "speed_tier": "7/1",
+    "subcategory": "Hexagon Coverage",
+    "technology": "5G-NR"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_130403_4GLTE_mobile_broadband_h3_D25_04may2026.shp.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bytes": 95886170,
+    "file_id": 1794385,
+    "provider": "T-Mobile USA, Inc.",
+    "record_count": "1473383",
+    "recorded_utc": "2026-09-17T21:46:04+00:00",
+    "sha256": "65b9b1cdbe10f8652e330660c50e8ae6230ba4c1f046cf1b3aa1504f1fc12d0a",
+    "speed_tier": null,
+    "subcategory": "Hexagon Coverage",
+    "technology": "4G LTE"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_130403_4GLTE_mobile_broadband_h3_D25_15sep2026.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bdc_record": {
+      "category": "Provider",
+      "file_id": 1794385,
+      "file_name": "bdc_35_130403_4GLTE_mobile_broadband_h3_D25_15sep2026",
+      "file_type": "gis",
+      "provider_id": "130403",
+      "provider_name": "T-Mobile USA, Inc.",
+      "record_count": "1473383",
+      "speed_tier": null,
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "subcategory": "Hexagon Coverage",
+      "technology_code": "400",
+      "technology_code_desc": "4G LTE",
+      "technology_type": "Mobile Broadband"
+    },
+    "bytes": 95886170,
+    "recorded_utc": "2026-09-17T22:10:05+00:00",
+    "sha256": "65b9b1cdbe10f8652e330660c50e8ae6230ba4c1f046cf1b3aa1504f1fc12d0a",
+    "url": "file_id=1794385"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_130403_5GNR_35_3_mobile_broadband_h3_D25_04may2026.shp.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bytes": 54353285,
+    "file_id": 1794862,
+    "provider": "T-Mobile USA, Inc.",
+    "record_count": "816293",
+    "recorded_utc": "2026-09-17T21:46:22+00:00",
+    "sha256": "78f2dfe5817a0188b6e4f39cfdd989ed57764f404b43ff2d7f028a24c74166ab",
+    "speed_tier": "35/3",
+    "subcategory": "Hexagon Coverage",
+    "technology": "5G-NR"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_130403_5GNR_35_3_mobile_broadband_h3_D25_15sep2026.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bdc_record": {
+      "category": "Provider",
+      "file_id": 1794862,
+      "file_name": "bdc_35_130403_5GNR_35_3_mobile_broadband_h3_D25_15sep2026",
+      "file_type": "gis",
+      "provider_id": "130403",
+      "provider_name": "T-Mobile USA, Inc.",
+      "record_count": "816293",
+      "speed_tier": "35/3",
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "subcategory": "Hexagon Coverage",
+      "technology_code": "500",
+      "technology_code_desc": "5G-NR",
+      "technology_type": "Mobile Broadband"
+    },
+    "bytes": 54353285,
+    "recorded_utc": "2026-09-17T22:10:05+00:00",
+    "sha256": "78f2dfe5817a0188b6e4f39cfdd989ed57764f404b43ff2d7f028a24c74166ab",
+    "url": "file_id=1794862"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_130403_5GNR_7_1_mobile_broadband_h3_D25_04may2026.shp.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bytes": 80058287,
+    "file_id": 1794692,
+    "provider": "T-Mobile USA, Inc.",
+    "record_count": "1221243",
+    "recorded_utc": "2026-09-17T21:46:15+00:00",
+    "sha256": "96579e1af59f510d500fef10d9502c4a82f8ed38e8a385fe0623bcc06893b12c",
+    "speed_tier": "7/1",
+    "subcategory": "Hexagon Coverage",
+    "technology": "5G-NR"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_130403_5GNR_7_1_mobile_broadband_h3_D25_15sep2026.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bdc_record": {
+      "category": "Provider",
+      "file_id": 1794692,
+      "file_name": "bdc_35_130403_5GNR_7_1_mobile_broadband_h3_D25_15sep2026",
+      "file_type": "gis",
+      "provider_id": "130403",
+      "provider_name": "T-Mobile USA, Inc.",
+      "record_count": "1221243",
+      "speed_tier": "7/1",
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "subcategory": "Hexagon Coverage",
+      "technology_code": "500",
+      "technology_code_desc": "5G-NR",
+      "technology_type": "Mobile Broadband"
+    },
+    "bytes": 80058287,
+    "recorded_utc": "2026-09-17T22:10:05+00:00",
+    "sha256": "96579e1af59f510d500fef10d9502c4a82f8ed38e8a385fe0623bcc06893b12c",
+    "url": "file_id=1794692"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_131425_4GLTE_mobile_broadband_h3_D25_04aug2026.shp.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bytes": 106712888,
+    "file_id": 1794531,
+    "provider": "Verizon Communications Inc.",
+    "record_count": "1654682",
+    "recorded_utc": "2026-09-17T21:45:43+00:00",
+    "sha256": "9954926d343fc824e9211f966ad6ad1ec8a8533a36beff9df085cd9be285674f",
+    "speed_tier": null,
+    "subcategory": "Hexagon Coverage",
+    "technology": "4G LTE"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_131425_4GLTE_mobile_broadband_h3_D25_15sep2026.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bdc_record": {
+      "category": "Provider",
+      "file_id": 1794531,
+      "file_name": "bdc_35_131425_4GLTE_mobile_broadband_h3_D25_15sep2026",
+      "file_type": "gis",
+      "provider_id": "131425",
+      "provider_name": "Verizon Communications Inc.",
+      "record_count": "1654682",
+      "speed_tier": null,
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "subcategory": "Hexagon Coverage",
+      "technology_code": "400",
+      "technology_code_desc": "4G LTE",
+      "technology_type": "Mobile Broadband"
+    },
+    "bytes": 106712888,
+    "recorded_utc": "2026-09-17T22:09:29+00:00",
+    "sha256": "9954926d343fc824e9211f966ad6ad1ec8a8533a36beff9df085cd9be285674f",
+    "url": "file_id=1794531"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_131425_5GNR_35_3_mobile_broadband_h3_D25_04aug2026.shp.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bytes": 15302303,
+    "file_id": 1794919,
+    "provider": "Verizon Communications Inc.",
+    "record_count": "231544",
+    "recorded_utc": "2026-09-17T21:45:53+00:00",
+    "sha256": "95dfbe8abdf73e9f60e19ee6f6ee7df5947a19840fa4345dc71db7092727396d",
+    "speed_tier": "35/3",
+    "subcategory": "Hexagon Coverage",
+    "technology": "5G-NR"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_131425_5GNR_35_3_mobile_broadband_h3_D25_15sep2026.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bdc_record": {
+      "category": "Provider",
+      "file_id": 1794919,
+      "file_name": "bdc_35_131425_5GNR_35_3_mobile_broadband_h3_D25_15sep2026",
+      "file_type": "gis",
+      "provider_id": "131425",
+      "provider_name": "Verizon Communications Inc.",
+      "record_count": "231544",
+      "speed_tier": "35/3",
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "subcategory": "Hexagon Coverage",
+      "technology_code": "500",
+      "technology_code_desc": "5G-NR",
+      "technology_type": "Mobile Broadband"
+    },
+    "bytes": 15302303,
+    "recorded_utc": "2026-09-17T22:10:05+00:00",
+    "sha256": "95dfbe8abdf73e9f60e19ee6f6ee7df5947a19840fa4345dc71db7092727396d",
+    "url": "file_id=1794919"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_131425_5GNR_7_1_mobile_broadband_h3_D25_04aug2026.shp.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bytes": 24684441,
+    "file_id": 1794730,
+    "provider": "Verizon Communications Inc.",
+    "record_count": "375421",
+    "recorded_utc": "2026-09-17T21:45:51+00:00",
+    "sha256": "0f54846b51213286167afbd8a04afc187bedb9fe0df1da806b625c08d67eb368",
+    "speed_tier": "7/1",
+    "subcategory": "Hexagon Coverage",
+    "technology": "5G-NR"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_131425_5GNR_7_1_mobile_broadband_h3_D25_15sep2026.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bdc_record": {
+      "category": "Provider",
+      "file_id": 1794730,
+      "file_name": "bdc_35_131425_5GNR_7_1_mobile_broadband_h3_D25_15sep2026",
+      "file_type": "gis",
+      "provider_id": "131425",
+      "provider_name": "Verizon Communications Inc.",
+      "record_count": "375421",
+      "speed_tier": "7/1",
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "subcategory": "Hexagon Coverage",
+      "technology_code": "500",
+      "technology_code_desc": "5G-NR",
+      "technology_type": "Mobile Broadband"
+    },
+    "bytes": 24684441,
+    "recorded_utc": "2026-09-17T22:10:05+00:00",
+    "sha256": "0f54846b51213286167afbd8a04afc187bedb9fe0df1da806b625c08d67eb368",
+    "url": "file_id=1794730"
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_mobile_broadband_summary_by_geography_place_D25_15sep2026.csv.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bytes": 51713,
+    "file_id": 1800209,
+    "provider": null,
+    "record_count": "1753",
+    "recorded_utc": "2026-09-17T21:46:47+00:00",
+    "sha256": "95d1c7a5430257ff8590077511011e9c54435602f27df2cc2732a845df02c408",
+    "speed_tier": null,
+    "subcategory": "Summary by Geography Type - Census Place",
+    "technology": null
+  },
+  "raw/fcc_bdc/2025-12-31/bdc_35_mobile_broadband_summary_by_geography_place_D25_15sep2026.zip": {
+    "bdc_as_of": "2025-12-31",
+    "bdc_record": {
+      "category": "Summary",
+      "file_id": 1800209,
+      "file_name": "bdc_35_mobile_broadband_summary_by_geography_place_D25_15sep2026",
+      "file_type": "csv",
+      "provider_id": null,
+      "provider_name": null,
+      "record_count": "1753",
+      "speed_tier": null,
+      "state_fips": "35",
+      "state_name": "New Mexico",
+      "subcategory": "Summary by Geography Type - Census Place",
+      "technology_code": null,
+      "technology_code_desc": null,
+      "technology_type": "Mobile Broadband"
+    },
+    "bytes": 51713,
+    "recorded_utc": "2026-09-17T22:10:05+00:00",
+    "sha256": "95d1c7a5430257ff8590077511011e9c54435602f27df2cc2732a845df02c408",
+    "url": "file_id=1800209"
+  },
+  "raw/geo/cb_2024_35_bg_500k.zip": {
+    "bytes": 1060440,
+    "recorded_utc": "2026-09-17T21:54:50+00:00",
+    "sha256": "01cb1aa044f6e13a1c2ec455e172a576e90449386e043c30037077a857dab7f0",
+    "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_35_bg_500k.zip"
+  },
+  "raw/geo/cb_2024_35_cousub_500k.zip": {
+    "bytes": 443480,
+    "recorded_utc": "2026-09-17T21:54:51+00:00",
+    "sha256": "7b97dd820ae6fad2fce48d4fbbe50399a8b8e4cb00eae1c2424f24c65d350433",
+    "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_35_cousub_500k.zip"
+  },
+  "raw/geo/cb_2024_35_place_500k.zip": {
+    "bytes": 346973,
+    "recorded_utc": "2026-09-17T21:54:44+00:00",
+    "sha256": "9e3140246d28ca53e0292203b0ba5c9ff877d21ed160cf22415e6e5a1c00a37d",
+    "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_35_place_500k.zip"
+  },
+  "raw/geo/cb_2024_35_tract_500k.zip": {
+    "bytes": 663229,
+    "recorded_utc": "2026-09-17T21:54:47+00:00",
+    "sha256": "2f28be4c13191365a15935d35a9ecd7f5c04e418d3065639227598cffad92696",
+    "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_35_tract_500k.zip"
+  },
+  "raw/geo/cb_2024_us_county_500k.zip": {
+    "bytes": 11626066,
+    "recorded_utc": "2026-09-17T21:54:53+00:00",
+    "sha256": "da4051717caec55c75e3748c3608c2a3dbde8d1ff401bbaf4f952e3c3fb63ef1",
+    "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip"
+  },
+  "raw/geo/tl_2024_35001_roads.zip": {
+    "bytes": 2851743,
+    "recorded_utc": "2026-09-17T21:54:55+00:00",
+    "sha256": "55f7df8ebd3939cd4360977107b1b3795a2857c77ad5d85aa2598bba207d37a0",
+    "url": "https://www2.census.gov/geo/tiger/TIGER2024/ROADS/tl_2024_35001_roads.zip"
+  },
+  "raw/hifld/abq_cell_towers.geojson": {
+    "recorded_utc": "2026-09-17T22:10:14+00:00",
+    "rows": 21,
+    "url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Cellular_Towers_in_the_United_States/FeatureServer/0/query"
+  }
+}

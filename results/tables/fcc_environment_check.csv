@@ -1,0 +1,19 @@
+carrier,tier,environmnt,hexagons,mean_signal_dBm,mean_km_from_centre
+AT&T,4G LTE 5/1,0,2714,-117.5,23.0
+AT&T,4G LTE 5/1,1,13628,-97.5,16.2
+AT&T,5G-NR 35/3,0,3062,-117.6,19.1
+AT&T,5G-NR 35/3,1,3991,-100.8,13.9
+AT&T,5G-NR 7/1,0,5595,-118.2,19.1
+AT&T,5G-NR 7/1,1,6574,-103.0,13.3
+T-Mobile,4G LTE 5/1,0,4633,-100.9,21.3
+T-Mobile,4G LTE 5/1,1,12054,-83.1,15.7
+T-Mobile,5G-NR 35/3,0,8125,-89.1,18.1
+T-Mobile,5G-NR 35/3,1,5525,-73.9,13.1
+T-Mobile,5G-NR 7/1,0,6758,-94.6,20.1
+T-Mobile,5G-NR 7/1,1,9431,-79.0,14.8
+Verizon,4G LTE 5/1,0,5537,-102.6,21.9
+Verizon,4G LTE 5/1,1,11253,-82.6,15.1
+Verizon,5G-NR 35/3,0,8111,-91.1,15.4
+Verizon,5G-NR 35/3,1,2712,-74.3,10.8
+Verizon,5G-NR 7/1,0,7779,-95.1,17.0
+Verizon,5G-NR 7/1,1,4837,-78.8,12.0

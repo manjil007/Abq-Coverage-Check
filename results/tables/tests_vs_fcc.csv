@@ -1,0 +1,7 @@
+session_id,carrier,test,technology,value,unit,tier,environmnt,minsignal,claimed_mbps,margin_mbps,ratio,speed_ok,tech_ok,meets_claim,h3_res9_id,lat,lon
+db018181-edab-4899-a964-d9680f3ab95f,Verizon,download,4G,39.946272,Mbps,4G LTE 5/1,1,-90,5.0,34.946272,7.99,True,True,True,8948d886ba3ffff,35.191808,-106.675666
+db018181-edab-4899-a964-d9680f3ab95f,Verizon,download,4G,39.946272,Mbps,5G-NR 7/1,1,-90,7.0,32.946272,5.71,True,False,False,8948d886ba3ffff,35.191808,-106.675666
+db018181-edab-4899-a964-d9680f3ab95f,Verizon,download,4G,39.946272,Mbps,5G-NR 35/3,0,-90,35.0,4.9462720000000004,1.14,True,False,False,8948d886ba3ffff,35.191808,-106.675666
+db018181-edab-4899-a964-d9680f3ab95f,Verizon,upload,4G,1.993064,Mbps,4G LTE 5/1,1,-90,1.0,0.993064,1.99,True,True,True,8948d886ba3ffff,35.191808,-106.675666
+db018181-edab-4899-a964-d9680f3ab95f,Verizon,upload,4G,1.993064,Mbps,5G-NR 7/1,1,-90,1.0,0.993064,1.99,True,False,False,8948d886ba3ffff,35.191808,-106.675666
+db018181-edab-4899-a964-d9680f3ab95f,Verizon,upload,4G,1.993064,Mbps,5G-NR 35/3,0,-90,3.0,-1.006936,0.66,False,False,False,8948d886ba3ffff,35.191808,-106.675666

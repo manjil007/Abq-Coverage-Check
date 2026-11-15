@@ -1,0 +1,4 @@
+session_id,carrier,tier,environmnt,measured_tech,dl_mbps,dl_claim,dl_margin,ul_mbps,ul_claim,ul_margin,latency_ms,meets_claim,h3_res9_id
+db018181-edab-4899-a964-d9680f3ab95f,Verizon,4G LTE 5/1,1,4G,39.946272,5.0,34.946272,1.993064,1.0,0.993064,511.4,True,8948d886ba3ffff
+db018181-edab-4899-a964-d9680f3ab95f,Verizon,5G-NR 7/1,1,4G,39.946272,7.0,32.946272,1.993064,1.0,0.993064,511.4,False,8948d886ba3ffff
+db018181-edab-4899-a964-d9680f3ab95f,Verizon,5G-NR 35/3,0,4G,39.946272,35.0,4.9462720000000004,1.993064,3.0,-1.006936,511.4,False,8948d886ba3ffff

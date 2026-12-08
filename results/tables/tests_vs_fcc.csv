@@ -1,7 +1,1021 @@
-session_id,carrier,test,technology,value,unit,tier,environmnt,minsignal,claimed_mbps,margin_mbps,ratio,speed_ok,tech_ok,meets_claim,h3_res9_id,lat,lon
-db018181-edab-4899-a964-d9680f3ab95f,Verizon,download,4G,39.946272,Mbps,4G LTE 5/1,1,-90,5.0,34.946272,7.99,True,True,True,8948d886ba3ffff,35.191808,-106.675666
-db018181-edab-4899-a964-d9680f3ab95f,Verizon,download,4G,39.946272,Mbps,5G-NR 7/1,1,-90,7.0,32.946272,5.71,True,False,False,8948d886ba3ffff,35.191808,-106.675666
-db018181-edab-4899-a964-d9680f3ab95f,Verizon,download,4G,39.946272,Mbps,5G-NR 35/3,0,-90,35.0,4.9462720000000004,1.14,True,False,False,8948d886ba3ffff,35.191808,-106.675666
-db018181-edab-4899-a964-d9680f3ab95f,Verizon,upload,4G,1.993064,Mbps,4G LTE 5/1,1,-90,1.0,0.993064,1.99,True,True,True,8948d886ba3ffff,35.191808,-106.675666
-db018181-edab-4899-a964-d9680f3ab95f,Verizon,upload,4G,1.993064,Mbps,5G-NR 7/1,1,-90,1.0,0.993064,1.99,True,False,False,8948d886ba3ffff,35.191808,-106.675666
-db018181-edab-4899-a964-d9680f3ab95f,Verizon,upload,4G,1.993064,Mbps,5G-NR 35/3,0,-90,3.0,-1.006936,0.66,False,False,False,8948d886ba3ffff,35.191808,-106.675666
+site,local_time,carrier,test,technology,value,unit,tier,environmnt,minsignal,claimed_mbps,margin_mbps,ratio,speed_ok,tech_ok,meets_claim,h3_res9_id,lat,lon,session_id
+1,2026-11-06 16:17:24-07:00,T-Mobile,download,5G,20.627,Mbps,4G LTE 5/1,1,-90,5.0,15.627,4.13,True,True,True,8948d886ba3ffff,35.19179,-106.67568,f948273f-61e9-4971-a4d9-ceda7466f021
+1,2026-11-06 16:17:24-07:00,T-Mobile,download,5G,20.627,Mbps,5G-NR 7/1,1,-80,7.0,13.627,2.95,True,True,True,8948d886ba3ffff,35.19179,-106.67568,f948273f-61e9-4971-a4d9-ceda7466f021
+1,2026-11-06 16:17:24-07:00,T-Mobile,download,5G,20.627,Mbps,5G-NR 35/3,0,-80,35.0,-14.373,0.59,False,True,False,8948d886ba3ffff,35.19179,-106.67568,f948273f-61e9-4971-a4d9-ceda7466f021
+1,2026-11-06 16:17:24-07:00,T-Mobile,upload,5G,0.841,Mbps,4G LTE 5/1,1,-90,1.0,-0.159,0.84,False,True,False,8948d886ba3ffff,35.19179,-106.67568,f948273f-61e9-4971-a4d9-ceda7466f021
+1,2026-11-06 16:17:24-07:00,T-Mobile,upload,5G,0.841,Mbps,5G-NR 7/1,1,-80,1.0,-0.159,0.84,False,True,False,8948d886ba3ffff,35.19179,-106.67568,f948273f-61e9-4971-a4d9-ceda7466f021
+1,2026-11-06 16:17:24-07:00,T-Mobile,upload,5G,0.841,Mbps,5G-NR 35/3,0,-80,3.0,-2.159,0.28,False,True,False,8948d886ba3ffff,35.19179,-106.67568,f948273f-61e9-4971-a4d9-ceda7466f021
+1,2026-11-06 16:18:23-07:00,AT&T,download,4G,5.471,Mbps,4G LTE 5/1,1,-90,5.0,0.471,1.09,True,True,True,8948d886ba3ffff,35.19179,-106.67568,f13b01a1-581f-4354-8eed-a059fd474a2e
+1,2026-11-06 16:18:23-07:00,AT&T,download,4G,5.471,Mbps,5G-NR 7/1,0,-120,7.0,-1.529,0.78,False,False,False,8948d886ba3ffff,35.19179,-106.67568,f13b01a1-581f-4354-8eed-a059fd474a2e
+1,2026-11-06 16:18:23-07:00,AT&T,download,4G,5.471,Mbps,5G-NR 35/3,0,-120,35.0,-29.529,0.16,False,False,False,8948d886ba3ffff,35.19179,-106.67568,f13b01a1-581f-4354-8eed-a059fd474a2e
+1,2026-11-06 16:18:23-07:00,AT&T,upload,4G,2.376,Mbps,4G LTE 5/1,1,-90,1.0,1.376,2.38,True,True,True,8948d886ba3ffff,35.19179,-106.67568,f13b01a1-581f-4354-8eed-a059fd474a2e
+1,2026-11-06 16:18:23-07:00,AT&T,upload,4G,2.376,Mbps,5G-NR 7/1,0,-120,1.0,1.376,2.38,True,False,False,8948d886ba3ffff,35.19179,-106.67568,f13b01a1-581f-4354-8eed-a059fd474a2e
+1,2026-11-06 16:18:23-07:00,AT&T,upload,4G,2.376,Mbps,5G-NR 35/3,0,-120,3.0,-0.624,0.79,False,False,False,8948d886ba3ffff,35.19179,-106.67568,f13b01a1-581f-4354-8eed-a059fd474a2e
+1,2026-11-06 16:18:53-07:00,Verizon,download,4G,37.963,Mbps,4G LTE 5/1,1,-90,5.0,32.963,7.59,True,True,True,8948d886ba3ffff,35.19179,-106.67568,s01-r02-verizon
+1,2026-11-06 16:18:53-07:00,Verizon,download,4G,37.963,Mbps,5G-NR 7/1,1,-90,7.0,30.963,5.42,True,False,False,8948d886ba3ffff,35.19179,-106.67568,s01-r02-verizon
+1,2026-11-06 16:18:53-07:00,Verizon,download,4G,37.963,Mbps,5G-NR 35/3,0,-90,35.0,2.963,1.08,True,False,False,8948d886ba3ffff,35.19179,-106.67568,s01-r02-verizon
+1,2026-11-06 16:18:53-07:00,Verizon,upload,4G,1.94,Mbps,4G LTE 5/1,1,-90,1.0,0.94,1.94,True,True,True,8948d886ba3ffff,35.19179,-106.67568,s01-r02-verizon
+1,2026-11-06 16:18:53-07:00,Verizon,upload,4G,1.94,Mbps,5G-NR 7/1,1,-90,1.0,0.94,1.94,True,False,False,8948d886ba3ffff,35.19179,-106.67568,s01-r02-verizon
+1,2026-11-06 16:18:53-07:00,Verizon,upload,4G,1.94,Mbps,5G-NR 35/3,0,-90,3.0,-1.06,0.65,False,False,False,8948d886ba3ffff,35.19179,-106.67568,s01-r02-verizon
+1,2026-11-24 06:30:00-07:00,Verizon,download,4G,44.129,Mbps,4G LTE 5/1,1,-90,5.0,39.129,8.83,True,True,True,8948d886ba3ffff,35.191817,-106.675656,s01-morning-verizon
+1,2026-11-24 06:30:00-07:00,Verizon,download,4G,44.129,Mbps,5G-NR 7/1,1,-90,7.0,37.129,6.3,True,False,False,8948d886ba3ffff,35.191817,-106.675656,s01-morning-verizon
+1,2026-11-24 06:30:00-07:00,Verizon,download,4G,44.129,Mbps,5G-NR 35/3,0,-90,35.0,9.129,1.26,True,False,False,8948d886ba3ffff,35.191817,-106.675656,s01-morning-verizon
+1,2026-11-24 06:30:00-07:00,Verizon,upload,4G,2.236,Mbps,4G LTE 5/1,1,-90,1.0,1.236,2.24,True,True,True,8948d886ba3ffff,35.191817,-106.675656,s01-morning-verizon
+1,2026-11-24 06:30:00-07:00,Verizon,upload,4G,2.236,Mbps,5G-NR 7/1,1,-90,1.0,1.236,2.24,True,False,False,8948d886ba3ffff,35.191817,-106.675656,s01-morning-verizon
+1,2026-11-24 06:30:00-07:00,Verizon,upload,4G,2.236,Mbps,5G-NR 35/3,0,-90,3.0,-0.764,0.75,False,False,False,8948d886ba3ffff,35.191817,-106.675656,s01-morning-verizon
+1,2026-11-24 06:30:30-07:00,T-Mobile,download,5G,22.787,Mbps,4G LTE 5/1,1,-90,5.0,17.787,4.56,True,True,True,8948d886ba3ffff,35.191817,-106.675656,s01-morning-tmobile
+1,2026-11-24 06:30:30-07:00,T-Mobile,download,5G,22.787,Mbps,5G-NR 7/1,1,-80,7.0,15.787,3.26,True,True,True,8948d886ba3ffff,35.191817,-106.675656,s01-morning-tmobile
+1,2026-11-24 06:30:30-07:00,T-Mobile,download,5G,22.787,Mbps,5G-NR 35/3,0,-80,35.0,-12.213,0.65,False,True,False,8948d886ba3ffff,35.191817,-106.675656,s01-morning-tmobile
+1,2026-11-24 06:30:30-07:00,T-Mobile,upload,5G,0.943,Mbps,4G LTE 5/1,1,-90,1.0,-0.057,0.94,False,True,False,8948d886ba3ffff,35.191817,-106.675656,s01-morning-tmobile
+1,2026-11-24 06:30:30-07:00,T-Mobile,upload,5G,0.943,Mbps,5G-NR 7/1,1,-80,1.0,-0.057,0.94,False,True,False,8948d886ba3ffff,35.191817,-106.675656,s01-morning-tmobile
+1,2026-11-24 06:30:30-07:00,T-Mobile,upload,5G,0.943,Mbps,5G-NR 35/3,0,-80,3.0,-2.057,0.31,False,True,False,8948d886ba3ffff,35.191817,-106.675656,s01-morning-tmobile
+1,2026-11-24 06:31:00-07:00,AT&T,download,4G,6.045,Mbps,4G LTE 5/1,1,-90,5.0,1.045,1.21,True,True,True,8948d886ba3ffff,35.191817,-106.675656,s01-morning-att
+1,2026-11-24 06:31:00-07:00,AT&T,download,4G,6.045,Mbps,5G-NR 7/1,0,-120,7.0,-0.955,0.86,False,False,False,8948d886ba3ffff,35.191817,-106.675656,s01-morning-att
+1,2026-11-24 06:31:00-07:00,AT&T,download,4G,6.045,Mbps,5G-NR 35/3,0,-120,35.0,-28.955,0.17,False,False,False,8948d886ba3ffff,35.191817,-106.675656,s01-morning-att
+1,2026-11-24 06:31:00-07:00,AT&T,upload,4G,2.666,Mbps,4G LTE 5/1,1,-90,1.0,1.666,2.67,True,True,True,8948d886ba3ffff,35.191817,-106.675656,s01-morning-att
+1,2026-11-24 06:31:00-07:00,AT&T,upload,4G,2.666,Mbps,5G-NR 7/1,0,-120,1.0,1.666,2.67,True,False,False,8948d886ba3ffff,35.191817,-106.675656,s01-morning-att
+1,2026-11-24 06:31:00-07:00,AT&T,upload,4G,2.666,Mbps,5G-NR 35/3,0,-120,3.0,-0.334,0.89,False,False,False,8948d886ba3ffff,35.191817,-106.675656,s01-morning-att
+1,2026-11-24 11:00:00-07:00,Verizon,download,4G,38.846,Mbps,4G LTE 5/1,1,-90,5.0,33.846,7.77,True,True,True,8948d886ba3ffff,35.191792,-106.675654,s01-day-verizon
+1,2026-11-24 11:00:00-07:00,Verizon,download,4G,38.846,Mbps,5G-NR 7/1,1,-90,7.0,31.846,5.55,True,False,False,8948d886ba3ffff,35.191792,-106.675654,s01-day-verizon
+1,2026-11-24 11:00:00-07:00,Verizon,download,4G,38.846,Mbps,5G-NR 35/3,0,-90,35.0,3.846,1.11,True,False,False,8948d886ba3ffff,35.191792,-106.675654,s01-day-verizon
+1,2026-11-24 11:00:00-07:00,Verizon,upload,4G,2.051,Mbps,4G LTE 5/1,1,-90,1.0,1.051,2.05,True,True,True,8948d886ba3ffff,35.191792,-106.675654,s01-day-verizon
+1,2026-11-24 11:00:00-07:00,Verizon,upload,4G,2.051,Mbps,5G-NR 7/1,1,-90,1.0,1.051,2.05,True,False,False,8948d886ba3ffff,35.191792,-106.675654,s01-day-verizon
+1,2026-11-24 11:00:00-07:00,Verizon,upload,4G,2.051,Mbps,5G-NR 35/3,0,-90,3.0,-0.949,0.68,False,False,False,8948d886ba3ffff,35.191792,-106.675654,s01-day-verizon
+1,2026-11-24 11:00:30-07:00,T-Mobile,download,5G,20.059,Mbps,4G LTE 5/1,1,-90,5.0,15.059,4.01,True,True,True,8948d886ba3ffff,35.191792,-106.675654,s01-day-tmobile
+1,2026-11-24 11:00:30-07:00,T-Mobile,download,5G,20.059,Mbps,5G-NR 7/1,1,-80,7.0,13.059,2.87,True,True,True,8948d886ba3ffff,35.191792,-106.675654,s01-day-tmobile
+1,2026-11-24 11:00:30-07:00,T-Mobile,download,5G,20.059,Mbps,5G-NR 35/3,0,-80,35.0,-14.941,0.57,False,True,False,8948d886ba3ffff,35.191792,-106.675654,s01-day-tmobile
+1,2026-11-24 11:00:30-07:00,T-Mobile,upload,5G,0.866,Mbps,4G LTE 5/1,1,-90,1.0,-0.134,0.87,False,True,False,8948d886ba3ffff,35.191792,-106.675654,s01-day-tmobile
+1,2026-11-24 11:00:30-07:00,T-Mobile,upload,5G,0.866,Mbps,5G-NR 7/1,1,-80,1.0,-0.134,0.87,False,True,False,8948d886ba3ffff,35.191792,-106.675654,s01-day-tmobile
+1,2026-11-24 11:00:30-07:00,T-Mobile,upload,5G,0.866,Mbps,5G-NR 35/3,0,-80,3.0,-2.134,0.29,False,True,False,8948d886ba3ffff,35.191792,-106.675654,s01-day-tmobile
+1,2026-11-24 11:01:00-07:00,AT&T,download,4G,5.321,Mbps,4G LTE 5/1,1,-90,5.0,0.321,1.06,True,True,True,8948d886ba3ffff,35.191792,-106.675654,s01-day-att
+1,2026-11-24 11:01:00-07:00,AT&T,download,4G,5.321,Mbps,5G-NR 7/1,0,-120,7.0,-1.679,0.76,False,False,False,8948d886ba3ffff,35.191792,-106.675654,s01-day-att
+1,2026-11-24 11:01:00-07:00,AT&T,download,4G,5.321,Mbps,5G-NR 35/3,0,-120,35.0,-29.679,0.15,False,False,False,8948d886ba3ffff,35.191792,-106.675654,s01-day-att
+1,2026-11-24 11:01:00-07:00,AT&T,upload,4G,2.446,Mbps,4G LTE 5/1,1,-90,1.0,1.446,2.45,True,True,True,8948d886ba3ffff,35.191792,-106.675654,s01-day-att
+1,2026-11-24 11:01:00-07:00,AT&T,upload,4G,2.446,Mbps,5G-NR 7/1,0,-120,1.0,1.446,2.45,True,False,False,8948d886ba3ffff,35.191792,-106.675654,s01-day-att
+1,2026-11-24 11:01:00-07:00,AT&T,upload,4G,2.446,Mbps,5G-NR 35/3,0,-120,3.0,-0.554,0.82,False,False,False,8948d886ba3ffff,35.191792,-106.675654,s01-day-att
+2,2026-11-08 07:55:35-07:00,Verizon,download,4G,18.932,Mbps,4G LTE 5/1,1,-90,5.0,13.932,3.79,True,True,True,8948d8b018bffff,35.274434,-106.782628,c3d80d9d-ceb0-4934-b090-0e2795b07dc2
+2,2026-11-08 07:55:35-07:00,Verizon,download,4G,18.932,Mbps,5G-NR 7/1,0,-90,7.0,11.932,2.7,True,False,False,8948d8b018bffff,35.274434,-106.782628,c3d80d9d-ceb0-4934-b090-0e2795b07dc2
+2,2026-11-08 07:55:35-07:00,Verizon,download,4G,18.932,Mbps,5G-NR 35/3,0,-90,35.0,-16.068,0.54,False,False,False,8948d8b018bffff,35.274434,-106.782628,c3d80d9d-ceb0-4934-b090-0e2795b07dc2
+2,2026-11-08 07:55:35-07:00,Verizon,upload,4G,17.062,Mbps,4G LTE 5/1,1,-90,1.0,16.062,17.06,True,True,True,8948d8b018bffff,35.274434,-106.782628,c3d80d9d-ceb0-4934-b090-0e2795b07dc2
+2,2026-11-08 07:55:35-07:00,Verizon,upload,4G,17.062,Mbps,5G-NR 7/1,0,-90,1.0,16.062,17.06,True,False,False,8948d8b018bffff,35.274434,-106.782628,c3d80d9d-ceb0-4934-b090-0e2795b07dc2
+2,2026-11-08 07:55:35-07:00,Verizon,upload,4G,17.062,Mbps,5G-NR 35/3,0,-90,3.0,14.062,5.69,True,False,False,8948d8b018bffff,35.274434,-106.782628,c3d80d9d-ceb0-4934-b090-0e2795b07dc2
+2,2026-11-08 07:56:25-07:00,AT&T,download,4G,89.842,Mbps,4G LTE 5/1,1,-90,5.0,84.842,17.97,True,True,True,8948d8b018bffff,35.274434,-106.782628,eeb274be-b920-4864-9f14-34b5b80f896e
+2,2026-11-08 07:56:25-07:00,AT&T,download,4G,89.842,Mbps,5G-NR 7/1,0,-110,7.0,82.842,12.83,True,False,False,8948d8b018bffff,35.274434,-106.782628,eeb274be-b920-4864-9f14-34b5b80f896e
+2,2026-11-08 07:56:25-07:00,AT&T,download,4G,89.842,Mbps,5G-NR 35/3,0,-110,35.0,54.842,2.57,True,False,False,8948d8b018bffff,35.274434,-106.782628,eeb274be-b920-4864-9f14-34b5b80f896e
+2,2026-11-08 07:56:25-07:00,AT&T,upload,4G,11.35,Mbps,4G LTE 5/1,1,-90,1.0,10.35,11.35,True,True,True,8948d8b018bffff,35.274434,-106.782628,eeb274be-b920-4864-9f14-34b5b80f896e
+2,2026-11-08 07:56:25-07:00,AT&T,upload,4G,11.35,Mbps,5G-NR 7/1,0,-110,1.0,10.35,11.35,True,False,False,8948d8b018bffff,35.274434,-106.782628,eeb274be-b920-4864-9f14-34b5b80f896e
+2,2026-11-08 07:56:25-07:00,AT&T,upload,4G,11.35,Mbps,5G-NR 35/3,0,-110,3.0,8.35,3.78,True,False,False,8948d8b018bffff,35.274434,-106.782628,eeb274be-b920-4864-9f14-34b5b80f896e
+2,2026-11-08 07:57:20-07:00,T-Mobile,download,5G,94.067,Mbps,4G LTE 5/1,1,-90,5.0,89.067,18.81,True,True,True,8948d8b018bffff,35.274434,-106.782628,125d97fc-990a-42ad-b80f-93274d1a7a61
+2,2026-11-08 07:57:20-07:00,T-Mobile,download,5G,94.067,Mbps,5G-NR 7/1,1,-80,7.0,87.067,13.44,True,True,True,8948d8b018bffff,35.274434,-106.782628,125d97fc-990a-42ad-b80f-93274d1a7a61
+2,2026-11-08 07:57:20-07:00,T-Mobile,download,5G,94.067,Mbps,5G-NR 35/3,0,-80,35.0,59.067,2.69,True,True,True,8948d8b018bffff,35.274434,-106.782628,125d97fc-990a-42ad-b80f-93274d1a7a61
+2,2026-11-08 07:57:20-07:00,T-Mobile,upload,5G,37.388,Mbps,4G LTE 5/1,1,-90,1.0,36.388,37.39,True,True,True,8948d8b018bffff,35.274434,-106.782628,125d97fc-990a-42ad-b80f-93274d1a7a61
+2,2026-11-08 07:57:20-07:00,T-Mobile,upload,5G,37.388,Mbps,5G-NR 7/1,1,-80,1.0,36.388,37.39,True,True,True,8948d8b018bffff,35.274434,-106.782628,125d97fc-990a-42ad-b80f-93274d1a7a61
+2,2026-11-08 07:57:20-07:00,T-Mobile,upload,5G,37.388,Mbps,5G-NR 35/3,0,-80,3.0,34.388,12.46,True,True,True,8948d8b018bffff,35.274434,-106.782628,125d97fc-990a-42ad-b80f-93274d1a7a61
+2,2026-11-15 13:56:37-07:00,Verizon,download,4G,14.833,Mbps,4G LTE 5/1,1,-80,5.0,9.833,2.97,True,True,True,8948d8b01d7ffff,35.274175,-106.780857,b6f85626-0639-4a09-962d-52e7bc7cc8cd
+2,2026-11-15 13:56:37-07:00,Verizon,download,4G,14.833,Mbps,5G-NR 7/1,1,-90,7.0,7.833,2.12,True,False,False,8948d8b01d7ffff,35.274175,-106.780857,b6f85626-0639-4a09-962d-52e7bc7cc8cd
+2,2026-11-15 13:56:37-07:00,Verizon,download,4G,14.833,Mbps,5G-NR 35/3,0,-90,35.0,-20.167,0.42,False,False,False,8948d8b01d7ffff,35.274175,-106.780857,b6f85626-0639-4a09-962d-52e7bc7cc8cd
+2,2026-11-15 13:56:37-07:00,Verizon,upload,4G,7.489,Mbps,4G LTE 5/1,1,-80,1.0,6.489,7.49,True,True,True,8948d8b01d7ffff,35.274175,-106.780857,b6f85626-0639-4a09-962d-52e7bc7cc8cd
+2,2026-11-15 13:56:37-07:00,Verizon,upload,4G,7.489,Mbps,5G-NR 7/1,1,-90,1.0,6.489,7.49,True,False,False,8948d8b01d7ffff,35.274175,-106.780857,b6f85626-0639-4a09-962d-52e7bc7cc8cd
+2,2026-11-15 13:56:37-07:00,Verizon,upload,4G,7.489,Mbps,5G-NR 35/3,0,-90,3.0,4.489,2.5,True,False,False,8948d8b01d7ffff,35.274175,-106.780857,b6f85626-0639-4a09-962d-52e7bc7cc8cd
+2,2026-11-15 13:57:27-07:00,T-Mobile,download,5G,51.807,Mbps,4G LTE 5/1,1,-90,5.0,46.807,10.36,True,True,True,8948d8b01d7ffff,35.274175,-106.780857,8035d702-5b45-4a37-adc0-504b9ccc6360
+2,2026-11-15 13:57:27-07:00,T-Mobile,download,5G,51.807,Mbps,5G-NR 7/1,1,-80,7.0,44.807,7.4,True,True,True,8948d8b01d7ffff,35.274175,-106.780857,8035d702-5b45-4a37-adc0-504b9ccc6360
+2,2026-11-15 13:57:27-07:00,T-Mobile,download,5G,51.807,Mbps,5G-NR 35/3,0,-80,35.0,16.807,1.48,True,True,True,8948d8b01d7ffff,35.274175,-106.780857,8035d702-5b45-4a37-adc0-504b9ccc6360
+2,2026-11-15 13:57:27-07:00,T-Mobile,upload,5G,10.275,Mbps,4G LTE 5/1,1,-90,1.0,9.275,10.28,True,True,True,8948d8b01d7ffff,35.274175,-106.780857,8035d702-5b45-4a37-adc0-504b9ccc6360
+2,2026-11-15 13:57:27-07:00,T-Mobile,upload,5G,10.275,Mbps,5G-NR 7/1,1,-80,1.0,9.275,10.28,True,True,True,8948d8b01d7ffff,35.274175,-106.780857,8035d702-5b45-4a37-adc0-504b9ccc6360
+2,2026-11-15 13:57:27-07:00,T-Mobile,upload,5G,10.275,Mbps,5G-NR 35/3,0,-80,3.0,7.275,3.42,True,True,True,8948d8b01d7ffff,35.274175,-106.780857,8035d702-5b45-4a37-adc0-504b9ccc6360
+2,2026-11-15 13:57:35-07:00,AT&T,download,4G,99.043,Mbps,4G LTE 5/1,1,-90,5.0,94.043,19.81,True,True,True,8948d8b01d7ffff,35.274175,-106.780857,855c903c-2426-4b47-aaa9-19af11af8388
+2,2026-11-15 13:57:35-07:00,AT&T,download,4G,99.043,Mbps,5G-NR 7/1,0,-120,7.0,92.043,14.15,True,False,False,8948d8b01d7ffff,35.274175,-106.780857,855c903c-2426-4b47-aaa9-19af11af8388
+2,2026-11-15 13:57:35-07:00,AT&T,download,4G,99.043,Mbps,5G-NR 35/3,0,-120,35.0,64.043,2.83,True,False,False,8948d8b01d7ffff,35.274175,-106.780857,855c903c-2426-4b47-aaa9-19af11af8388
+2,2026-11-15 13:57:35-07:00,AT&T,upload,4G,36.587,Mbps,4G LTE 5/1,1,-90,1.0,35.587,36.59,True,True,True,8948d8b01d7ffff,35.274175,-106.780857,855c903c-2426-4b47-aaa9-19af11af8388
+2,2026-11-15 13:57:35-07:00,AT&T,upload,4G,36.587,Mbps,5G-NR 7/1,0,-120,1.0,35.587,36.59,True,False,False,8948d8b01d7ffff,35.274175,-106.780857,855c903c-2426-4b47-aaa9-19af11af8388
+2,2026-11-15 13:57:35-07:00,AT&T,upload,4G,36.587,Mbps,5G-NR 35/3,0,-120,3.0,33.587,12.2,True,False,False,8948d8b01d7ffff,35.274175,-106.780857,855c903c-2426-4b47-aaa9-19af11af8388
+2,2026-11-24 16:11:00-07:00,Verizon,download,4G,15.179,Mbps,4G LTE 5/1,1,-80,5.0,10.179,3.04,True,True,True,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-verizon
+2,2026-11-24 16:11:00-07:00,Verizon,download,4G,15.179,Mbps,5G-NR 7/1,1,-90,7.0,8.179,2.17,True,False,False,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-verizon
+2,2026-11-24 16:11:00-07:00,Verizon,download,4G,15.179,Mbps,5G-NR 35/3,0,-90,35.0,-19.821,0.43,False,False,False,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-verizon
+2,2026-11-24 16:11:00-07:00,Verizon,upload,4G,7.596,Mbps,4G LTE 5/1,1,-80,1.0,6.596,7.6,True,True,True,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-verizon
+2,2026-11-24 16:11:00-07:00,Verizon,upload,4G,7.596,Mbps,5G-NR 7/1,1,-90,1.0,6.596,7.6,True,False,False,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-verizon
+2,2026-11-24 16:11:00-07:00,Verizon,upload,4G,7.596,Mbps,5G-NR 35/3,0,-90,3.0,4.596,2.53,True,False,False,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-verizon
+2,2026-11-24 16:11:30-07:00,T-Mobile,download,5G,53.013,Mbps,4G LTE 5/1,1,-90,5.0,48.013,10.6,True,True,True,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-tmobile
+2,2026-11-24 16:11:30-07:00,T-Mobile,download,5G,53.013,Mbps,5G-NR 7/1,1,-80,7.0,46.013,7.57,True,True,True,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-tmobile
+2,2026-11-24 16:11:30-07:00,T-Mobile,download,5G,53.013,Mbps,5G-NR 35/3,0,-80,35.0,18.013,1.51,True,True,True,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-tmobile
+2,2026-11-24 16:11:30-07:00,T-Mobile,upload,5G,10.422,Mbps,4G LTE 5/1,1,-90,1.0,9.422,10.42,True,True,True,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-tmobile
+2,2026-11-24 16:11:30-07:00,T-Mobile,upload,5G,10.422,Mbps,5G-NR 7/1,1,-80,1.0,9.422,10.42,True,True,True,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-tmobile
+2,2026-11-24 16:11:30-07:00,T-Mobile,upload,5G,10.422,Mbps,5G-NR 35/3,0,-80,3.0,7.422,3.47,True,True,True,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-tmobile
+2,2026-11-24 16:12:00-07:00,AT&T,download,4G,101.349,Mbps,4G LTE 5/1,1,-90,5.0,96.349,20.27,True,True,True,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-att
+2,2026-11-24 16:12:00-07:00,AT&T,download,4G,101.349,Mbps,5G-NR 7/1,0,-120,7.0,94.349,14.48,True,False,False,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-att
+2,2026-11-24 16:12:00-07:00,AT&T,download,4G,101.349,Mbps,5G-NR 35/3,0,-120,35.0,66.349,2.9,True,False,False,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-att
+2,2026-11-24 16:12:00-07:00,AT&T,upload,4G,37.11,Mbps,4G LTE 5/1,1,-90,1.0,36.11,37.11,True,True,True,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-att
+2,2026-11-24 16:12:00-07:00,AT&T,upload,4G,37.11,Mbps,5G-NR 7/1,0,-120,1.0,36.11,37.11,True,False,False,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-att
+2,2026-11-24 16:12:00-07:00,AT&T,upload,4G,37.11,Mbps,5G-NR 35/3,0,-120,3.0,34.11,12.37,True,False,False,8948d8b01d7ffff,35.274298,-106.781748,s02-evening-att
+3,2026-11-08 08:42:03-07:00,Verizon,download,4G,18.398,Mbps,4G LTE 5/1,1,-70,5.0,13.398,3.68,True,True,True,8948dd4b233ffff,35.071578,-106.708194,a94b843d-00fe-4f42-b86c-e10acf46c774
+3,2026-11-08 08:42:03-07:00,Verizon,download,4G,18.398,Mbps,5G-NR 7/1,1,-80,7.0,11.398,2.63,True,False,False,8948dd4b233ffff,35.071578,-106.708194,a94b843d-00fe-4f42-b86c-e10acf46c774
+3,2026-11-08 08:42:03-07:00,Verizon,download,4G,18.398,Mbps,5G-NR 35/3,1,-80,35.0,-16.602,0.53,False,False,False,8948dd4b233ffff,35.071578,-106.708194,a94b843d-00fe-4f42-b86c-e10acf46c774
+3,2026-11-08 08:42:03-07:00,Verizon,upload,4G,43.106,Mbps,4G LTE 5/1,1,-70,1.0,42.106,43.11,True,True,True,8948dd4b233ffff,35.071578,-106.708194,a94b843d-00fe-4f42-b86c-e10acf46c774
+3,2026-11-08 08:42:03-07:00,Verizon,upload,4G,43.106,Mbps,5G-NR 7/1,1,-80,1.0,42.106,43.11,True,False,False,8948dd4b233ffff,35.071578,-106.708194,a94b843d-00fe-4f42-b86c-e10acf46c774
+3,2026-11-08 08:42:03-07:00,Verizon,upload,4G,43.106,Mbps,5G-NR 35/3,1,-80,3.0,40.106,14.37,True,False,False,8948dd4b233ffff,35.071578,-106.708194,a94b843d-00fe-4f42-b86c-e10acf46c774
+3,2026-11-08 08:42:35-07:00,T-Mobile,download,5G,190.281,Mbps,4G LTE 5/1,1,-80,5.0,185.281,38.06,True,True,True,8948dd4b233ffff,35.071578,-106.708194,700157de-9d46-4a62-9e7f-60294b2be7e7
+3,2026-11-08 08:42:35-07:00,T-Mobile,download,5G,190.281,Mbps,5G-NR 7/1,1,-80,7.0,183.281,27.18,True,True,True,8948dd4b233ffff,35.071578,-106.708194,700157de-9d46-4a62-9e7f-60294b2be7e7
+3,2026-11-08 08:42:35-07:00,T-Mobile,download,5G,190.281,Mbps,5G-NR 35/3,1,-80,35.0,155.281,5.44,True,True,True,8948dd4b233ffff,35.071578,-106.708194,700157de-9d46-4a62-9e7f-60294b2be7e7
+3,2026-11-08 08:42:35-07:00,T-Mobile,upload,5G,37.283,Mbps,4G LTE 5/1,1,-80,1.0,36.283,37.28,True,True,True,8948dd4b233ffff,35.071578,-106.708194,700157de-9d46-4a62-9e7f-60294b2be7e7
+3,2026-11-08 08:42:35-07:00,T-Mobile,upload,5G,37.283,Mbps,5G-NR 7/1,1,-80,1.0,36.283,37.28,True,True,True,8948dd4b233ffff,35.071578,-106.708194,700157de-9d46-4a62-9e7f-60294b2be7e7
+3,2026-11-08 08:42:35-07:00,T-Mobile,upload,5G,37.283,Mbps,5G-NR 35/3,1,-80,3.0,34.283,12.43,True,True,True,8948dd4b233ffff,35.071578,-106.708194,700157de-9d46-4a62-9e7f-60294b2be7e7
+3,2026-11-08 08:42:40-07:00,AT&T,download,5G,399.458,Mbps,4G LTE 5/1,1,-80,5.0,394.458,79.89,True,True,True,8948dd4b233ffff,35.071578,-106.708194,2770ae94-afa4-48b5-8281-562297a92343
+3,2026-11-08 08:42:40-07:00,AT&T,download,5G,399.458,Mbps,5G-NR 7/1,1,-90,7.0,392.458,57.07,True,True,True,8948dd4b233ffff,35.071578,-106.708194,2770ae94-afa4-48b5-8281-562297a92343
+3,2026-11-08 08:42:40-07:00,AT&T,download,5G,399.458,Mbps,5G-NR 35/3,1,-90,35.0,364.458,11.41,True,True,True,8948dd4b233ffff,35.071578,-106.708194,2770ae94-afa4-48b5-8281-562297a92343
+3,2026-11-08 08:42:40-07:00,AT&T,upload,5G,45.786,Mbps,4G LTE 5/1,1,-80,1.0,44.786,45.79,True,True,True,8948dd4b233ffff,35.071578,-106.708194,2770ae94-afa4-48b5-8281-562297a92343
+3,2026-11-08 08:42:40-07:00,AT&T,upload,5G,45.786,Mbps,5G-NR 7/1,1,-90,1.0,44.786,45.79,True,True,True,8948dd4b233ffff,35.071578,-106.708194,2770ae94-afa4-48b5-8281-562297a92343
+3,2026-11-08 08:42:40-07:00,AT&T,upload,5G,45.786,Mbps,5G-NR 35/3,1,-90,3.0,42.786,15.26,True,True,True,8948dd4b233ffff,35.071578,-106.708194,2770ae94-afa4-48b5-8281-562297a92343
+3,2026-11-24 11:22:00-07:00,Verizon,download,4G,17.078,Mbps,4G LTE 5/1,1,-70,5.0,12.078,3.42,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-verizon
+3,2026-11-24 11:22:00-07:00,Verizon,download,4G,17.078,Mbps,5G-NR 7/1,1,-80,7.0,10.078,2.44,True,False,False,8948dd4b233ffff,35.07159,-106.708165,s03-day-verizon
+3,2026-11-24 11:22:00-07:00,Verizon,download,4G,17.078,Mbps,5G-NR 35/3,1,-80,35.0,-17.922,0.49,False,False,False,8948dd4b233ffff,35.07159,-106.708165,s03-day-verizon
+3,2026-11-24 11:22:00-07:00,Verizon,upload,4G,37.86,Mbps,4G LTE 5/1,1,-70,1.0,36.86,37.86,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-verizon
+3,2026-11-24 11:22:00-07:00,Verizon,upload,4G,37.86,Mbps,5G-NR 7/1,1,-80,1.0,36.86,37.86,True,False,False,8948dd4b233ffff,35.07159,-106.708165,s03-day-verizon
+3,2026-11-24 11:22:00-07:00,Verizon,upload,4G,37.86,Mbps,5G-NR 35/3,1,-80,3.0,34.86,12.62,True,False,False,8948dd4b233ffff,35.07159,-106.708165,s03-day-verizon
+3,2026-11-24 11:22:30-07:00,T-Mobile,download,5G,176.621,Mbps,4G LTE 5/1,1,-80,5.0,171.621,35.32,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-tmobile
+3,2026-11-24 11:22:30-07:00,T-Mobile,download,5G,176.621,Mbps,5G-NR 7/1,1,-80,7.0,169.621,25.23,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-tmobile
+3,2026-11-24 11:22:30-07:00,T-Mobile,download,5G,176.621,Mbps,5G-NR 35/3,1,-80,35.0,141.621,5.05,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-tmobile
+3,2026-11-24 11:22:30-07:00,T-Mobile,upload,5G,32.746,Mbps,4G LTE 5/1,1,-80,1.0,31.746,32.75,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-tmobile
+3,2026-11-24 11:22:30-07:00,T-Mobile,upload,5G,32.746,Mbps,5G-NR 7/1,1,-80,1.0,31.746,32.75,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-tmobile
+3,2026-11-24 11:22:30-07:00,T-Mobile,upload,5G,32.746,Mbps,5G-NR 35/3,1,-80,3.0,29.746,10.92,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-tmobile
+3,2026-11-24 11:23:00-07:00,AT&T,download,5G,370.78,Mbps,4G LTE 5/1,1,-80,5.0,365.78,74.16,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-att
+3,2026-11-24 11:23:00-07:00,AT&T,download,5G,370.78,Mbps,5G-NR 7/1,1,-90,7.0,363.78,52.97,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-att
+3,2026-11-24 11:23:00-07:00,AT&T,download,5G,370.78,Mbps,5G-NR 35/3,1,-90,35.0,335.78,10.59,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-att
+3,2026-11-24 11:23:00-07:00,AT&T,upload,5G,40.214,Mbps,4G LTE 5/1,1,-80,1.0,39.214,40.21,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-att
+3,2026-11-24 11:23:00-07:00,AT&T,upload,5G,40.214,Mbps,5G-NR 7/1,1,-90,1.0,39.214,40.21,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-att
+3,2026-11-24 11:23:00-07:00,AT&T,upload,5G,40.214,Mbps,5G-NR 35/3,1,-90,3.0,37.214,13.4,True,True,True,8948dd4b233ffff,35.07159,-106.708165,s03-day-att
+3,2026-11-24 16:22:00-07:00,Verizon,download,4G,16.847,Mbps,4G LTE 5/1,1,-70,5.0,11.847,3.37,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-verizon
+3,2026-11-24 16:22:00-07:00,Verizon,download,4G,16.847,Mbps,5G-NR 7/1,1,-80,7.0,9.847,2.41,True,False,False,8948dd4b233ffff,35.071579,-106.708206,s03-evening-verizon
+3,2026-11-24 16:22:00-07:00,Verizon,download,4G,16.847,Mbps,5G-NR 35/3,1,-80,35.0,-18.153,0.48,False,False,False,8948dd4b233ffff,35.071579,-106.708206,s03-evening-verizon
+3,2026-11-24 16:22:00-07:00,Verizon,upload,4G,43.508,Mbps,4G LTE 5/1,1,-70,1.0,42.508,43.51,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-verizon
+3,2026-11-24 16:22:00-07:00,Verizon,upload,4G,43.508,Mbps,5G-NR 7/1,1,-80,1.0,42.508,43.51,True,False,False,8948dd4b233ffff,35.071579,-106.708206,s03-evening-verizon
+3,2026-11-24 16:22:00-07:00,Verizon,upload,4G,43.508,Mbps,5G-NR 35/3,1,-80,3.0,40.508,14.5,True,False,False,8948dd4b233ffff,35.071579,-106.708206,s03-evening-verizon
+3,2026-11-24 16:22:30-07:00,T-Mobile,download,5G,174.232,Mbps,4G LTE 5/1,1,-80,5.0,169.232,34.85,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-tmobile
+3,2026-11-24 16:22:30-07:00,T-Mobile,download,5G,174.232,Mbps,5G-NR 7/1,1,-80,7.0,167.232,24.89,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-tmobile
+3,2026-11-24 16:22:30-07:00,T-Mobile,download,5G,174.232,Mbps,5G-NR 35/3,1,-80,35.0,139.232,4.98,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-tmobile
+3,2026-11-24 16:22:30-07:00,T-Mobile,upload,5G,37.631,Mbps,4G LTE 5/1,1,-80,1.0,36.631,37.63,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-tmobile
+3,2026-11-24 16:22:30-07:00,T-Mobile,upload,5G,37.631,Mbps,5G-NR 7/1,1,-80,1.0,36.631,37.63,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-tmobile
+3,2026-11-24 16:22:30-07:00,T-Mobile,upload,5G,37.631,Mbps,5G-NR 35/3,1,-80,3.0,34.631,12.54,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-tmobile
+3,2026-11-24 16:23:00-07:00,AT&T,download,5G,365.765,Mbps,4G LTE 5/1,1,-80,5.0,360.765,73.15,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-att
+3,2026-11-24 16:23:00-07:00,AT&T,download,5G,365.765,Mbps,5G-NR 7/1,1,-90,7.0,358.765,52.25,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-att
+3,2026-11-24 16:23:00-07:00,AT&T,download,5G,365.765,Mbps,5G-NR 35/3,1,-90,35.0,330.765,10.45,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-att
+3,2026-11-24 16:23:00-07:00,AT&T,upload,5G,46.213,Mbps,4G LTE 5/1,1,-80,1.0,45.213,46.21,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-att
+3,2026-11-24 16:23:00-07:00,AT&T,upload,5G,46.213,Mbps,5G-NR 7/1,1,-90,1.0,45.213,46.21,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-att
+3,2026-11-24 16:23:00-07:00,AT&T,upload,5G,46.213,Mbps,5G-NR 35/3,1,-90,3.0,43.213,15.4,True,True,True,8948dd4b233ffff,35.071579,-106.708206,s03-evening-att
+4,2026-11-08 08:53:41-07:00,Verizon,download,4G,12.897,Mbps,4G LTE 5/1,1,-80,5.0,7.897,2.58,True,True,True,8948dd4b54fffff,35.051521,-106.741589,1fc9ca2b-1d82-41ff-b027-d4d1c9650e9d
+4,2026-11-08 08:53:41-07:00,Verizon,download,4G,12.897,Mbps,5G-NR 7/1,1,-80,7.0,5.897,1.84,True,False,False,8948dd4b54fffff,35.051521,-106.741589,1fc9ca2b-1d82-41ff-b027-d4d1c9650e9d
+4,2026-11-08 08:53:41-07:00,Verizon,download,4G,12.897,Mbps,5G-NR 35/3,0,-80,35.0,-22.103,0.37,False,False,False,8948dd4b54fffff,35.051521,-106.741589,1fc9ca2b-1d82-41ff-b027-d4d1c9650e9d
+4,2026-11-08 08:53:41-07:00,Verizon,upload,4G,25.825,Mbps,4G LTE 5/1,1,-80,1.0,24.825,25.82,True,True,True,8948dd4b54fffff,35.051521,-106.741589,1fc9ca2b-1d82-41ff-b027-d4d1c9650e9d
+4,2026-11-08 08:53:41-07:00,Verizon,upload,4G,25.825,Mbps,5G-NR 7/1,1,-80,1.0,24.825,25.82,True,False,False,8948dd4b54fffff,35.051521,-106.741589,1fc9ca2b-1d82-41ff-b027-d4d1c9650e9d
+4,2026-11-08 08:53:41-07:00,Verizon,upload,4G,25.825,Mbps,5G-NR 35/3,0,-80,3.0,22.825,8.61,True,False,False,8948dd4b54fffff,35.051521,-106.741589,1fc9ca2b-1d82-41ff-b027-d4d1c9650e9d
+4,2026-11-08 08:53:59-07:00,T-Mobile,download,5G,286.435,Mbps,4G LTE 5/1,1,-60,5.0,281.435,57.29,True,True,True,8948dd4b54fffff,35.051521,-106.741589,b6cc9292-cfac-450f-b9b0-c184afcb6d4c
+4,2026-11-08 08:53:59-07:00,T-Mobile,download,5G,286.435,Mbps,5G-NR 7/1,1,-50,7.0,279.435,40.92,True,True,True,8948dd4b54fffff,35.051521,-106.741589,b6cc9292-cfac-450f-b9b0-c184afcb6d4c
+4,2026-11-08 08:53:59-07:00,T-Mobile,download,5G,286.435,Mbps,5G-NR 35/3,1,-50,35.0,251.435,8.18,True,True,True,8948dd4b54fffff,35.051521,-106.741589,b6cc9292-cfac-450f-b9b0-c184afcb6d4c
+4,2026-11-08 08:53:59-07:00,T-Mobile,upload,5G,78.375,Mbps,4G LTE 5/1,1,-60,1.0,77.375,78.38,True,True,True,8948dd4b54fffff,35.051521,-106.741589,b6cc9292-cfac-450f-b9b0-c184afcb6d4c
+4,2026-11-08 08:53:59-07:00,T-Mobile,upload,5G,78.375,Mbps,5G-NR 7/1,1,-50,1.0,77.375,78.38,True,True,True,8948dd4b54fffff,35.051521,-106.741589,b6cc9292-cfac-450f-b9b0-c184afcb6d4c
+4,2026-11-08 08:53:59-07:00,T-Mobile,upload,5G,78.375,Mbps,5G-NR 35/3,1,-50,3.0,75.375,26.12,True,True,True,8948dd4b54fffff,35.051521,-106.741589,b6cc9292-cfac-450f-b9b0-c184afcb6d4c
+4,2026-11-08 08:54:03-07:00,AT&T,download,5G,782.572,Mbps,4G LTE 5/1,1,-70,5.0,777.572,156.51,True,True,True,8948dd4b54fffff,35.051521,-106.741589,0ac52bc5-50f6-45ff-98a1-190baf5c43af
+4,2026-11-08 08:54:03-07:00,AT&T,download,5G,782.572,Mbps,5G-NR 7/1,1,-110,7.0,775.572,111.8,True,True,True,8948dd4b54fffff,35.051521,-106.741589,0ac52bc5-50f6-45ff-98a1-190baf5c43af
+4,2026-11-08 08:54:03-07:00,AT&T,download,5G,782.572,Mbps,5G-NR 35/3,1,-110,35.0,747.572,22.36,True,True,True,8948dd4b54fffff,35.051521,-106.741589,0ac52bc5-50f6-45ff-98a1-190baf5c43af
+4,2026-11-08 08:54:03-07:00,AT&T,upload,5G,109.097,Mbps,4G LTE 5/1,1,-70,1.0,108.097,109.1,True,True,True,8948dd4b54fffff,35.051521,-106.741589,0ac52bc5-50f6-45ff-98a1-190baf5c43af
+4,2026-11-08 08:54:03-07:00,AT&T,upload,5G,109.097,Mbps,5G-NR 7/1,1,-110,1.0,108.097,109.1,True,True,True,8948dd4b54fffff,35.051521,-106.741589,0ac52bc5-50f6-45ff-98a1-190baf5c43af
+4,2026-11-08 08:54:03-07:00,AT&T,upload,5G,109.097,Mbps,5G-NR 35/3,1,-110,3.0,106.097,36.37,True,True,True,8948dd4b54fffff,35.051521,-106.741589,0ac52bc5-50f6-45ff-98a1-190baf5c43af
+4,2026-11-24 11:33:00-07:00,Verizon,download,4G,12.088,Mbps,4G LTE 5/1,1,-80,5.0,7.088,2.42,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-verizon
+4,2026-11-24 11:33:00-07:00,Verizon,download,4G,12.088,Mbps,5G-NR 7/1,1,-80,7.0,5.088,1.73,True,False,False,8948dd4b54fffff,35.051497,-106.741554,s04-day-verizon
+4,2026-11-24 11:33:00-07:00,Verizon,download,4G,12.088,Mbps,5G-NR 35/3,0,-80,35.0,-22.912,0.35,False,False,False,8948dd4b54fffff,35.051497,-106.741554,s04-day-verizon
+4,2026-11-24 11:33:00-07:00,Verizon,upload,4G,25.471,Mbps,4G LTE 5/1,1,-80,1.0,24.471,25.47,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-verizon
+4,2026-11-24 11:33:00-07:00,Verizon,upload,4G,25.471,Mbps,5G-NR 7/1,1,-80,1.0,24.471,25.47,True,False,False,8948dd4b54fffff,35.051497,-106.741554,s04-day-verizon
+4,2026-11-24 11:33:00-07:00,Verizon,upload,4G,25.471,Mbps,5G-NR 35/3,0,-80,3.0,22.471,8.49,True,False,False,8948dd4b54fffff,35.051497,-106.741554,s04-day-verizon
+4,2026-11-24 11:33:30-07:00,T-Mobile,download,5G,268.458,Mbps,4G LTE 5/1,1,-60,5.0,263.458,53.69,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-tmobile
+4,2026-11-24 11:33:30-07:00,T-Mobile,download,5G,268.458,Mbps,5G-NR 7/1,1,-50,7.0,261.458,38.35,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-tmobile
+4,2026-11-24 11:33:30-07:00,T-Mobile,download,5G,268.458,Mbps,5G-NR 35/3,1,-50,35.0,233.458,7.67,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-tmobile
+4,2026-11-24 11:33:30-07:00,T-Mobile,upload,5G,77.299,Mbps,4G LTE 5/1,1,-60,1.0,76.299,77.3,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-tmobile
+4,2026-11-24 11:33:30-07:00,T-Mobile,upload,5G,77.299,Mbps,5G-NR 7/1,1,-50,1.0,76.299,77.3,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-tmobile
+4,2026-11-24 11:33:30-07:00,T-Mobile,upload,5G,77.299,Mbps,5G-NR 35/3,1,-50,3.0,74.299,25.77,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-tmobile
+4,2026-11-24 11:34:00-07:00,AT&T,download,5G,733.458,Mbps,4G LTE 5/1,1,-70,5.0,728.458,146.69,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-att
+4,2026-11-24 11:34:00-07:00,AT&T,download,5G,733.458,Mbps,5G-NR 7/1,1,-110,7.0,726.458,104.78,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-att
+4,2026-11-24 11:34:00-07:00,AT&T,download,5G,733.458,Mbps,5G-NR 35/3,1,-110,35.0,698.458,20.96,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-att
+4,2026-11-24 11:34:00-07:00,AT&T,upload,5G,107.599,Mbps,4G LTE 5/1,1,-70,1.0,106.599,107.6,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-att
+4,2026-11-24 11:34:00-07:00,AT&T,upload,5G,107.599,Mbps,5G-NR 7/1,1,-110,1.0,106.599,107.6,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-att
+4,2026-11-24 11:34:00-07:00,AT&T,upload,5G,107.599,Mbps,5G-NR 35/3,1,-110,3.0,104.599,35.87,True,True,True,8948dd4b54fffff,35.051497,-106.741554,s04-day-att
+4,2026-11-24 16:33:00-07:00,Verizon,download,4G,12.587,Mbps,4G LTE 5/1,1,-80,5.0,7.587,2.52,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-verizon
+4,2026-11-24 16:33:00-07:00,Verizon,download,4G,12.587,Mbps,5G-NR 7/1,1,-80,7.0,5.587,1.8,True,False,False,8948dd4b54fffff,35.051497,-106.741578,s04-evening-verizon
+4,2026-11-24 16:33:00-07:00,Verizon,download,4G,12.587,Mbps,5G-NR 35/3,0,-80,35.0,-22.413,0.36,False,False,False,8948dd4b54fffff,35.051497,-106.741578,s04-evening-verizon
+4,2026-11-24 16:33:00-07:00,Verizon,upload,4G,23.328,Mbps,4G LTE 5/1,1,-80,1.0,22.328,23.33,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-verizon
+4,2026-11-24 16:33:00-07:00,Verizon,upload,4G,23.328,Mbps,5G-NR 7/1,1,-80,1.0,22.328,23.33,True,False,False,8948dd4b54fffff,35.051497,-106.741578,s04-evening-verizon
+4,2026-11-24 16:33:00-07:00,Verizon,upload,4G,23.328,Mbps,5G-NR 35/3,0,-80,3.0,20.328,7.78,True,False,False,8948dd4b54fffff,35.051497,-106.741578,s04-evening-verizon
+4,2026-11-24 16:33:30-07:00,T-Mobile,download,5G,279.537,Mbps,4G LTE 5/1,1,-60,5.0,274.537,55.91,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-tmobile
+4,2026-11-24 16:33:30-07:00,T-Mobile,download,5G,279.537,Mbps,5G-NR 7/1,1,-50,7.0,272.537,39.93,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-tmobile
+4,2026-11-24 16:33:30-07:00,T-Mobile,download,5G,279.537,Mbps,5G-NR 35/3,1,-50,35.0,244.537,7.99,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-tmobile
+4,2026-11-24 16:33:30-07:00,T-Mobile,upload,5G,70.796,Mbps,4G LTE 5/1,1,-60,1.0,69.796,70.8,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-tmobile
+4,2026-11-24 16:33:30-07:00,T-Mobile,upload,5G,70.796,Mbps,5G-NR 7/1,1,-50,1.0,69.796,70.8,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-tmobile
+4,2026-11-24 16:33:30-07:00,T-Mobile,upload,5G,70.796,Mbps,5G-NR 35/3,1,-50,3.0,67.796,23.6,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-tmobile
+4,2026-11-24 16:34:00-07:00,AT&T,download,5G,763.728,Mbps,4G LTE 5/1,1,-70,5.0,758.728,152.75,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-att
+4,2026-11-24 16:34:00-07:00,AT&T,download,5G,763.728,Mbps,5G-NR 7/1,1,-110,7.0,756.728,109.1,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-att
+4,2026-11-24 16:34:00-07:00,AT&T,download,5G,763.728,Mbps,5G-NR 35/3,1,-110,35.0,728.728,21.82,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-att
+4,2026-11-24 16:34:00-07:00,AT&T,upload,5G,98.548,Mbps,4G LTE 5/1,1,-70,1.0,97.548,98.55,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-att
+4,2026-11-24 16:34:00-07:00,AT&T,upload,5G,98.548,Mbps,5G-NR 7/1,1,-110,1.0,97.548,98.55,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-att
+4,2026-11-24 16:34:00-07:00,AT&T,upload,5G,98.548,Mbps,5G-NR 35/3,1,-110,3.0,95.548,32.85,True,True,True,8948dd4b54fffff,35.051497,-106.741578,s04-evening-att
+5,2026-11-08 09:09:54-07:00,Verizon,download,4G,16.035,Mbps,4G LTE 5/1,1,-90,5.0,11.035,3.21,True,True,True,8948dd59bc3ffff,35.017795,-106.749651,2d937acc-a4ea-43ea-a28f-be932726a564
+5,2026-11-08 09:09:54-07:00,Verizon,download,4G,16.035,Mbps,5G-NR 7/1,1,-90,7.0,9.035,2.29,True,False,False,8948dd59bc3ffff,35.017795,-106.749651,2d937acc-a4ea-43ea-a28f-be932726a564
+5,2026-11-08 09:09:54-07:00,Verizon,download,4G,16.035,Mbps,5G-NR 35/3,0,-90,35.0,-18.965,0.46,False,False,False,8948dd59bc3ffff,35.017795,-106.749651,2d937acc-a4ea-43ea-a28f-be932726a564
+5,2026-11-08 09:09:54-07:00,Verizon,upload,4G,27.25,Mbps,4G LTE 5/1,1,-90,1.0,26.25,27.25,True,True,True,8948dd59bc3ffff,35.017795,-106.749651,2d937acc-a4ea-43ea-a28f-be932726a564
+5,2026-11-08 09:09:54-07:00,Verizon,upload,4G,27.25,Mbps,5G-NR 7/1,1,-90,1.0,26.25,27.25,True,False,False,8948dd59bc3ffff,35.017795,-106.749651,2d937acc-a4ea-43ea-a28f-be932726a564
+5,2026-11-08 09:09:54-07:00,Verizon,upload,4G,27.25,Mbps,5G-NR 35/3,0,-90,3.0,24.25,9.08,True,False,False,8948dd59bc3ffff,35.017795,-106.749651,2d937acc-a4ea-43ea-a28f-be932726a564
+5,2026-11-08 09:10:36-07:00,T-Mobile,download,5G,194.733,Mbps,4G LTE 5/1,1,-60,5.0,189.733,38.95,True,True,True,8948dd59bc3ffff,35.017795,-106.749651,6c2ecf4f-b660-41fa-bc7b-15287e4ee1fa
+5,2026-11-08 09:10:36-07:00,T-Mobile,download,5G,194.733,Mbps,5G-NR 7/1,1,-60,7.0,187.733,27.82,True,True,True,8948dd59bc3ffff,35.017795,-106.749651,6c2ecf4f-b660-41fa-bc7b-15287e4ee1fa
+5,2026-11-08 09:10:36-07:00,T-Mobile,download,5G,194.733,Mbps,5G-NR 35/3,1,-60,35.0,159.733,5.56,True,True,True,8948dd59bc3ffff,35.017795,-106.749651,6c2ecf4f-b660-41fa-bc7b-15287e4ee1fa
+5,2026-11-08 09:10:36-07:00,T-Mobile,upload,5G,46.414,Mbps,4G LTE 5/1,1,-60,1.0,45.414,46.41,True,True,True,8948dd59bc3ffff,35.017795,-106.749651,6c2ecf4f-b660-41fa-bc7b-15287e4ee1fa
+5,2026-11-08 09:10:36-07:00,T-Mobile,upload,5G,46.414,Mbps,5G-NR 7/1,1,-60,1.0,45.414,46.41,True,True,True,8948dd59bc3ffff,35.017795,-106.749651,6c2ecf4f-b660-41fa-bc7b-15287e4ee1fa
+5,2026-11-08 09:10:36-07:00,T-Mobile,upload,5G,46.414,Mbps,5G-NR 35/3,1,-60,3.0,43.414,15.47,True,True,True,8948dd59bc3ffff,35.017795,-106.749651,6c2ecf4f-b660-41fa-bc7b-15287e4ee1fa
+5,2026-11-08 09:10:38-07:00,AT&T,download,5G,537.106,Mbps,4G LTE 5/1,1,-100,5.0,532.106,107.42,True,True,True,8948dd59bc3ffff,35.017795,-106.749651,dca54b3f-3c8f-452d-beb0-3158188aabe2
+5,2026-11-08 09:10:38-07:00,AT&T,download,5G,537.106,Mbps,5G-NR 7/1,0,-120,7.0,530.106,76.73,True,True,True,8948dd59bc3ffff,35.017795,-106.749651,dca54b3f-3c8f-452d-beb0-3158188aabe2
+5,2026-11-08 09:10:38-07:00,AT&T,upload,5G,111.99,Mbps,4G LTE 5/1,1,-100,1.0,110.99,111.99,True,True,True,8948dd59bc3ffff,35.017795,-106.749651,dca54b3f-3c8f-452d-beb0-3158188aabe2
+5,2026-11-08 09:10:38-07:00,AT&T,upload,5G,111.99,Mbps,5G-NR 7/1,0,-120,1.0,110.99,111.99,True,True,True,8948dd59bc3ffff,35.017795,-106.749651,dca54b3f-3c8f-452d-beb0-3158188aabe2
+5,2026-11-15 14:51:20-07:00,Verizon,download,4G,15.719,Mbps,4G LTE 5/1,1,-90,5.0,10.719,3.14,True,True,True,8948dd59bc3ffff,35.017092,-106.750249,a6fd3d0b-8e68-4a03-8ccf-046da62b4f90
+5,2026-11-15 14:51:20-07:00,Verizon,download,4G,15.719,Mbps,5G-NR 7/1,1,-90,7.0,8.719,2.25,True,False,False,8948dd59bc3ffff,35.017092,-106.750249,a6fd3d0b-8e68-4a03-8ccf-046da62b4f90
+5,2026-11-15 14:51:20-07:00,Verizon,download,4G,15.719,Mbps,5G-NR 35/3,0,-90,35.0,-19.281,0.45,False,False,False,8948dd59bc3ffff,35.017092,-106.750249,a6fd3d0b-8e68-4a03-8ccf-046da62b4f90
+5,2026-11-15 14:51:20-07:00,Verizon,upload,4G,19.414,Mbps,4G LTE 5/1,1,-90,1.0,18.414,19.41,True,True,True,8948dd59bc3ffff,35.017092,-106.750249,a6fd3d0b-8e68-4a03-8ccf-046da62b4f90
+5,2026-11-15 14:51:20-07:00,Verizon,upload,4G,19.414,Mbps,5G-NR 7/1,1,-90,1.0,18.414,19.41,True,False,False,8948dd59bc3ffff,35.017092,-106.750249,a6fd3d0b-8e68-4a03-8ccf-046da62b4f90
+5,2026-11-15 14:51:20-07:00,Verizon,upload,4G,19.414,Mbps,5G-NR 35/3,0,-90,3.0,16.414,6.47,True,False,False,8948dd59bc3ffff,35.017092,-106.750249,a6fd3d0b-8e68-4a03-8ccf-046da62b4f90
+5,2026-11-15 14:51:48-07:00,T-Mobile,download,5G,180.129,Mbps,4G LTE 5/1,1,-60,5.0,175.129,36.03,True,True,True,8948dd59bc3ffff,35.017092,-106.750249,66720515-71c1-4099-be86-36b64f9db34d
+5,2026-11-15 14:51:48-07:00,T-Mobile,download,5G,180.129,Mbps,5G-NR 7/1,1,-60,7.0,173.129,25.73,True,True,True,8948dd59bc3ffff,35.017092,-106.750249,66720515-71c1-4099-be86-36b64f9db34d
+5,2026-11-15 14:51:48-07:00,T-Mobile,download,5G,180.129,Mbps,5G-NR 35/3,1,-60,35.0,145.129,5.15,True,True,True,8948dd59bc3ffff,35.017092,-106.750249,66720515-71c1-4099-be86-36b64f9db34d
+5,2026-11-15 14:51:48-07:00,T-Mobile,upload,5G,46.684,Mbps,4G LTE 5/1,1,-60,1.0,45.684,46.68,True,True,True,8948dd59bc3ffff,35.017092,-106.750249,66720515-71c1-4099-be86-36b64f9db34d
+5,2026-11-15 14:51:48-07:00,T-Mobile,upload,5G,46.684,Mbps,5G-NR 7/1,1,-60,1.0,45.684,46.68,True,True,True,8948dd59bc3ffff,35.017092,-106.750249,66720515-71c1-4099-be86-36b64f9db34d
+5,2026-11-15 14:51:48-07:00,T-Mobile,upload,5G,46.684,Mbps,5G-NR 35/3,1,-60,3.0,43.684,15.56,True,True,True,8948dd59bc3ffff,35.017092,-106.750249,66720515-71c1-4099-be86-36b64f9db34d
+5,2026-11-15 14:52:03-07:00,AT&T,download,5G,740.398,Mbps,4G LTE 5/1,1,-100,5.0,735.398,148.08,True,True,True,8948dd59bc3ffff,35.017092,-106.750249,c289ad1d-d7c0-4e25-9943-9cea207e3170
+5,2026-11-15 14:52:03-07:00,AT&T,download,5G,740.398,Mbps,5G-NR 7/1,0,-120,7.0,733.398,105.77,True,True,True,8948dd59bc3ffff,35.017092,-106.750249,c289ad1d-d7c0-4e25-9943-9cea207e3170
+5,2026-11-15 14:52:03-07:00,AT&T,upload,5G,110.765,Mbps,4G LTE 5/1,1,-100,1.0,109.765,110.76,True,True,True,8948dd59bc3ffff,35.017092,-106.750249,c289ad1d-d7c0-4e25-9943-9cea207e3170
+5,2026-11-15 14:52:03-07:00,AT&T,upload,5G,110.765,Mbps,5G-NR 7/1,0,-120,1.0,109.765,110.76,True,True,True,8948dd59bc3ffff,35.017092,-106.750249,c289ad1d-d7c0-4e25-9943-9cea207e3170
+5,2026-11-24 16:44:00-07:00,Verizon,download,4G,16.229,Mbps,4G LTE 5/1,1,-90,5.0,11.229,3.25,True,True,True,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-verizon
+5,2026-11-24 16:44:00-07:00,Verizon,download,4G,16.229,Mbps,5G-NR 7/1,1,-90,7.0,9.229,2.32,True,False,False,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-verizon
+5,2026-11-24 16:44:00-07:00,Verizon,download,4G,16.229,Mbps,5G-NR 35/3,0,-90,35.0,-18.771,0.46,False,False,False,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-verizon
+5,2026-11-24 16:44:00-07:00,Verizon,upload,4G,19.745,Mbps,4G LTE 5/1,1,-90,1.0,18.745,19.74,True,True,True,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-verizon
+5,2026-11-24 16:44:00-07:00,Verizon,upload,4G,19.745,Mbps,5G-NR 7/1,1,-90,1.0,18.745,19.74,True,False,False,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-verizon
+5,2026-11-24 16:44:00-07:00,Verizon,upload,4G,19.745,Mbps,5G-NR 35/3,0,-90,3.0,16.745,6.58,True,False,False,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-verizon
+5,2026-11-24 16:44:30-07:00,T-Mobile,download,5G,185.969,Mbps,4G LTE 5/1,1,-60,5.0,180.969,37.19,True,True,True,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-tmobile
+5,2026-11-24 16:44:30-07:00,T-Mobile,download,5G,185.969,Mbps,5G-NR 7/1,1,-60,7.0,178.969,26.57,True,True,True,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-tmobile
+5,2026-11-24 16:44:30-07:00,T-Mobile,download,5G,185.969,Mbps,5G-NR 35/3,1,-60,35.0,150.969,5.31,True,True,True,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-tmobile
+5,2026-11-24 16:44:30-07:00,T-Mobile,upload,5G,47.479,Mbps,4G LTE 5/1,1,-60,1.0,46.479,47.48,True,True,True,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-tmobile
+5,2026-11-24 16:44:30-07:00,T-Mobile,upload,5G,47.479,Mbps,5G-NR 7/1,1,-60,1.0,46.479,47.48,True,True,True,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-tmobile
+5,2026-11-24 16:44:30-07:00,T-Mobile,upload,5G,47.479,Mbps,5G-NR 35/3,1,-60,3.0,44.479,15.83,True,True,True,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-tmobile
+5,2026-11-24 16:45:00-07:00,AT&T,download,5G,764.399,Mbps,4G LTE 5/1,1,-100,5.0,759.399,152.88,True,True,True,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-att
+5,2026-11-24 16:45:00-07:00,AT&T,download,5G,764.399,Mbps,5G-NR 7/1,0,-120,7.0,757.399,109.2,True,True,True,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-att
+5,2026-11-24 16:45:00-07:00,AT&T,upload,5G,112.651,Mbps,4G LTE 5/1,1,-100,1.0,111.651,112.65,True,True,True,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-att
+5,2026-11-24 16:45:00-07:00,AT&T,upload,5G,112.651,Mbps,5G-NR 7/1,0,-120,1.0,111.651,112.65,True,True,True,8948dd59bc3ffff,35.017465,-106.749932,s05-evening-att
+6,2026-11-08 09:31:24-07:00,Verizon,download,4G,23.726,Mbps,4G LTE 5/1,0,-100,5.0,18.726,4.75,True,True,True,8948dd598b7ffff,34.998022,-106.77157,1a79ddf0-3430-4ee7-ace2-5e6eca5216d7
+6,2026-11-08 09:31:24-07:00,Verizon,download,4G,23.726,Mbps,5G-NR 7/1,0,-100,7.0,16.726,3.39,True,False,False,8948dd598b7ffff,34.998022,-106.77157,1a79ddf0-3430-4ee7-ace2-5e6eca5216d7
+6,2026-11-08 09:31:24-07:00,Verizon,download,4G,23.726,Mbps,5G-NR 35/3,0,-100,35.0,-11.274,0.68,False,False,False,8948dd598b7ffff,34.998022,-106.77157,1a79ddf0-3430-4ee7-ace2-5e6eca5216d7
+6,2026-11-08 09:31:24-07:00,Verizon,upload,4G,7.499,Mbps,4G LTE 5/1,0,-100,1.0,6.499,7.5,True,True,True,8948dd598b7ffff,34.998022,-106.77157,1a79ddf0-3430-4ee7-ace2-5e6eca5216d7
+6,2026-11-08 09:31:24-07:00,Verizon,upload,4G,7.499,Mbps,5G-NR 7/1,0,-100,1.0,6.499,7.5,True,False,False,8948dd598b7ffff,34.998022,-106.77157,1a79ddf0-3430-4ee7-ace2-5e6eca5216d7
+6,2026-11-08 09:31:24-07:00,Verizon,upload,4G,7.499,Mbps,5G-NR 35/3,0,-100,3.0,4.499,2.5,True,False,False,8948dd598b7ffff,34.998022,-106.77157,1a79ddf0-3430-4ee7-ace2-5e6eca5216d7
+6,2026-11-08 09:31:46-07:00,T-Mobile,download,5G,321.713,Mbps,4G LTE 5/1,1,-90,5.0,316.713,64.34,True,True,True,8948dd598b7ffff,34.998022,-106.77157,5167be8c-e447-4311-9fc9-bbbddc1ce69c
+6,2026-11-08 09:31:46-07:00,T-Mobile,download,5G,321.713,Mbps,5G-NR 7/1,0,-90,7.0,314.713,45.96,True,True,True,8948dd598b7ffff,34.998022,-106.77157,5167be8c-e447-4311-9fc9-bbbddc1ce69c
+6,2026-11-08 09:31:46-07:00,T-Mobile,download,5G,321.713,Mbps,5G-NR 35/3,0,-90,35.0,286.713,9.19,True,True,True,8948dd598b7ffff,34.998022,-106.77157,5167be8c-e447-4311-9fc9-bbbddc1ce69c
+6,2026-11-08 09:31:46-07:00,T-Mobile,upload,5G,8.816,Mbps,4G LTE 5/1,1,-90,1.0,7.816,8.82,True,True,True,8948dd598b7ffff,34.998022,-106.77157,5167be8c-e447-4311-9fc9-bbbddc1ce69c
+6,2026-11-08 09:31:46-07:00,T-Mobile,upload,5G,8.816,Mbps,5G-NR 7/1,0,-90,1.0,7.816,8.82,True,True,True,8948dd598b7ffff,34.998022,-106.77157,5167be8c-e447-4311-9fc9-bbbddc1ce69c
+6,2026-11-08 09:31:46-07:00,T-Mobile,upload,5G,8.816,Mbps,5G-NR 35/3,0,-90,3.0,5.816,2.94,True,True,True,8948dd598b7ffff,34.998022,-106.77157,5167be8c-e447-4311-9fc9-bbbddc1ce69c
+6,2026-11-08 09:31:57-07:00,AT&T,download,4G,68.918,Mbps,4G LTE 5/1,1,-110,5.0,63.918,13.78,True,True,True,8948dd598b7ffff,34.998022,-106.77157,2fe9ed80-ffd7-49ae-b4ec-4857ff50ef82
+6,2026-11-08 09:31:57-07:00,AT&T,upload,4G,0.341,Mbps,4G LTE 5/1,1,-110,1.0,-0.659,0.34,False,True,False,8948dd598b7ffff,34.998022,-106.77157,2fe9ed80-ffd7-49ae-b4ec-4857ff50ef82
+6,2026-11-15 15:08:29-07:00,Verizon,download,4G,23.956,Mbps,4G LTE 5/1,0,-100,5.0,18.956,4.79,True,True,True,8948dd59d43ffff,34.991937,-106.770629,ea144568-b235-432e-9c2d-e84678756144
+6,2026-11-15 15:08:29-07:00,Verizon,download,4G,23.956,Mbps,5G-NR 7/1,0,-100,7.0,16.956,3.42,True,False,False,8948dd59d43ffff,34.991937,-106.770629,ea144568-b235-432e-9c2d-e84678756144
+6,2026-11-15 15:08:29-07:00,Verizon,download,4G,23.956,Mbps,5G-NR 35/3,0,-100,35.0,-11.044,0.68,False,False,False,8948dd59d43ffff,34.991937,-106.770629,ea144568-b235-432e-9c2d-e84678756144
+6,2026-11-15 15:08:29-07:00,Verizon,upload,4G,12.935,Mbps,4G LTE 5/1,0,-100,1.0,11.935,12.94,True,True,True,8948dd59d43ffff,34.991937,-106.770629,ea144568-b235-432e-9c2d-e84678756144
+6,2026-11-15 15:08:29-07:00,Verizon,upload,4G,12.935,Mbps,5G-NR 7/1,0,-100,1.0,11.935,12.94,True,False,False,8948dd59d43ffff,34.991937,-106.770629,ea144568-b235-432e-9c2d-e84678756144
+6,2026-11-15 15:08:29-07:00,Verizon,upload,4G,12.935,Mbps,5G-NR 35/3,0,-100,3.0,9.935,4.31,True,False,False,8948dd59d43ffff,34.991937,-106.770629,ea144568-b235-432e-9c2d-e84678756144
+6,2026-11-15 15:08:50-07:00,T-Mobile,download,5G,201.146,Mbps,4G LTE 5/1,1,-90,5.0,196.146,40.23,True,True,True,8948dd59d43ffff,34.991937,-106.770629,126b8f1e-0821-4f20-8a67-7d3fb4b1c6d3
+6,2026-11-15 15:08:50-07:00,T-Mobile,download,5G,201.146,Mbps,5G-NR 7/1,0,-100,7.0,194.146,28.74,True,True,True,8948dd59d43ffff,34.991937,-106.770629,126b8f1e-0821-4f20-8a67-7d3fb4b1c6d3
+6,2026-11-15 15:08:50-07:00,T-Mobile,download,5G,201.146,Mbps,5G-NR 35/3,0,-100,35.0,166.146,5.75,True,True,True,8948dd59d43ffff,34.991937,-106.770629,126b8f1e-0821-4f20-8a67-7d3fb4b1c6d3
+6,2026-11-15 15:08:50-07:00,T-Mobile,upload,5G,7.161,Mbps,4G LTE 5/1,1,-90,1.0,6.161,7.16,True,True,True,8948dd59d43ffff,34.991937,-106.770629,126b8f1e-0821-4f20-8a67-7d3fb4b1c6d3
+6,2026-11-15 15:08:50-07:00,T-Mobile,upload,5G,7.161,Mbps,5G-NR 7/1,0,-100,1.0,6.161,7.16,True,True,True,8948dd59d43ffff,34.991937,-106.770629,126b8f1e-0821-4f20-8a67-7d3fb4b1c6d3
+6,2026-11-15 15:08:50-07:00,T-Mobile,upload,5G,7.161,Mbps,5G-NR 35/3,0,-100,3.0,4.161,2.39,True,True,True,8948dd59d43ffff,34.991937,-106.770629,126b8f1e-0821-4f20-8a67-7d3fb4b1c6d3
+6,2026-11-15 15:09:28-07:00,AT&T,download,4G,0.0,Mbps,4G LTE 5/1,0,-120,5.0,-5.0,0.0,False,True,False,8948dd59d43ffff,34.991937,-106.770629,f8cc1773-7976-4ca8-ab60-25319b925352
+6,2026-11-15 15:09:28-07:00,AT&T,upload,4G,0.0,Mbps,4G LTE 5/1,0,-120,1.0,-1.0,0.0,False,True,False,8948dd59d43ffff,34.991937,-106.770629,f8cc1773-7976-4ca8-ab60-25319b925352
+6,2026-11-24 16:55:00-07:00,Verizon,download,4G,25.592,Mbps,4G LTE 5/1,0,-100,5.0,20.592,5.12,True,True,True,8948dd59d4fffff,34.994978,-106.771131,s06-evening-verizon
+6,2026-11-24 16:55:00-07:00,Verizon,download,4G,25.592,Mbps,5G-NR 7/1,0,-100,7.0,18.592,3.66,True,False,False,8948dd59d4fffff,34.994978,-106.771131,s06-evening-verizon
+6,2026-11-24 16:55:00-07:00,Verizon,download,4G,25.592,Mbps,5G-NR 35/3,0,-110,35.0,-9.408,0.73,False,False,False,8948dd59d4fffff,34.994978,-106.771131,s06-evening-verizon
+6,2026-11-24 16:55:00-07:00,Verizon,upload,4G,13.133,Mbps,4G LTE 5/1,0,-100,1.0,12.133,13.13,True,True,True,8948dd59d4fffff,34.994978,-106.771131,s06-evening-verizon
+6,2026-11-24 16:55:00-07:00,Verizon,upload,4G,13.133,Mbps,5G-NR 7/1,0,-100,1.0,12.133,13.13,True,False,False,8948dd59d4fffff,34.994978,-106.771131,s06-evening-verizon
+6,2026-11-24 16:55:00-07:00,Verizon,upload,4G,13.133,Mbps,5G-NR 35/3,0,-110,3.0,10.133,4.38,True,False,False,8948dd59d4fffff,34.994978,-106.771131,s06-evening-verizon
+6,2026-11-24 16:55:30-07:00,T-Mobile,download,5G,214.879,Mbps,4G LTE 5/1,1,-90,5.0,209.879,42.98,True,True,True,8948dd59d4fffff,34.994978,-106.771131,s06-evening-tmobile
+6,2026-11-24 16:55:30-07:00,T-Mobile,download,5G,214.879,Mbps,5G-NR 7/1,0,-90,7.0,207.879,30.7,True,True,True,8948dd59d4fffff,34.994978,-106.771131,s06-evening-tmobile
+6,2026-11-24 16:55:30-07:00,T-Mobile,download,5G,214.879,Mbps,5G-NR 35/3,0,-90,35.0,179.879,6.14,True,True,True,8948dd59d4fffff,34.994978,-106.771131,s06-evening-tmobile
+6,2026-11-24 16:55:30-07:00,T-Mobile,upload,5G,7.27,Mbps,4G LTE 5/1,1,-90,1.0,6.27,7.27,True,True,True,8948dd59d4fffff,34.994978,-106.771131,s06-evening-tmobile
+6,2026-11-24 16:55:30-07:00,T-Mobile,upload,5G,7.27,Mbps,5G-NR 7/1,0,-90,1.0,6.27,7.27,True,True,True,8948dd59d4fffff,34.994978,-106.771131,s06-evening-tmobile
+6,2026-11-24 16:55:30-07:00,T-Mobile,upload,5G,7.27,Mbps,5G-NR 35/3,0,-90,3.0,4.27,2.42,True,True,True,8948dd59d4fffff,34.994978,-106.771131,s06-evening-tmobile
+6,2026-11-24 16:56:00-07:00,AT&T,download,4G,0.0,Mbps,4G LTE 5/1,0,-110,5.0,-5.0,0.0,False,True,False,8948dd59d4fffff,34.994978,-106.771131,s06-evening-att
+6,2026-11-24 16:56:00-07:00,AT&T,upload,4G,0.0,Mbps,4G LTE 5/1,0,-110,1.0,-1.0,0.0,False,True,False,8948dd59d4fffff,34.994978,-106.771131,s06-evening-att
+7,2026-11-08 09:45:44-07:00,Verizon,download,4G,19.994,Mbps,4G LTE 5/1,1,-90,5.0,14.994,4.0,True,True,True,8948dd59227ffff,34.969475,-106.695867,a041d0e6-cd3f-4a1b-9fc2-d7a7274399fd
+7,2026-11-08 09:45:44-07:00,Verizon,download,4G,19.994,Mbps,5G-NR 7/1,0,-90,7.0,12.994,2.86,True,False,False,8948dd59227ffff,34.969475,-106.695867,a041d0e6-cd3f-4a1b-9fc2-d7a7274399fd
+7,2026-11-08 09:45:44-07:00,Verizon,download,4G,19.994,Mbps,5G-NR 35/3,0,-90,35.0,-15.006,0.57,False,False,False,8948dd59227ffff,34.969475,-106.695867,a041d0e6-cd3f-4a1b-9fc2-d7a7274399fd
+7,2026-11-08 09:45:44-07:00,Verizon,upload,4G,2.074,Mbps,4G LTE 5/1,1,-90,1.0,1.074,2.07,True,True,True,8948dd59227ffff,34.969475,-106.695867,a041d0e6-cd3f-4a1b-9fc2-d7a7274399fd
+7,2026-11-08 09:45:44-07:00,Verizon,upload,4G,2.074,Mbps,5G-NR 7/1,0,-90,1.0,1.074,2.07,True,False,False,8948dd59227ffff,34.969475,-106.695867,a041d0e6-cd3f-4a1b-9fc2-d7a7274399fd
+7,2026-11-08 09:45:44-07:00,Verizon,upload,4G,2.074,Mbps,5G-NR 35/3,0,-90,3.0,-0.926,0.69,False,False,False,8948dd59227ffff,34.969475,-106.695867,a041d0e6-cd3f-4a1b-9fc2-d7a7274399fd
+7,2026-11-08 09:46:10-07:00,T-Mobile,download,4G,33.953,Mbps,4G LTE 5/1,1,-90,5.0,28.953,6.79,True,True,True,8948dd59227ffff,34.969475,-106.695867,3225e8d3-b7de-469b-a485-c4ad0b9bd7bc
+7,2026-11-08 09:46:10-07:00,T-Mobile,download,4G,33.953,Mbps,5G-NR 7/1,1,-90,7.0,26.953,4.85,True,False,False,8948dd59227ffff,34.969475,-106.695867,3225e8d3-b7de-469b-a485-c4ad0b9bd7bc
+7,2026-11-08 09:46:10-07:00,T-Mobile,download,4G,33.953,Mbps,5G-NR 35/3,0,-90,35.0,-1.047,0.97,False,False,False,8948dd59227ffff,34.969475,-106.695867,3225e8d3-b7de-469b-a485-c4ad0b9bd7bc
+7,2026-11-08 09:46:10-07:00,T-Mobile,upload,4G,0.0,Mbps,4G LTE 5/1,1,-90,1.0,-1.0,0.0,False,True,False,8948dd59227ffff,34.969475,-106.695867,3225e8d3-b7de-469b-a485-c4ad0b9bd7bc
+7,2026-11-08 09:46:10-07:00,T-Mobile,upload,4G,0.0,Mbps,5G-NR 7/1,1,-90,1.0,-1.0,0.0,False,False,False,8948dd59227ffff,34.969475,-106.695867,3225e8d3-b7de-469b-a485-c4ad0b9bd7bc
+7,2026-11-08 09:46:10-07:00,T-Mobile,upload,4G,0.0,Mbps,5G-NR 35/3,0,-90,3.0,-3.0,0.0,False,False,False,8948dd59227ffff,34.969475,-106.695867,3225e8d3-b7de-469b-a485-c4ad0b9bd7bc
+7,2026-11-08 09:46:21-07:00,AT&T,download,4G,46.043,Mbps,4G LTE 5/1,1,-90,5.0,41.043,9.21,True,True,True,8948dd59227ffff,34.969475,-106.695867,17af0f8d-be59-4434-aa07-d3b685d64b44
+7,2026-11-08 09:46:21-07:00,AT&T,download,4G,46.043,Mbps,5G-NR 7/1,1,-110,7.0,39.043,6.58,True,False,False,8948dd59227ffff,34.969475,-106.695867,17af0f8d-be59-4434-aa07-d3b685d64b44
+7,2026-11-08 09:46:21-07:00,AT&T,download,4G,46.043,Mbps,5G-NR 35/3,1,-110,35.0,11.043,1.32,True,False,False,8948dd59227ffff,34.969475,-106.695867,17af0f8d-be59-4434-aa07-d3b685d64b44
+7,2026-11-08 09:46:21-07:00,AT&T,upload,4G,8.224,Mbps,4G LTE 5/1,1,-90,1.0,7.224,8.22,True,True,True,8948dd59227ffff,34.969475,-106.695867,17af0f8d-be59-4434-aa07-d3b685d64b44
+7,2026-11-08 09:46:21-07:00,AT&T,upload,4G,8.224,Mbps,5G-NR 7/1,1,-110,1.0,7.224,8.22,True,False,False,8948dd59227ffff,34.969475,-106.695867,17af0f8d-be59-4434-aa07-d3b685d64b44
+7,2026-11-08 09:46:21-07:00,AT&T,upload,4G,8.224,Mbps,5G-NR 35/3,1,-110,3.0,5.224,2.74,True,False,False,8948dd59227ffff,34.969475,-106.695867,17af0f8d-be59-4434-aa07-d3b685d64b44
+7,2026-11-15 15:22:33-07:00,Verizon,download,4G,18.066,Mbps,4G LTE 5/1,1,-90,5.0,13.066,3.61,True,True,True,8948dd59227ffff,34.969658,-106.695583,935cebfb-eeb9-403d-be04-dc9b3f4e1cb3
+7,2026-11-15 15:22:33-07:00,Verizon,download,4G,18.066,Mbps,5G-NR 7/1,0,-90,7.0,11.066,2.58,True,False,False,8948dd59227ffff,34.969658,-106.695583,935cebfb-eeb9-403d-be04-dc9b3f4e1cb3
+7,2026-11-15 15:22:33-07:00,Verizon,download,4G,18.066,Mbps,5G-NR 35/3,0,-90,35.0,-16.934,0.52,False,False,False,8948dd59227ffff,34.969658,-106.695583,935cebfb-eeb9-403d-be04-dc9b3f4e1cb3
+7,2026-11-15 15:22:33-07:00,Verizon,upload,4G,2.298,Mbps,4G LTE 5/1,1,-90,1.0,1.298,2.3,True,True,True,8948dd59227ffff,34.969658,-106.695583,935cebfb-eeb9-403d-be04-dc9b3f4e1cb3
+7,2026-11-15 15:22:33-07:00,Verizon,upload,4G,2.298,Mbps,5G-NR 7/1,0,-90,1.0,1.298,2.3,True,False,False,8948dd59227ffff,34.969658,-106.695583,935cebfb-eeb9-403d-be04-dc9b3f4e1cb3
+7,2026-11-15 15:22:33-07:00,Verizon,upload,4G,2.298,Mbps,5G-NR 35/3,0,-90,3.0,-0.702,0.77,False,False,False,8948dd59227ffff,34.969658,-106.695583,935cebfb-eeb9-403d-be04-dc9b3f4e1cb3
+7,2026-11-15 15:22:47-07:00,T-Mobile,download,5G,24.576,Mbps,4G LTE 5/1,1,-90,5.0,19.576,4.92,True,True,True,8948dd59227ffff,34.969658,-106.695583,eabf6983-0f6e-470a-965d-13843734ce3b
+7,2026-11-15 15:22:47-07:00,T-Mobile,download,5G,24.576,Mbps,5G-NR 7/1,1,-90,7.0,17.576,3.51,True,True,True,8948dd59227ffff,34.969658,-106.695583,eabf6983-0f6e-470a-965d-13843734ce3b
+7,2026-11-15 15:22:47-07:00,T-Mobile,download,5G,24.576,Mbps,5G-NR 35/3,0,-90,35.0,-10.424,0.7,False,True,False,8948dd59227ffff,34.969658,-106.695583,eabf6983-0f6e-470a-965d-13843734ce3b
+7,2026-11-15 15:22:47-07:00,T-Mobile,upload,5G,0.0,Mbps,4G LTE 5/1,1,-90,1.0,-1.0,0.0,False,True,False,8948dd59227ffff,34.969658,-106.695583,eabf6983-0f6e-470a-965d-13843734ce3b
+7,2026-11-15 15:22:47-07:00,T-Mobile,upload,5G,0.0,Mbps,5G-NR 7/1,1,-90,1.0,-1.0,0.0,False,True,False,8948dd59227ffff,34.969658,-106.695583,eabf6983-0f6e-470a-965d-13843734ce3b
+7,2026-11-15 15:22:47-07:00,T-Mobile,upload,5G,0.0,Mbps,5G-NR 35/3,0,-90,3.0,-3.0,0.0,False,True,False,8948dd59227ffff,34.969658,-106.695583,eabf6983-0f6e-470a-965d-13843734ce3b
+7,2026-11-15 15:22:50-07:00,AT&T,download,4G,25.845,Mbps,4G LTE 5/1,1,-90,5.0,20.845,5.17,True,True,True,8948dd59227ffff,34.969658,-106.695583,dd36c220-d248-471a-8eac-1cb8ea1cea6c
+7,2026-11-15 15:22:50-07:00,AT&T,download,4G,25.845,Mbps,5G-NR 7/1,1,-110,7.0,18.845,3.69,True,False,False,8948dd59227ffff,34.969658,-106.695583,dd36c220-d248-471a-8eac-1cb8ea1cea6c
+7,2026-11-15 15:22:50-07:00,AT&T,download,4G,25.845,Mbps,5G-NR 35/3,1,-110,35.0,-9.155,0.74,False,False,False,8948dd59227ffff,34.969658,-106.695583,dd36c220-d248-471a-8eac-1cb8ea1cea6c
+7,2026-11-15 15:22:50-07:00,AT&T,upload,4G,3.598,Mbps,4G LTE 5/1,1,-90,1.0,2.598,3.6,True,True,True,8948dd59227ffff,34.969658,-106.695583,dd36c220-d248-471a-8eac-1cb8ea1cea6c
+7,2026-11-15 15:22:50-07:00,AT&T,upload,4G,3.598,Mbps,5G-NR 7/1,1,-110,1.0,2.598,3.6,True,False,False,8948dd59227ffff,34.969658,-106.695583,dd36c220-d248-471a-8eac-1cb8ea1cea6c
+7,2026-11-15 15:22:50-07:00,AT&T,upload,4G,3.598,Mbps,5G-NR 35/3,1,-110,3.0,0.598,1.2,True,False,False,8948dd59227ffff,34.969658,-106.695583,dd36c220-d248-471a-8eac-1cb8ea1cea6c
+7,2026-11-24 17:06:00-07:00,Verizon,download,4G,18.67,Mbps,4G LTE 5/1,1,-90,5.0,13.67,3.73,True,True,True,8948dd59227ffff,34.969578,-106.695735,s07-evening-verizon
+7,2026-11-24 17:06:00-07:00,Verizon,download,4G,18.67,Mbps,5G-NR 7/1,0,-90,7.0,11.67,2.67,True,False,False,8948dd59227ffff,34.969578,-106.695735,s07-evening-verizon
+7,2026-11-24 17:06:00-07:00,Verizon,download,4G,18.67,Mbps,5G-NR 35/3,0,-90,35.0,-16.33,0.53,False,False,False,8948dd59227ffff,34.969578,-106.695735,s07-evening-verizon
+7,2026-11-24 17:06:00-07:00,Verizon,upload,4G,2.37,Mbps,4G LTE 5/1,1,-90,1.0,1.37,2.37,True,True,True,8948dd59227ffff,34.969578,-106.695735,s07-evening-verizon
+7,2026-11-24 17:06:00-07:00,Verizon,upload,4G,2.37,Mbps,5G-NR 7/1,0,-90,1.0,1.37,2.37,True,False,False,8948dd59227ffff,34.969578,-106.695735,s07-evening-verizon
+7,2026-11-24 17:06:00-07:00,Verizon,upload,4G,2.37,Mbps,5G-NR 35/3,0,-90,3.0,-0.63,0.79,False,False,False,8948dd59227ffff,34.969578,-106.695735,s07-evening-verizon
+7,2026-11-24 17:06:30-07:00,T-Mobile,download,5G,25.397,Mbps,4G LTE 5/1,1,-90,5.0,20.397,5.08,True,True,True,8948dd59227ffff,34.969578,-106.695735,s07-evening-tmobile
+7,2026-11-24 17:06:30-07:00,T-Mobile,download,5G,25.397,Mbps,5G-NR 7/1,1,-90,7.0,18.397,3.63,True,True,True,8948dd59227ffff,34.969578,-106.695735,s07-evening-tmobile
+7,2026-11-24 17:06:30-07:00,T-Mobile,download,5G,25.397,Mbps,5G-NR 35/3,0,-90,35.0,-9.603,0.73,False,True,False,8948dd59227ffff,34.969578,-106.695735,s07-evening-tmobile
+7,2026-11-24 17:06:30-07:00,T-Mobile,upload,5G,0.0,Mbps,4G LTE 5/1,1,-90,1.0,-1.0,0.0,False,True,False,8948dd59227ffff,34.969578,-106.695735,s07-evening-tmobile
+7,2026-11-24 17:06:30-07:00,T-Mobile,upload,5G,0.0,Mbps,5G-NR 7/1,1,-90,1.0,-1.0,0.0,False,True,False,8948dd59227ffff,34.969578,-106.695735,s07-evening-tmobile
+7,2026-11-24 17:06:30-07:00,T-Mobile,upload,5G,0.0,Mbps,5G-NR 35/3,0,-90,3.0,-3.0,0.0,False,True,False,8948dd59227ffff,34.969578,-106.695735,s07-evening-tmobile
+7,2026-11-24 17:07:00-07:00,AT&T,download,4G,26.709,Mbps,4G LTE 5/1,1,-90,5.0,21.709,5.34,True,True,True,8948dd59227ffff,34.969578,-106.695735,s07-evening-att
+7,2026-11-24 17:07:00-07:00,AT&T,download,4G,26.709,Mbps,5G-NR 7/1,1,-110,7.0,19.709,3.82,True,False,False,8948dd59227ffff,34.969578,-106.695735,s07-evening-att
+7,2026-11-24 17:07:00-07:00,AT&T,download,4G,26.709,Mbps,5G-NR 35/3,1,-110,35.0,-8.291,0.76,False,False,False,8948dd59227ffff,34.969578,-106.695735,s07-evening-att
+7,2026-11-24 17:07:00-07:00,AT&T,upload,4G,3.71,Mbps,4G LTE 5/1,1,-90,1.0,2.71,3.71,True,True,True,8948dd59227ffff,34.969578,-106.695735,s07-evening-att
+7,2026-11-24 17:07:00-07:00,AT&T,upload,4G,3.71,Mbps,5G-NR 7/1,1,-110,1.0,2.71,3.71,True,False,False,8948dd59227ffff,34.969578,-106.695735,s07-evening-att
+7,2026-11-24 17:07:00-07:00,AT&T,upload,4G,3.71,Mbps,5G-NR 35/3,1,-110,3.0,0.71,1.24,True,False,False,8948dd59227ffff,34.969578,-106.695735,s07-evening-att
+8,2026-11-12 16:00:50-07:00,Verizon,download,4G,18.248,Mbps,4G LTE 5/1,1,-70,5.0,13.248,3.65,True,True,True,8948d89598bffff,35.077102,-106.600907,3f33ac84-fe90-49f2-a064-7bf8b10afb86
+8,2026-11-12 16:00:50-07:00,Verizon,download,4G,18.248,Mbps,5G-NR 7/1,1,-90,7.0,11.248,2.61,True,False,False,8948d89598bffff,35.077102,-106.600907,3f33ac84-fe90-49f2-a064-7bf8b10afb86
+8,2026-11-12 16:00:50-07:00,Verizon,download,4G,18.248,Mbps,5G-NR 35/3,0,-90,35.0,-16.752,0.52,False,False,False,8948d89598bffff,35.077102,-106.600907,3f33ac84-fe90-49f2-a064-7bf8b10afb86
+8,2026-11-12 16:00:50-07:00,Verizon,upload,4G,6.779,Mbps,4G LTE 5/1,1,-70,1.0,5.779,6.78,True,True,True,8948d89598bffff,35.077102,-106.600907,3f33ac84-fe90-49f2-a064-7bf8b10afb86
+8,2026-11-12 16:00:50-07:00,Verizon,upload,4G,6.779,Mbps,5G-NR 7/1,1,-90,1.0,5.779,6.78,True,False,False,8948d89598bffff,35.077102,-106.600907,3f33ac84-fe90-49f2-a064-7bf8b10afb86
+8,2026-11-12 16:00:50-07:00,Verizon,upload,4G,6.779,Mbps,5G-NR 35/3,0,-90,3.0,3.779,2.26,True,False,False,8948d89598bffff,35.077102,-106.600907,3f33ac84-fe90-49f2-a064-7bf8b10afb86
+8,2026-11-12 16:01:45-07:00,AT&T,download,4G,27.61,Mbps,4G LTE 5/1,1,-90,5.0,22.61,5.52,True,True,True,8948d89598bffff,35.077102,-106.600907,896646d6-8606-4133-b142-0c60e8d960c2
+8,2026-11-12 16:01:45-07:00,AT&T,download,4G,27.61,Mbps,5G-NR 7/1,0,-120,7.0,20.61,3.94,True,False,False,8948d89598bffff,35.077102,-106.600907,896646d6-8606-4133-b142-0c60e8d960c2
+8,2026-11-12 16:01:45-07:00,AT&T,download,4G,27.61,Mbps,5G-NR 35/3,0,-120,35.0,-7.39,0.79,False,False,False,8948d89598bffff,35.077102,-106.600907,896646d6-8606-4133-b142-0c60e8d960c2
+8,2026-11-12 16:01:45-07:00,AT&T,upload,4G,2.032,Mbps,4G LTE 5/1,1,-90,1.0,1.032,2.03,True,True,True,8948d89598bffff,35.077102,-106.600907,896646d6-8606-4133-b142-0c60e8d960c2
+8,2026-11-12 16:01:45-07:00,AT&T,upload,4G,2.032,Mbps,5G-NR 7/1,0,-120,1.0,1.032,2.03,True,False,False,8948d89598bffff,35.077102,-106.600907,896646d6-8606-4133-b142-0c60e8d960c2
+8,2026-11-12 16:01:45-07:00,AT&T,upload,4G,2.032,Mbps,5G-NR 35/3,0,-120,3.0,-0.968,0.68,False,False,False,8948d89598bffff,35.077102,-106.600907,896646d6-8606-4133-b142-0c60e8d960c2
+8,2026-11-12 16:01:49-07:00,T-Mobile,download,5G,92.948,Mbps,4G LTE 5/1,1,-80,5.0,87.948,18.59,True,True,True,8948d89598bffff,35.077102,-106.600907,c8572334-e424-4a44-b345-bc24a1c96e2f
+8,2026-11-12 16:01:49-07:00,T-Mobile,download,5G,92.948,Mbps,5G-NR 7/1,1,-70,7.0,85.948,13.28,True,True,True,8948d89598bffff,35.077102,-106.600907,c8572334-e424-4a44-b345-bc24a1c96e2f
+8,2026-11-12 16:01:49-07:00,T-Mobile,download,5G,92.948,Mbps,5G-NR 35/3,1,-70,35.0,57.948,2.66,True,True,True,8948d89598bffff,35.077102,-106.600907,c8572334-e424-4a44-b345-bc24a1c96e2f
+8,2026-11-12 16:01:49-07:00,T-Mobile,upload,5G,16.614,Mbps,4G LTE 5/1,1,-80,1.0,15.614,16.61,True,True,True,8948d89598bffff,35.077102,-106.600907,c8572334-e424-4a44-b345-bc24a1c96e2f
+8,2026-11-12 16:01:49-07:00,T-Mobile,upload,5G,16.614,Mbps,5G-NR 7/1,1,-70,1.0,15.614,16.61,True,True,True,8948d89598bffff,35.077102,-106.600907,c8572334-e424-4a44-b345-bc24a1c96e2f
+8,2026-11-12 16:01:49-07:00,T-Mobile,upload,5G,16.614,Mbps,5G-NR 35/3,1,-70,3.0,13.614,5.54,True,True,True,8948d89598bffff,35.077102,-106.600907,c8572334-e424-4a44-b345-bc24a1c96e2f
+8,2026-11-24 07:40:00-07:00,Verizon,download,4G,19.2,Mbps,4G LTE 5/1,1,-70,5.0,14.2,3.84,True,True,True,8948d89598bffff,35.077118,-106.600892,s08-morning-verizon
+8,2026-11-24 07:40:00-07:00,Verizon,download,4G,19.2,Mbps,5G-NR 7/1,1,-90,7.0,12.2,2.74,True,False,False,8948d89598bffff,35.077118,-106.600892,s08-morning-verizon
+8,2026-11-24 07:40:00-07:00,Verizon,download,4G,19.2,Mbps,5G-NR 35/3,0,-90,35.0,-15.8,0.55,False,False,False,8948d89598bffff,35.077118,-106.600892,s08-morning-verizon
+8,2026-11-24 07:40:00-07:00,Verizon,upload,4G,6.754,Mbps,4G LTE 5/1,1,-70,1.0,5.754,6.75,True,True,True,8948d89598bffff,35.077118,-106.600892,s08-morning-verizon
+8,2026-11-24 07:40:00-07:00,Verizon,upload,4G,6.754,Mbps,5G-NR 7/1,1,-90,1.0,5.754,6.75,True,False,False,8948d89598bffff,35.077118,-106.600892,s08-morning-verizon
+8,2026-11-24 07:40:00-07:00,Verizon,upload,4G,6.754,Mbps,5G-NR 35/3,0,-90,3.0,3.754,2.25,True,False,False,8948d89598bffff,35.077118,-106.600892,s08-morning-verizon
+8,2026-11-24 07:40:30-07:00,T-Mobile,download,5G,26.304,Mbps,4G LTE 5/1,1,-80,5.0,21.304,5.26,True,True,True,8948d89598bffff,35.077118,-106.600892,s08-morning-tmobile
+8,2026-11-24 07:40:30-07:00,T-Mobile,download,5G,26.304,Mbps,5G-NR 7/1,1,-70,7.0,19.304,3.76,True,True,True,8948d89598bffff,35.077118,-106.600892,s08-morning-tmobile
+8,2026-11-24 07:40:30-07:00,T-Mobile,download,5G,26.304,Mbps,5G-NR 35/3,1,-70,35.0,-8.696,0.75,False,True,False,8948d89598bffff,35.077118,-106.600892,s08-morning-tmobile
+8,2026-11-24 07:40:30-07:00,T-Mobile,upload,5G,1.992,Mbps,4G LTE 5/1,1,-80,1.0,0.992,1.99,True,True,True,8948d89598bffff,35.077118,-106.600892,s08-morning-tmobile
+8,2026-11-24 07:40:30-07:00,T-Mobile,upload,5G,1.992,Mbps,5G-NR 7/1,1,-70,1.0,0.992,1.99,True,True,True,8948d89598bffff,35.077118,-106.600892,s08-morning-tmobile
+8,2026-11-24 07:40:30-07:00,T-Mobile,upload,5G,1.992,Mbps,5G-NR 35/3,1,-70,3.0,-1.008,0.66,False,True,False,8948d89598bffff,35.077118,-106.600892,s08-morning-tmobile
+8,2026-11-24 07:41:00-07:00,AT&T,download,4G,5.261,Mbps,4G LTE 5/1,1,-90,5.0,0.261,1.05,True,True,True,8948d89598bffff,35.077118,-106.600892,s08-morning-att
+8,2026-11-24 07:41:00-07:00,AT&T,download,4G,5.261,Mbps,5G-NR 7/1,0,-120,7.0,-1.739,0.75,False,False,False,8948d89598bffff,35.077118,-106.600892,s08-morning-att
+8,2026-11-24 07:41:00-07:00,AT&T,download,4G,5.261,Mbps,5G-NR 35/3,0,-120,35.0,-29.739,0.15,False,False,False,8948d89598bffff,35.077118,-106.600892,s08-morning-att
+8,2026-11-24 07:41:00-07:00,AT&T,upload,4G,0.996,Mbps,4G LTE 5/1,1,-90,1.0,-0.004,1.0,False,True,False,8948d89598bffff,35.077118,-106.600892,s08-morning-att
+8,2026-11-24 07:41:00-07:00,AT&T,upload,4G,0.996,Mbps,5G-NR 7/1,0,-120,1.0,-0.004,1.0,False,False,False,8948d89598bffff,35.077118,-106.600892,s08-morning-att
+8,2026-11-24 07:41:00-07:00,AT&T,upload,4G,0.996,Mbps,5G-NR 35/3,0,-120,3.0,-2.004,0.33,False,False,False,8948d89598bffff,35.077118,-106.600892,s08-morning-att
+8,2026-11-24 12:17:00-07:00,Verizon,download,4G,17.165,Mbps,4G LTE 5/1,1,-70,5.0,12.165,3.43,True,True,True,8948d89598bffff,35.077119,-106.60093,s08-day-verizon
+8,2026-11-24 12:17:00-07:00,Verizon,download,4G,17.165,Mbps,5G-NR 7/1,1,-90,7.0,10.165,2.45,True,False,False,8948d89598bffff,35.077119,-106.60093,s08-day-verizon
+8,2026-11-24 12:17:00-07:00,Verizon,download,4G,17.165,Mbps,5G-NR 35/3,0,-90,35.0,-17.835,0.49,False,False,False,8948d89598bffff,35.077119,-106.60093,s08-day-verizon
+8,2026-11-24 12:17:00-07:00,Verizon,upload,4G,6.44,Mbps,4G LTE 5/1,1,-70,1.0,5.44,6.44,True,True,True,8948d89598bffff,35.077119,-106.60093,s08-day-verizon
+8,2026-11-24 12:17:00-07:00,Verizon,upload,4G,6.44,Mbps,5G-NR 7/1,1,-90,1.0,5.44,6.44,True,False,False,8948d89598bffff,35.077119,-106.60093,s08-day-verizon
+8,2026-11-24 12:17:00-07:00,Verizon,upload,4G,6.44,Mbps,5G-NR 35/3,0,-90,3.0,3.44,2.15,True,False,False,8948d89598bffff,35.077119,-106.60093,s08-day-verizon
+8,2026-11-24 12:17:30-07:00,T-Mobile,download,5G,23.516,Mbps,4G LTE 5/1,1,-80,5.0,18.516,4.7,True,True,True,8948d89598bffff,35.077119,-106.60093,s08-day-tmobile
+8,2026-11-24 12:17:30-07:00,T-Mobile,download,5G,23.516,Mbps,5G-NR 7/1,1,-70,7.0,16.516,3.36,True,True,True,8948d89598bffff,35.077119,-106.60093,s08-day-tmobile
+8,2026-11-24 12:17:30-07:00,T-Mobile,download,5G,23.516,Mbps,5G-NR 35/3,1,-70,35.0,-11.484,0.67,False,True,False,8948d89598bffff,35.077119,-106.60093,s08-day-tmobile
+8,2026-11-24 12:17:30-07:00,T-Mobile,upload,5G,1.9,Mbps,4G LTE 5/1,1,-80,1.0,0.9,1.9,True,True,True,8948d89598bffff,35.077119,-106.60093,s08-day-tmobile
+8,2026-11-24 12:17:30-07:00,T-Mobile,upload,5G,1.9,Mbps,5G-NR 7/1,1,-70,1.0,0.9,1.9,True,True,True,8948d89598bffff,35.077119,-106.60093,s08-day-tmobile
+8,2026-11-24 12:17:30-07:00,T-Mobile,upload,5G,1.9,Mbps,5G-NR 35/3,1,-70,3.0,-1.1,0.63,False,True,False,8948d89598bffff,35.077119,-106.60093,s08-day-tmobile
+8,2026-11-24 12:18:00-07:00,AT&T,download,4G,4.703,Mbps,4G LTE 5/1,1,-90,5.0,-0.297,0.94,False,True,False,8948d89598bffff,35.077119,-106.60093,s08-day-att
+8,2026-11-24 12:18:00-07:00,AT&T,download,4G,4.703,Mbps,5G-NR 7/1,0,-120,7.0,-2.297,0.67,False,False,False,8948d89598bffff,35.077119,-106.60093,s08-day-att
+8,2026-11-24 12:18:00-07:00,AT&T,download,4G,4.703,Mbps,5G-NR 35/3,0,-120,35.0,-30.297,0.13,False,False,False,8948d89598bffff,35.077119,-106.60093,s08-day-att
+8,2026-11-24 12:18:00-07:00,AT&T,upload,4G,0.95,Mbps,4G LTE 5/1,1,-90,1.0,-0.05,0.95,False,True,False,8948d89598bffff,35.077119,-106.60093,s08-day-att
+8,2026-11-24 12:18:00-07:00,AT&T,upload,4G,0.95,Mbps,5G-NR 7/1,0,-120,1.0,-0.05,0.95,False,False,False,8948d89598bffff,35.077119,-106.60093,s08-day-att
+8,2026-11-24 12:18:00-07:00,AT&T,upload,4G,0.95,Mbps,5G-NR 35/3,0,-120,3.0,-2.05,0.32,False,False,False,8948d89598bffff,35.077119,-106.60093,s08-day-att
+9,2026-11-15 15:40:34-07:00,Verizon,download,4G,28.004,Mbps,4G LTE 5/1,1,-70,5.0,23.004,5.6,True,True,True,8948d894e57ffff,35.05104,-106.620229,6087ad88-c622-4c7a-b2bb-da7a0dbea5dd
+9,2026-11-15 15:40:34-07:00,Verizon,download,4G,28.004,Mbps,5G-NR 7/1,0,-80,7.0,21.004,4.0,True,False,False,8948d894e57ffff,35.05104,-106.620229,6087ad88-c622-4c7a-b2bb-da7a0dbea5dd
+9,2026-11-15 15:40:34-07:00,Verizon,download,4G,28.004,Mbps,5G-NR 35/3,0,-80,35.0,-6.996,0.8,False,False,False,8948d894e57ffff,35.05104,-106.620229,6087ad88-c622-4c7a-b2bb-da7a0dbea5dd
+9,2026-11-15 15:40:34-07:00,Verizon,upload,4G,38.542,Mbps,4G LTE 5/1,1,-70,1.0,37.542,38.54,True,True,True,8948d894e57ffff,35.05104,-106.620229,6087ad88-c622-4c7a-b2bb-da7a0dbea5dd
+9,2026-11-15 15:40:34-07:00,Verizon,upload,4G,38.542,Mbps,5G-NR 7/1,0,-80,1.0,37.542,38.54,True,False,False,8948d894e57ffff,35.05104,-106.620229,6087ad88-c622-4c7a-b2bb-da7a0dbea5dd
+9,2026-11-15 15:40:34-07:00,Verizon,upload,4G,38.542,Mbps,5G-NR 35/3,0,-80,3.0,35.542,12.85,True,False,False,8948d894e57ffff,35.05104,-106.620229,6087ad88-c622-4c7a-b2bb-da7a0dbea5dd
+9,2026-11-15 15:40:47-07:00,T-Mobile,download,5G,81.633,Mbps,4G LTE 5/1,1,-70,5.0,76.633,16.33,True,True,True,8948d894e57ffff,35.05104,-106.620229,43343bc0-8cc7-46b6-81d0-f7c3b363b241
+9,2026-11-15 15:40:47-07:00,T-Mobile,download,5G,81.633,Mbps,5G-NR 7/1,1,-70,7.0,74.633,11.66,True,True,True,8948d894e57ffff,35.05104,-106.620229,43343bc0-8cc7-46b6-81d0-f7c3b363b241
+9,2026-11-15 15:40:47-07:00,T-Mobile,download,5G,81.633,Mbps,5G-NR 35/3,1,-70,35.0,46.633,2.33,True,True,True,8948d894e57ffff,35.05104,-106.620229,43343bc0-8cc7-46b6-81d0-f7c3b363b241
+9,2026-11-15 15:40:47-07:00,T-Mobile,upload,5G,44.989,Mbps,4G LTE 5/1,1,-70,1.0,43.989,44.99,True,True,True,8948d894e57ffff,35.05104,-106.620229,43343bc0-8cc7-46b6-81d0-f7c3b363b241
+9,2026-11-15 15:40:47-07:00,T-Mobile,upload,5G,44.989,Mbps,5G-NR 7/1,1,-70,1.0,43.989,44.99,True,True,True,8948d894e57ffff,35.05104,-106.620229,43343bc0-8cc7-46b6-81d0-f7c3b363b241
+9,2026-11-15 15:40:47-07:00,T-Mobile,upload,5G,44.989,Mbps,5G-NR 35/3,1,-70,3.0,41.989,15.0,True,True,True,8948d894e57ffff,35.05104,-106.620229,43343bc0-8cc7-46b6-81d0-f7c3b363b241
+9,2026-11-15 15:40:50-07:00,AT&T,download,4G,145.257,Mbps,4G LTE 5/1,1,-80,5.0,140.257,29.05,True,True,True,8948d894e57ffff,35.05104,-106.620229,d0e1766b-f545-46ad-9069-7346eb3959b6
+9,2026-11-15 15:40:50-07:00,AT&T,download,4G,145.257,Mbps,5G-NR 7/1,1,-90,7.0,138.257,20.75,True,False,False,8948d894e57ffff,35.05104,-106.620229,d0e1766b-f545-46ad-9069-7346eb3959b6
+9,2026-11-15 15:40:50-07:00,AT&T,upload,4G,101.275,Mbps,4G LTE 5/1,1,-80,1.0,100.275,101.28,True,True,True,8948d894e57ffff,35.05104,-106.620229,d0e1766b-f545-46ad-9069-7346eb3959b6
+9,2026-11-15 15:40:50-07:00,AT&T,upload,4G,101.275,Mbps,5G-NR 7/1,1,-90,1.0,100.275,101.28,True,False,False,8948d894e57ffff,35.05104,-106.620229,d0e1766b-f545-46ad-9069-7346eb3959b6
+9,2026-11-24 07:50:00-07:00,Verizon,download,4G,28.91,Mbps,4G LTE 5/1,1,-70,5.0,23.91,5.78,True,True,True,8948d894e57ffff,35.051055,-106.620209,s09-morning-verizon
+9,2026-11-24 07:50:00-07:00,Verizon,download,4G,28.91,Mbps,5G-NR 7/1,0,-80,7.0,21.91,4.13,True,False,False,8948d894e57ffff,35.051055,-106.620209,s09-morning-verizon
+9,2026-11-24 07:50:00-07:00,Verizon,download,4G,28.91,Mbps,5G-NR 35/3,0,-80,35.0,-6.09,0.83,False,False,False,8948d894e57ffff,35.051055,-106.620209,s09-morning-verizon
+9,2026-11-24 07:50:00-07:00,Verizon,upload,4G,42.281,Mbps,4G LTE 5/1,1,-70,1.0,41.281,42.28,True,True,True,8948d894e57ffff,35.051055,-106.620209,s09-morning-verizon
+9,2026-11-24 07:50:00-07:00,Verizon,upload,4G,42.281,Mbps,5G-NR 7/1,0,-80,1.0,41.281,42.28,True,False,False,8948d894e57ffff,35.051055,-106.620209,s09-morning-verizon
+9,2026-11-24 07:50:00-07:00,Verizon,upload,4G,42.281,Mbps,5G-NR 35/3,0,-80,3.0,39.281,14.09,True,False,False,8948d894e57ffff,35.051055,-106.620209,s09-morning-verizon
+9,2026-11-24 07:50:30-07:00,T-Mobile,download,5G,84.274,Mbps,4G LTE 5/1,1,-70,5.0,79.274,16.85,True,True,True,8948d894e57ffff,35.051055,-106.620209,s09-morning-tmobile
+9,2026-11-24 07:50:30-07:00,T-Mobile,download,5G,84.274,Mbps,5G-NR 7/1,1,-70,7.0,77.274,12.04,True,True,True,8948d894e57ffff,35.051055,-106.620209,s09-morning-tmobile
+9,2026-11-24 07:50:30-07:00,T-Mobile,download,5G,84.274,Mbps,5G-NR 35/3,1,-70,35.0,49.274,2.41,True,True,True,8948d894e57ffff,35.051055,-106.620209,s09-morning-tmobile
+9,2026-11-24 07:50:30-07:00,T-Mobile,upload,5G,49.354,Mbps,4G LTE 5/1,1,-70,1.0,48.354,49.35,True,True,True,8948d894e57ffff,35.051055,-106.620209,s09-morning-tmobile
+9,2026-11-24 07:50:30-07:00,T-Mobile,upload,5G,49.354,Mbps,5G-NR 7/1,1,-70,1.0,48.354,49.35,True,True,True,8948d894e57ffff,35.051055,-106.620209,s09-morning-tmobile
+9,2026-11-24 07:50:30-07:00,T-Mobile,upload,5G,49.354,Mbps,5G-NR 35/3,1,-70,3.0,46.354,16.45,True,True,True,8948d894e57ffff,35.051055,-106.620209,s09-morning-tmobile
+9,2026-11-24 07:51:00-07:00,AT&T,download,4G,149.956,Mbps,4G LTE 5/1,1,-80,5.0,144.956,29.99,True,True,True,8948d894e57ffff,35.051055,-106.620209,s09-morning-att
+9,2026-11-24 07:51:00-07:00,AT&T,download,4G,149.956,Mbps,5G-NR 7/1,1,-90,7.0,142.956,21.42,True,False,False,8948d894e57ffff,35.051055,-106.620209,s09-morning-att
+9,2026-11-24 07:51:00-07:00,AT&T,upload,4G,111.099,Mbps,4G LTE 5/1,1,-80,1.0,110.099,111.1,True,True,True,8948d894e57ffff,35.051055,-106.620209,s09-morning-att
+9,2026-11-24 07:51:00-07:00,AT&T,upload,4G,111.099,Mbps,5G-NR 7/1,1,-90,1.0,110.099,111.1,True,False,False,8948d894e57ffff,35.051055,-106.620209,s09-morning-att
+9,2026-11-24 17:28:00-07:00,Verizon,download,4G,28.319,Mbps,4G LTE 5/1,1,-70,5.0,23.319,5.66,True,True,True,8948d894e57ffff,35.051052,-106.620236,s09-evening-verizon
+9,2026-11-24 17:28:00-07:00,Verizon,download,4G,28.319,Mbps,5G-NR 7/1,0,-80,7.0,21.319,4.05,True,False,False,8948d894e57ffff,35.051052,-106.620236,s09-evening-verizon
+9,2026-11-24 17:28:00-07:00,Verizon,download,4G,28.319,Mbps,5G-NR 35/3,0,-80,35.0,-6.681,0.81,False,False,False,8948d894e57ffff,35.051052,-106.620236,s09-evening-verizon
+9,2026-11-24 17:28:00-07:00,Verizon,upload,4G,39.137,Mbps,4G LTE 5/1,1,-70,1.0,38.137,39.14,True,True,True,8948d894e57ffff,35.051052,-106.620236,s09-evening-verizon
+9,2026-11-24 17:28:00-07:00,Verizon,upload,4G,39.137,Mbps,5G-NR 7/1,0,-80,1.0,38.137,39.14,True,False,False,8948d894e57ffff,35.051052,-106.620236,s09-evening-verizon
+9,2026-11-24 17:28:00-07:00,Verizon,upload,4G,39.137,Mbps,5G-NR 35/3,0,-80,3.0,36.137,13.05,True,False,False,8948d894e57ffff,35.051052,-106.620236,s09-evening-verizon
+9,2026-11-24 17:28:30-07:00,T-Mobile,download,5G,82.551,Mbps,4G LTE 5/1,1,-70,5.0,77.551,16.51,True,True,True,8948d894e57ffff,35.051052,-106.620236,s09-evening-tmobile
+9,2026-11-24 17:28:30-07:00,T-Mobile,download,5G,82.551,Mbps,5G-NR 7/1,1,-70,7.0,75.551,11.79,True,True,True,8948d894e57ffff,35.051052,-106.620236,s09-evening-tmobile
+9,2026-11-24 17:28:30-07:00,T-Mobile,download,5G,82.551,Mbps,5G-NR 35/3,1,-70,35.0,47.551,2.36,True,True,True,8948d894e57ffff,35.051052,-106.620236,s09-evening-tmobile
+9,2026-11-24 17:28:30-07:00,T-Mobile,upload,5G,45.684,Mbps,4G LTE 5/1,1,-70,1.0,44.684,45.68,True,True,True,8948d894e57ffff,35.051052,-106.620236,s09-evening-tmobile
+9,2026-11-24 17:28:30-07:00,T-Mobile,upload,5G,45.684,Mbps,5G-NR 7/1,1,-70,1.0,44.684,45.68,True,True,True,8948d894e57ffff,35.051052,-106.620236,s09-evening-tmobile
+9,2026-11-24 17:28:30-07:00,T-Mobile,upload,5G,45.684,Mbps,5G-NR 35/3,1,-70,3.0,42.684,15.23,True,True,True,8948d894e57ffff,35.051052,-106.620236,s09-evening-tmobile
+9,2026-11-24 17:29:00-07:00,AT&T,download,4G,146.889,Mbps,4G LTE 5/1,1,-80,5.0,141.889,29.38,True,True,True,8948d894e57ffff,35.051052,-106.620236,s09-evening-att
+9,2026-11-24 17:29:00-07:00,AT&T,download,4G,146.889,Mbps,5G-NR 7/1,1,-90,7.0,139.889,20.98,True,False,False,8948d894e57ffff,35.051052,-106.620236,s09-evening-att
+9,2026-11-24 17:29:00-07:00,AT&T,upload,4G,102.837,Mbps,4G LTE 5/1,1,-80,1.0,101.837,102.84,True,True,True,8948d894e57ffff,35.051052,-106.620236,s09-evening-att
+9,2026-11-24 17:29:00-07:00,AT&T,upload,4G,102.837,Mbps,5G-NR 7/1,1,-90,1.0,101.837,102.84,True,False,False,8948d894e57ffff,35.051052,-106.620236,s09-evening-att
+10,2026-11-15 15:59:44-07:00,Verizon,download,4G,12.922,Mbps,4G LTE 5/1,1,-90,5.0,7.922,2.58,True,True,True,8948d895c0fffff,35.052649,-106.577375,ff4b8a0a-28c0-42e2-9fc7-68fb2691014e
+10,2026-11-15 15:59:44-07:00,Verizon,download,4G,12.922,Mbps,5G-NR 7/1,0,-90,7.0,5.922,1.85,True,False,False,8948d895c0fffff,35.052649,-106.577375,ff4b8a0a-28c0-42e2-9fc7-68fb2691014e
+10,2026-11-15 15:59:44-07:00,Verizon,download,4G,12.922,Mbps,5G-NR 35/3,0,-90,35.0,-22.078,0.37,False,False,False,8948d895c0fffff,35.052649,-106.577375,ff4b8a0a-28c0-42e2-9fc7-68fb2691014e
+10,2026-11-15 15:59:44-07:00,Verizon,upload,4G,3.702,Mbps,4G LTE 5/1,1,-90,1.0,2.702,3.7,True,True,True,8948d895c0fffff,35.052649,-106.577375,ff4b8a0a-28c0-42e2-9fc7-68fb2691014e
+10,2026-11-15 15:59:44-07:00,Verizon,upload,4G,3.702,Mbps,5G-NR 7/1,0,-90,1.0,2.702,3.7,True,False,False,8948d895c0fffff,35.052649,-106.577375,ff4b8a0a-28c0-42e2-9fc7-68fb2691014e
+10,2026-11-15 15:59:44-07:00,Verizon,upload,4G,3.702,Mbps,5G-NR 35/3,0,-90,3.0,0.702,1.23,True,False,False,8948d895c0fffff,35.052649,-106.577375,ff4b8a0a-28c0-42e2-9fc7-68fb2691014e
+10,2026-11-15 16:00:04-07:00,T-Mobile,download,5G,45.152,Mbps,4G LTE 5/1,1,-90,5.0,40.152,9.03,True,True,True,8948d895c0fffff,35.052649,-106.577375,4df4fb3a-672d-4abf-a328-3a27ee1c9029
+10,2026-11-15 16:00:04-07:00,T-Mobile,download,5G,45.152,Mbps,5G-NR 7/1,1,-90,7.0,38.152,6.45,True,True,True,8948d895c0fffff,35.052649,-106.577375,4df4fb3a-672d-4abf-a328-3a27ee1c9029
+10,2026-11-15 16:00:04-07:00,T-Mobile,download,5G,45.152,Mbps,5G-NR 35/3,0,-90,35.0,10.152,1.29,True,True,True,8948d895c0fffff,35.052649,-106.577375,4df4fb3a-672d-4abf-a328-3a27ee1c9029
+10,2026-11-15 16:00:04-07:00,T-Mobile,upload,5G,3.966,Mbps,4G LTE 5/1,1,-90,1.0,2.966,3.97,True,True,True,8948d895c0fffff,35.052649,-106.577375,4df4fb3a-672d-4abf-a328-3a27ee1c9029
+10,2026-11-15 16:00:04-07:00,T-Mobile,upload,5G,3.966,Mbps,5G-NR 7/1,1,-90,1.0,2.966,3.97,True,True,True,8948d895c0fffff,35.052649,-106.577375,4df4fb3a-672d-4abf-a328-3a27ee1c9029
+10,2026-11-15 16:00:04-07:00,T-Mobile,upload,5G,3.966,Mbps,5G-NR 35/3,0,-90,3.0,0.966,1.32,True,True,True,8948d895c0fffff,35.052649,-106.577375,4df4fb3a-672d-4abf-a328-3a27ee1c9029
+10,2026-11-15 16:00:25-07:00,AT&T,download,5G,156.342,Mbps,4G LTE 5/1,1,-90,5.0,151.342,31.27,True,True,True,8948d895c0fffff,35.052649,-106.577375,b95d5400-cbb1-4d53-8d25-05dba49880b7
+10,2026-11-15 16:00:25-07:00,AT&T,download,5G,156.342,Mbps,5G-NR 7/1,1,-90,7.0,149.342,22.33,True,True,True,8948d895c0fffff,35.052649,-106.577375,b95d5400-cbb1-4d53-8d25-05dba49880b7
+10,2026-11-15 16:00:25-07:00,AT&T,download,5G,156.342,Mbps,5G-NR 35/3,1,-90,35.0,121.342,4.47,True,True,True,8948d895c0fffff,35.052649,-106.577375,b95d5400-cbb1-4d53-8d25-05dba49880b7
+10,2026-11-15 16:00:25-07:00,AT&T,upload,5G,71.82,Mbps,4G LTE 5/1,1,-90,1.0,70.82,71.82,True,True,True,8948d895c0fffff,35.052649,-106.577375,b95d5400-cbb1-4d53-8d25-05dba49880b7
+10,2026-11-15 16:00:25-07:00,AT&T,upload,5G,71.82,Mbps,5G-NR 7/1,1,-90,1.0,70.82,71.82,True,True,True,8948d895c0fffff,35.052649,-106.577375,b95d5400-cbb1-4d53-8d25-05dba49880b7
+10,2026-11-15 16:00:25-07:00,AT&T,upload,5G,71.82,Mbps,5G-NR 35/3,1,-90,3.0,68.82,23.94,True,True,True,8948d895c0fffff,35.052649,-106.577375,b95d5400-cbb1-4d53-8d25-05dba49880b7
+10,2026-11-24 08:00:00-07:00,Verizon,download,4G,13.339,Mbps,4G LTE 5/1,1,-90,5.0,8.339,2.67,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-verizon
+10,2026-11-24 08:00:00-07:00,Verizon,download,4G,13.339,Mbps,5G-NR 7/1,0,-90,7.0,6.339,1.91,True,False,False,8948d895c0fffff,35.052668,-106.57735,s10-morning-verizon
+10,2026-11-24 08:00:00-07:00,Verizon,download,4G,13.339,Mbps,5G-NR 35/3,0,-90,35.0,-21.661,0.38,False,False,False,8948d895c0fffff,35.052668,-106.57735,s10-morning-verizon
+10,2026-11-24 08:00:00-07:00,Verizon,upload,4G,3.804,Mbps,4G LTE 5/1,1,-90,1.0,2.804,3.8,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-verizon
+10,2026-11-24 08:00:00-07:00,Verizon,upload,4G,3.804,Mbps,5G-NR 7/1,0,-90,1.0,2.804,3.8,True,False,False,8948d895c0fffff,35.052668,-106.57735,s10-morning-verizon
+10,2026-11-24 08:00:00-07:00,Verizon,upload,4G,3.804,Mbps,5G-NR 35/3,0,-90,3.0,0.804,1.27,True,False,False,8948d895c0fffff,35.052668,-106.57735,s10-morning-verizon
+10,2026-11-24 08:00:30-07:00,T-Mobile,download,5G,45.677,Mbps,4G LTE 5/1,1,-90,5.0,40.677,9.14,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-tmobile
+10,2026-11-24 08:00:30-07:00,T-Mobile,download,5G,45.677,Mbps,5G-NR 7/1,1,-90,7.0,38.677,6.53,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-tmobile
+10,2026-11-24 08:00:30-07:00,T-Mobile,download,5G,45.677,Mbps,5G-NR 35/3,0,-90,35.0,10.677,1.31,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-tmobile
+10,2026-11-24 08:00:30-07:00,T-Mobile,upload,5G,3.994,Mbps,4G LTE 5/1,1,-90,1.0,2.994,3.99,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-tmobile
+10,2026-11-24 08:00:30-07:00,T-Mobile,upload,5G,3.994,Mbps,5G-NR 7/1,1,-90,1.0,2.994,3.99,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-tmobile
+10,2026-11-24 08:00:30-07:00,T-Mobile,upload,5G,3.994,Mbps,5G-NR 35/3,0,-90,3.0,0.994,1.33,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-tmobile
+10,2026-11-24 08:01:00-07:00,AT&T,download,5G,158.16,Mbps,4G LTE 5/1,1,-90,5.0,153.16,31.63,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-att
+10,2026-11-24 08:01:00-07:00,AT&T,download,5G,158.16,Mbps,5G-NR 7/1,1,-90,7.0,151.16,22.59,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-att
+10,2026-11-24 08:01:00-07:00,AT&T,download,5G,158.16,Mbps,5G-NR 35/3,1,-90,35.0,123.16,4.52,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-att
+10,2026-11-24 08:01:00-07:00,AT&T,upload,5G,72.305,Mbps,4G LTE 5/1,1,-90,1.0,71.305,72.31,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-att
+10,2026-11-24 08:01:00-07:00,AT&T,upload,5G,72.305,Mbps,5G-NR 7/1,1,-90,1.0,71.305,72.31,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-att
+10,2026-11-24 08:01:00-07:00,AT&T,upload,5G,72.305,Mbps,5G-NR 35/3,1,-90,3.0,69.305,24.1,True,True,True,8948d895c0fffff,35.052668,-106.57735,s10-morning-att
+10,2026-11-24 17:39:00-07:00,Verizon,download,4G,12.915,Mbps,4G LTE 5/1,1,-90,5.0,7.915,2.58,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-verizon
+10,2026-11-24 17:39:00-07:00,Verizon,download,4G,12.915,Mbps,5G-NR 7/1,0,-90,7.0,5.915,1.84,True,False,False,8948d895c0fffff,35.052666,-106.577355,s10-evening-verizon
+10,2026-11-24 17:39:00-07:00,Verizon,download,4G,12.915,Mbps,5G-NR 35/3,0,-90,35.0,-22.085,0.37,False,False,False,8948d895c0fffff,35.052666,-106.577355,s10-evening-verizon
+10,2026-11-24 17:39:00-07:00,Verizon,upload,4G,3.8,Mbps,4G LTE 5/1,1,-90,1.0,2.8,3.8,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-verizon
+10,2026-11-24 17:39:00-07:00,Verizon,upload,4G,3.8,Mbps,5G-NR 7/1,0,-90,1.0,2.8,3.8,True,False,False,8948d895c0fffff,35.052666,-106.577355,s10-evening-verizon
+10,2026-11-24 17:39:00-07:00,Verizon,upload,4G,3.8,Mbps,5G-NR 35/3,0,-90,3.0,0.8,1.27,True,False,False,8948d895c0fffff,35.052666,-106.577355,s10-evening-verizon
+10,2026-11-24 17:39:30-07:00,T-Mobile,download,5G,44.226,Mbps,4G LTE 5/1,1,-90,5.0,39.226,8.85,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-tmobile
+10,2026-11-24 17:39:30-07:00,T-Mobile,download,5G,44.226,Mbps,5G-NR 7/1,1,-90,7.0,37.226,6.32,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-tmobile
+10,2026-11-24 17:39:30-07:00,T-Mobile,download,5G,44.226,Mbps,5G-NR 35/3,0,-90,35.0,9.226,1.26,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-tmobile
+10,2026-11-24 17:39:30-07:00,T-Mobile,upload,5G,3.989,Mbps,4G LTE 5/1,1,-90,1.0,2.989,3.99,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-tmobile
+10,2026-11-24 17:39:30-07:00,T-Mobile,upload,5G,3.989,Mbps,5G-NR 7/1,1,-90,1.0,2.989,3.99,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-tmobile
+10,2026-11-24 17:39:30-07:00,T-Mobile,upload,5G,3.989,Mbps,5G-NR 35/3,0,-90,3.0,0.989,1.33,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-tmobile
+10,2026-11-24 17:40:00-07:00,AT&T,download,5G,153.134,Mbps,4G LTE 5/1,1,-90,5.0,148.134,30.63,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-att
+10,2026-11-24 17:40:00-07:00,AT&T,download,5G,153.134,Mbps,5G-NR 7/1,1,-90,7.0,146.134,21.88,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-att
+10,2026-11-24 17:40:00-07:00,AT&T,download,5G,153.134,Mbps,5G-NR 35/3,1,-90,35.0,118.134,4.38,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-att
+10,2026-11-24 17:40:00-07:00,AT&T,upload,5G,72.227,Mbps,4G LTE 5/1,1,-90,1.0,71.227,72.23,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-att
+10,2026-11-24 17:40:00-07:00,AT&T,upload,5G,72.227,Mbps,5G-NR 7/1,1,-90,1.0,71.227,72.23,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-att
+10,2026-11-24 17:40:00-07:00,AT&T,upload,5G,72.227,Mbps,5G-NR 35/3,1,-90,3.0,69.227,24.08,True,True,True,8948d895c0fffff,35.052666,-106.577355,s10-evening-att
+11,2026-11-15 16:09:30-07:00,Verizon,download,4G,17.611,Mbps,4G LTE 5/1,1,-80,5.0,12.611,3.52,True,True,True,8948d895a87ffff,35.073977,-106.556458,3de8ea2d-3100-4cef-ad95-4b606ec318c9
+11,2026-11-15 16:09:30-07:00,Verizon,download,4G,17.611,Mbps,5G-NR 7/1,1,-80,7.0,10.611,2.52,True,False,False,8948d895a87ffff,35.073977,-106.556458,3de8ea2d-3100-4cef-ad95-4b606ec318c9
+11,2026-11-15 16:09:30-07:00,Verizon,download,4G,17.611,Mbps,5G-NR 35/3,1,-80,35.0,-17.389,0.5,False,False,False,8948d895a87ffff,35.073977,-106.556458,3de8ea2d-3100-4cef-ad95-4b606ec318c9
+11,2026-11-15 16:09:30-07:00,Verizon,upload,4G,20.024,Mbps,4G LTE 5/1,1,-80,1.0,19.024,20.02,True,True,True,8948d895a87ffff,35.073977,-106.556458,3de8ea2d-3100-4cef-ad95-4b606ec318c9
+11,2026-11-15 16:09:30-07:00,Verizon,upload,4G,20.024,Mbps,5G-NR 7/1,1,-80,1.0,19.024,20.02,True,False,False,8948d895a87ffff,35.073977,-106.556458,3de8ea2d-3100-4cef-ad95-4b606ec318c9
+11,2026-11-15 16:09:30-07:00,Verizon,upload,4G,20.024,Mbps,5G-NR 35/3,1,-80,3.0,17.024,6.67,True,False,False,8948d895a87ffff,35.073977,-106.556458,3de8ea2d-3100-4cef-ad95-4b606ec318c9
+11,2026-11-15 16:10:05-07:00,AT&T,download,5G,279.773,Mbps,4G LTE 5/1,1,-100,5.0,274.773,55.95,True,True,True,8948d895a87ffff,35.073977,-106.556458,0269b343-1a3c-420a-bb87-760646ec968c
+11,2026-11-15 16:10:05-07:00,AT&T,download,5G,279.773,Mbps,5G-NR 7/1,1,-100,7.0,272.773,39.97,True,True,True,8948d895a87ffff,35.073977,-106.556458,0269b343-1a3c-420a-bb87-760646ec968c
+11,2026-11-15 16:10:05-07:00,AT&T,upload,5G,8.71,Mbps,4G LTE 5/1,1,-100,1.0,7.71,8.71,True,True,True,8948d895a87ffff,35.073977,-106.556458,0269b343-1a3c-420a-bb87-760646ec968c
+11,2026-11-15 16:10:05-07:00,AT&T,upload,5G,8.71,Mbps,5G-NR 7/1,1,-100,1.0,7.71,8.71,True,True,True,8948d895a87ffff,35.073977,-106.556458,0269b343-1a3c-420a-bb87-760646ec968c
+11,2026-11-15 16:10:21-07:00,T-Mobile,download,5G,73.196,Mbps,4G LTE 5/1,1,-80,5.0,68.196,14.64,True,True,True,8948d895a87ffff,35.073977,-106.556458,b534e6c9-1c87-48f6-ae7e-192e33fecfcb
+11,2026-11-15 16:10:21-07:00,T-Mobile,download,5G,73.196,Mbps,5G-NR 7/1,1,-80,7.0,66.196,10.46,True,True,True,8948d895a87ffff,35.073977,-106.556458,b534e6c9-1c87-48f6-ae7e-192e33fecfcb
+11,2026-11-15 16:10:21-07:00,T-Mobile,download,5G,73.196,Mbps,5G-NR 35/3,1,-80,35.0,38.196,2.09,True,True,True,8948d895a87ffff,35.073977,-106.556458,b534e6c9-1c87-48f6-ae7e-192e33fecfcb
+11,2026-11-15 16:10:21-07:00,T-Mobile,upload,5G,12.583,Mbps,4G LTE 5/1,1,-80,1.0,11.583,12.58,True,True,True,8948d895a87ffff,35.073977,-106.556458,b534e6c9-1c87-48f6-ae7e-192e33fecfcb
+11,2026-11-15 16:10:21-07:00,T-Mobile,upload,5G,12.583,Mbps,5G-NR 7/1,1,-80,1.0,11.583,12.58,True,True,True,8948d895a87ffff,35.073977,-106.556458,b534e6c9-1c87-48f6-ae7e-192e33fecfcb
+11,2026-11-15 16:10:21-07:00,T-Mobile,upload,5G,12.583,Mbps,5G-NR 35/3,1,-80,3.0,9.583,4.19,True,True,True,8948d895a87ffff,35.073977,-106.556458,b534e6c9-1c87-48f6-ae7e-192e33fecfcb
+11,2026-11-24 08:10:00-07:00,Verizon,download,4G,19.078,Mbps,4G LTE 5/1,1,-80,5.0,14.078,3.82,True,True,True,8948d895a87ffff,35.073957,-106.556446,s11-morning-verizon
+11,2026-11-24 08:10:00-07:00,Verizon,download,4G,19.078,Mbps,5G-NR 7/1,1,-80,7.0,12.078,2.73,True,False,False,8948d895a87ffff,35.073957,-106.556446,s11-morning-verizon
+11,2026-11-24 08:10:00-07:00,Verizon,download,4G,19.078,Mbps,5G-NR 35/3,1,-80,35.0,-15.922,0.55,False,False,False,8948d895a87ffff,35.073957,-106.556446,s11-morning-verizon
+11,2026-11-24 08:10:00-07:00,Verizon,upload,4G,20.245,Mbps,4G LTE 5/1,1,-80,1.0,19.245,20.24,True,True,True,8948d895a87ffff,35.073957,-106.556446,s11-morning-verizon
+11,2026-11-24 08:10:00-07:00,Verizon,upload,4G,20.245,Mbps,5G-NR 7/1,1,-80,1.0,19.245,20.24,True,False,False,8948d895a87ffff,35.073957,-106.556446,s11-morning-verizon
+11,2026-11-24 08:10:00-07:00,Verizon,upload,4G,20.245,Mbps,5G-NR 35/3,1,-80,3.0,17.245,6.75,True,False,False,8948d895a87ffff,35.073957,-106.556446,s11-morning-verizon
+11,2026-11-24 08:10:30-07:00,T-Mobile,download,5G,74.744,Mbps,4G LTE 5/1,1,-80,5.0,69.744,14.95,True,True,True,8948d895a87ffff,35.073957,-106.556446,s11-morning-tmobile
+11,2026-11-24 08:10:30-07:00,T-Mobile,download,5G,74.744,Mbps,5G-NR 7/1,1,-80,7.0,67.744,10.68,True,True,True,8948d895a87ffff,35.073957,-106.556446,s11-morning-tmobile
+11,2026-11-24 08:10:30-07:00,T-Mobile,download,5G,74.744,Mbps,5G-NR 35/3,1,-80,35.0,39.744,2.14,True,True,True,8948d895a87ffff,35.073957,-106.556446,s11-morning-tmobile
+11,2026-11-24 08:10:30-07:00,T-Mobile,upload,5G,20.221,Mbps,4G LTE 5/1,1,-80,1.0,19.221,20.22,True,True,True,8948d895a87ffff,35.073957,-106.556446,s11-morning-tmobile
+11,2026-11-24 08:10:30-07:00,T-Mobile,upload,5G,20.221,Mbps,5G-NR 7/1,1,-80,1.0,19.221,20.22,True,True,True,8948d895a87ffff,35.073957,-106.556446,s11-morning-tmobile
+11,2026-11-24 08:10:30-07:00,T-Mobile,upload,5G,20.221,Mbps,5G-NR 35/3,1,-80,3.0,17.221,6.74,True,True,True,8948d895a87ffff,35.073957,-106.556446,s11-morning-tmobile
+11,2026-11-24 08:11:00-07:00,AT&T,download,5G,303.065,Mbps,4G LTE 5/1,1,-100,5.0,298.065,60.61,True,True,True,8948d895a87ffff,35.073957,-106.556446,s11-morning-att
+11,2026-11-24 08:11:00-07:00,AT&T,download,5G,303.065,Mbps,5G-NR 7/1,1,-100,7.0,296.065,43.3,True,True,True,8948d895a87ffff,35.073957,-106.556446,s11-morning-att
+11,2026-11-24 08:11:00-07:00,AT&T,upload,5G,8.806,Mbps,4G LTE 5/1,1,-100,1.0,7.806,8.81,True,True,True,8948d895a87ffff,35.073957,-106.556446,s11-morning-att
+11,2026-11-24 08:11:00-07:00,AT&T,upload,5G,8.806,Mbps,5G-NR 7/1,1,-100,1.0,7.806,8.81,True,True,True,8948d895a87ffff,35.073957,-106.556446,s11-morning-att
+11,2026-11-24 12:50:00-07:00,Verizon,download,4G,17.029,Mbps,4G LTE 5/1,1,-80,5.0,12.029,3.41,True,True,True,8948d895a87ffff,35.073963,-106.556443,s11-day-verizon
+11,2026-11-24 12:50:00-07:00,Verizon,download,4G,17.029,Mbps,5G-NR 7/1,1,-80,7.0,10.029,2.43,True,False,False,8948d895a87ffff,35.073963,-106.556443,s11-day-verizon
+11,2026-11-24 12:50:00-07:00,Verizon,download,4G,17.029,Mbps,5G-NR 35/3,1,-80,35.0,-17.971,0.49,False,False,False,8948d895a87ffff,35.073963,-106.556443,s11-day-verizon
+11,2026-11-24 12:50:00-07:00,Verizon,upload,4G,18.288,Mbps,4G LTE 5/1,1,-80,1.0,17.288,18.29,True,True,True,8948d895a87ffff,35.073963,-106.556443,s11-day-verizon
+11,2026-11-24 12:50:00-07:00,Verizon,upload,4G,18.288,Mbps,5G-NR 7/1,1,-80,1.0,17.288,18.29,True,False,False,8948d895a87ffff,35.073963,-106.556443,s11-day-verizon
+11,2026-11-24 12:50:00-07:00,Verizon,upload,4G,18.288,Mbps,5G-NR 35/3,1,-80,3.0,15.288,6.1,True,False,False,8948d895a87ffff,35.073963,-106.556443,s11-day-verizon
+11,2026-11-24 12:50:30-07:00,T-Mobile,download,5G,66.719,Mbps,4G LTE 5/1,1,-80,5.0,61.719,13.34,True,True,True,8948d895a87ffff,35.073963,-106.556443,s11-day-tmobile
+11,2026-11-24 12:50:30-07:00,T-Mobile,download,5G,66.719,Mbps,5G-NR 7/1,1,-80,7.0,59.719,9.53,True,True,True,8948d895a87ffff,35.073963,-106.556443,s11-day-tmobile
+11,2026-11-24 12:50:30-07:00,T-Mobile,download,5G,66.719,Mbps,5G-NR 35/3,1,-80,35.0,31.719,1.91,True,True,True,8948d895a87ffff,35.073963,-106.556443,s11-day-tmobile
+11,2026-11-24 12:50:30-07:00,T-Mobile,upload,5G,18.265,Mbps,4G LTE 5/1,1,-80,1.0,17.265,18.26,True,True,True,8948d895a87ffff,35.073963,-106.556443,s11-day-tmobile
+11,2026-11-24 12:50:30-07:00,T-Mobile,upload,5G,18.265,Mbps,5G-NR 7/1,1,-80,1.0,17.265,18.26,True,True,True,8948d895a87ffff,35.073963,-106.556443,s11-day-tmobile
+11,2026-11-24 12:50:30-07:00,T-Mobile,upload,5G,18.265,Mbps,5G-NR 35/3,1,-80,3.0,15.265,6.09,True,True,True,8948d895a87ffff,35.073963,-106.556443,s11-day-tmobile
+11,2026-11-24 12:51:00-07:00,AT&T,download,5G,270.524,Mbps,4G LTE 5/1,1,-100,5.0,265.524,54.1,True,True,True,8948d895a87ffff,35.073963,-106.556443,s11-day-att
+11,2026-11-24 12:51:00-07:00,AT&T,download,5G,270.524,Mbps,5G-NR 7/1,1,-100,7.0,263.524,38.65,True,True,True,8948d895a87ffff,35.073963,-106.556443,s11-day-att
+11,2026-11-24 12:51:00-07:00,AT&T,upload,5G,7.955,Mbps,4G LTE 5/1,1,-100,1.0,6.955,7.96,True,True,True,8948d895a87ffff,35.073963,-106.556443,s11-day-att
+11,2026-11-24 12:51:00-07:00,AT&T,upload,5G,7.955,Mbps,5G-NR 7/1,1,-100,1.0,6.955,7.96,True,True,True,8948d895a87ffff,35.073963,-106.556443,s11-day-att
+12,2026-11-15 16:26:58-07:00,Verizon,download,4G,7.316,Mbps,4G LTE 5/1,1,-90,5.0,2.316,1.46,True,True,True,8948d882ccbffff,35.050424,-106.489982,bcdbb9ef-314b-4de1-93c6-0bb8e7817e66
+12,2026-11-15 16:26:58-07:00,Verizon,download,4G,7.316,Mbps,5G-NR 7/1,0,-90,7.0,0.316,1.05,True,False,False,8948d882ccbffff,35.050424,-106.489982,bcdbb9ef-314b-4de1-93c6-0bb8e7817e66
+12,2026-11-15 16:26:58-07:00,Verizon,download,4G,7.316,Mbps,5G-NR 35/3,0,-90,35.0,-27.684,0.21,False,False,False,8948d882ccbffff,35.050424,-106.489982,bcdbb9ef-314b-4de1-93c6-0bb8e7817e66
+12,2026-11-15 16:26:58-07:00,Verizon,upload,4G,4.079,Mbps,4G LTE 5/1,1,-90,1.0,3.079,4.08,True,True,True,8948d882ccbffff,35.050424,-106.489982,bcdbb9ef-314b-4de1-93c6-0bb8e7817e66
+12,2026-11-15 16:26:58-07:00,Verizon,upload,4G,4.079,Mbps,5G-NR 7/1,0,-90,1.0,3.079,4.08,True,False,False,8948d882ccbffff,35.050424,-106.489982,bcdbb9ef-314b-4de1-93c6-0bb8e7817e66
+12,2026-11-15 16:26:58-07:00,Verizon,upload,4G,4.079,Mbps,5G-NR 35/3,0,-90,3.0,1.079,1.36,True,False,False,8948d882ccbffff,35.050424,-106.489982,bcdbb9ef-314b-4de1-93c6-0bb8e7817e66
+12,2026-11-15 16:27:05-07:00,T-Mobile,download,5G,38.425,Mbps,4G LTE 5/1,1,-90,5.0,33.425,7.68,True,True,True,8948d882ccbffff,35.050424,-106.489982,36104a05-d4a5-4e38-8f0a-dee093ffe8b6
+12,2026-11-15 16:27:05-07:00,T-Mobile,download,5G,38.425,Mbps,5G-NR 7/1,1,-80,7.0,31.425,5.49,True,True,True,8948d882ccbffff,35.050424,-106.489982,36104a05-d4a5-4e38-8f0a-dee093ffe8b6
+12,2026-11-15 16:27:05-07:00,T-Mobile,download,5G,38.425,Mbps,5G-NR 35/3,0,-90,35.0,3.425,1.1,True,True,True,8948d882ccbffff,35.050424,-106.489982,36104a05-d4a5-4e38-8f0a-dee093ffe8b6
+12,2026-11-15 16:27:05-07:00,T-Mobile,upload,5G,0.865,Mbps,4G LTE 5/1,1,-90,1.0,-0.135,0.86,False,True,False,8948d882ccbffff,35.050424,-106.489982,36104a05-d4a5-4e38-8f0a-dee093ffe8b6
+12,2026-11-15 16:27:05-07:00,T-Mobile,upload,5G,0.865,Mbps,5G-NR 7/1,1,-80,1.0,-0.135,0.86,False,True,False,8948d882ccbffff,35.050424,-106.489982,36104a05-d4a5-4e38-8f0a-dee093ffe8b6
+12,2026-11-15 16:27:05-07:00,T-Mobile,upload,5G,0.865,Mbps,5G-NR 35/3,0,-90,3.0,-2.135,0.29,False,True,False,8948d882ccbffff,35.050424,-106.489982,36104a05-d4a5-4e38-8f0a-dee093ffe8b6
+12,2026-11-15 16:27:19-07:00,AT&T,download,4G,45.368,Mbps,4G LTE 5/1,1,-90,5.0,40.368,9.07,True,True,True,8948d882ccbffff,35.050424,-106.489982,a77615bc-ed88-461f-b8e9-eea9aded3122
+12,2026-11-15 16:27:19-07:00,AT&T,download,4G,45.368,Mbps,5G-NR 7/1,1,-110,7.0,38.368,6.48,True,False,False,8948d882ccbffff,35.050424,-106.489982,a77615bc-ed88-461f-b8e9-eea9aded3122
+12,2026-11-15 16:27:19-07:00,AT&T,upload,4G,14.44,Mbps,4G LTE 5/1,1,-90,1.0,13.44,14.44,True,True,True,8948d882ccbffff,35.050424,-106.489982,a77615bc-ed88-461f-b8e9-eea9aded3122
+12,2026-11-15 16:27:19-07:00,AT&T,upload,4G,14.44,Mbps,5G-NR 7/1,1,-110,1.0,13.44,14.44,True,False,False,8948d882ccbffff,35.050424,-106.489982,a77615bc-ed88-461f-b8e9-eea9aded3122
+12,2026-11-24 08:20:00-07:00,Verizon,download,4G,7.435,Mbps,4G LTE 5/1,1,-90,5.0,2.435,1.49,True,True,True,8948d882ccbffff,35.050437,-106.48998,s12-morning-verizon
+12,2026-11-24 08:20:00-07:00,Verizon,download,4G,7.435,Mbps,5G-NR 7/1,0,-90,7.0,0.435,1.06,True,False,False,8948d882ccbffff,35.050437,-106.48998,s12-morning-verizon
+12,2026-11-24 08:20:00-07:00,Verizon,download,4G,7.435,Mbps,5G-NR 35/3,0,-90,35.0,-27.565,0.21,False,False,False,8948d882ccbffff,35.050437,-106.48998,s12-morning-verizon
+12,2026-11-24 08:20:00-07:00,Verizon,upload,4G,4.317,Mbps,4G LTE 5/1,1,-90,1.0,3.317,4.32,True,True,True,8948d882ccbffff,35.050437,-106.48998,s12-morning-verizon
+12,2026-11-24 08:20:00-07:00,Verizon,upload,4G,4.317,Mbps,5G-NR 7/1,0,-90,1.0,3.317,4.32,True,False,False,8948d882ccbffff,35.050437,-106.48998,s12-morning-verizon
+12,2026-11-24 08:20:00-07:00,Verizon,upload,4G,4.317,Mbps,5G-NR 35/3,0,-90,3.0,1.317,1.44,True,False,False,8948d882ccbffff,35.050437,-106.48998,s12-morning-verizon
+12,2026-11-24 08:20:30-07:00,T-Mobile,download,5G,39.05,Mbps,4G LTE 5/1,1,-90,5.0,34.05,7.81,True,True,True,8948d882ccbffff,35.050437,-106.48998,s12-morning-tmobile
+12,2026-11-24 08:20:30-07:00,T-Mobile,download,5G,39.05,Mbps,5G-NR 7/1,1,-80,7.0,32.05,5.58,True,True,True,8948d882ccbffff,35.050437,-106.48998,s12-morning-tmobile
+12,2026-11-24 08:20:30-07:00,T-Mobile,download,5G,39.05,Mbps,5G-NR 35/3,0,-90,35.0,4.05,1.12,True,True,True,8948d882ccbffff,35.050437,-106.48998,s12-morning-tmobile
+12,2026-11-24 08:20:30-07:00,T-Mobile,upload,5G,0.916,Mbps,4G LTE 5/1,1,-90,1.0,-0.084,0.92,False,True,False,8948d882ccbffff,35.050437,-106.48998,s12-morning-tmobile
+12,2026-11-24 08:20:30-07:00,T-Mobile,upload,5G,0.916,Mbps,5G-NR 7/1,1,-80,1.0,-0.084,0.92,False,True,False,8948d882ccbffff,35.050437,-106.48998,s12-morning-tmobile
+12,2026-11-24 08:20:30-07:00,T-Mobile,upload,5G,0.916,Mbps,5G-NR 35/3,0,-90,3.0,-2.084,0.31,False,True,False,8948d882ccbffff,35.050437,-106.48998,s12-morning-tmobile
+12,2026-11-24 08:21:00-07:00,AT&T,download,4G,46.105,Mbps,4G LTE 5/1,1,-90,5.0,41.105,9.22,True,True,True,8948d882ccbffff,35.050437,-106.48998,s12-morning-att
+12,2026-11-24 08:21:00-07:00,AT&T,download,4G,46.105,Mbps,5G-NR 7/1,1,-110,7.0,39.105,6.59,True,False,False,8948d882ccbffff,35.050437,-106.48998,s12-morning-att
+12,2026-11-24 08:21:00-07:00,AT&T,upload,4G,15.279,Mbps,4G LTE 5/1,1,-90,1.0,14.279,15.28,True,True,True,8948d882ccbffff,35.050437,-106.48998,s12-morning-att
+12,2026-11-24 08:21:00-07:00,AT&T,upload,4G,15.279,Mbps,5G-NR 7/1,1,-110,1.0,14.279,15.28,True,False,False,8948d882ccbffff,35.050437,-106.48998,s12-morning-att
+12,2026-11-24 13:01:00-07:00,Verizon,download,4G,6.895,Mbps,4G LTE 5/1,1,-90,5.0,1.895,1.38,True,True,True,8948d882ccbffff,35.050423,-106.490013,s12-day-verizon
+12,2026-11-24 13:01:00-07:00,Verizon,download,4G,6.895,Mbps,5G-NR 7/1,0,-90,7.0,-0.105,0.98,False,False,False,8948d882ccbffff,35.050423,-106.490013,s12-day-verizon
+12,2026-11-24 13:01:00-07:00,Verizon,download,4G,6.895,Mbps,5G-NR 35/3,0,-90,35.0,-28.105,0.2,False,False,False,8948d882ccbffff,35.050423,-106.490013,s12-day-verizon
+12,2026-11-24 13:01:00-07:00,Verizon,upload,4G,4.169,Mbps,4G LTE 5/1,1,-90,1.0,3.169,4.17,True,True,True,8948d882ccbffff,35.050423,-106.490013,s12-day-verizon
+12,2026-11-24 13:01:00-07:00,Verizon,upload,4G,4.169,Mbps,5G-NR 7/1,0,-90,1.0,3.169,4.17,True,False,False,8948d882ccbffff,35.050423,-106.490013,s12-day-verizon
+12,2026-11-24 13:01:00-07:00,Verizon,upload,4G,4.169,Mbps,5G-NR 35/3,0,-90,3.0,1.169,1.39,True,False,False,8948d882ccbffff,35.050423,-106.490013,s12-day-verizon
+12,2026-11-24 13:01:30-07:00,T-Mobile,download,5G,36.215,Mbps,4G LTE 5/1,1,-90,5.0,31.215,7.24,True,True,True,8948d882ccbffff,35.050423,-106.490013,s12-day-tmobile
+12,2026-11-24 13:01:30-07:00,T-Mobile,download,5G,36.215,Mbps,5G-NR 7/1,1,-80,7.0,29.215,5.17,True,True,True,8948d882ccbffff,35.050423,-106.490013,s12-day-tmobile
+12,2026-11-24 13:01:30-07:00,T-Mobile,download,5G,36.215,Mbps,5G-NR 35/3,0,-90,35.0,1.215,1.03,True,True,True,8948d882ccbffff,35.050423,-106.490013,s12-day-tmobile
+12,2026-11-24 13:01:30-07:00,T-Mobile,upload,5G,0.885,Mbps,4G LTE 5/1,1,-90,1.0,-0.115,0.88,False,True,False,8948d882ccbffff,35.050423,-106.490013,s12-day-tmobile
+12,2026-11-24 13:01:30-07:00,T-Mobile,upload,5G,0.885,Mbps,5G-NR 7/1,1,-80,1.0,-0.115,0.88,False,True,False,8948d882ccbffff,35.050423,-106.490013,s12-day-tmobile
+12,2026-11-24 13:01:30-07:00,T-Mobile,upload,5G,0.885,Mbps,5G-NR 35/3,0,-90,3.0,-2.115,0.3,False,True,False,8948d882ccbffff,35.050423,-106.490013,s12-day-tmobile
+12,2026-11-24 13:02:00-07:00,AT&T,download,4G,42.758,Mbps,4G LTE 5/1,1,-90,5.0,37.758,8.55,True,True,True,8948d882ccbffff,35.050423,-106.490013,s12-day-att
+12,2026-11-24 13:02:00-07:00,AT&T,download,4G,42.758,Mbps,5G-NR 7/1,1,-110,7.0,35.758,6.11,True,False,False,8948d882ccbffff,35.050423,-106.490013,s12-day-att
+12,2026-11-24 13:02:00-07:00,AT&T,upload,4G,14.756,Mbps,4G LTE 5/1,1,-90,1.0,13.756,14.76,True,True,True,8948d882ccbffff,35.050423,-106.490013,s12-day-att
+12,2026-11-24 13:02:00-07:00,AT&T,upload,4G,14.756,Mbps,5G-NR 7/1,1,-110,1.0,13.756,14.76,True,False,False,8948d882ccbffff,35.050423,-106.490013,s12-day-att
+13,2026-11-15 16:40:28-07:00,Verizon,download,4G,4.729,Mbps,4G LTE 5/1,1,-80,5.0,-0.271,0.95,False,True,False,8948d882a2fffff,35.098837,-106.481364,3b10d5c7-9cde-4809-a4ad-3b570734ec35
+13,2026-11-15 16:40:28-07:00,Verizon,download,4G,4.729,Mbps,5G-NR 7/1,1,-90,7.0,-2.271,0.68,False,False,False,8948d882a2fffff,35.098837,-106.481364,3b10d5c7-9cde-4809-a4ad-3b570734ec35
+13,2026-11-15 16:40:28-07:00,Verizon,download,4G,4.729,Mbps,5G-NR 35/3,0,-90,35.0,-30.271,0.14,False,False,False,8948d882a2fffff,35.098837,-106.481364,3b10d5c7-9cde-4809-a4ad-3b570734ec35
+13,2026-11-15 16:40:28-07:00,Verizon,upload,4G,0.572,Mbps,4G LTE 5/1,1,-80,1.0,-0.428,0.57,False,True,False,8948d882a2fffff,35.098837,-106.481364,3b10d5c7-9cde-4809-a4ad-3b570734ec35
+13,2026-11-15 16:40:28-07:00,Verizon,upload,4G,0.572,Mbps,5G-NR 7/1,1,-90,1.0,-0.428,0.57,False,False,False,8948d882a2fffff,35.098837,-106.481364,3b10d5c7-9cde-4809-a4ad-3b570734ec35
+13,2026-11-15 16:40:28-07:00,Verizon,upload,4G,0.572,Mbps,5G-NR 35/3,0,-90,3.0,-2.428,0.19,False,False,False,8948d882a2fffff,35.098837,-106.481364,3b10d5c7-9cde-4809-a4ad-3b570734ec35
+13,2026-11-15 16:41:02-07:00,AT&T,download,4G,2.784,Mbps,4G LTE 5/1,1,-110,5.0,-2.216,0.56,False,True,False,8948d882a2fffff,35.098837,-106.481364,f85e7774-833c-44f1-9355-29689e5ebf18
+13,2026-11-15 16:41:02-07:00,AT&T,download,4G,2.784,Mbps,5G-NR 7/1,0,-120,7.0,-4.216,0.4,False,False,False,8948d882a2fffff,35.098837,-106.481364,f85e7774-833c-44f1-9355-29689e5ebf18
+13,2026-11-15 16:41:02-07:00,AT&T,upload,4G,0.0,Mbps,4G LTE 5/1,1,-110,1.0,-1.0,0.0,False,True,False,8948d882a2fffff,35.098837,-106.481364,f85e7774-833c-44f1-9355-29689e5ebf18
+13,2026-11-15 16:41:02-07:00,AT&T,upload,4G,0.0,Mbps,5G-NR 7/1,0,-120,1.0,-1.0,0.0,False,False,False,8948d882a2fffff,35.098837,-106.481364,f85e7774-833c-44f1-9355-29689e5ebf18
+13,2026-11-15 16:41:05-07:00,T-Mobile,download,5G,1.237,Mbps,4G LTE 5/1,1,-90,5.0,-3.763,0.25,False,True,False,8948d882a2fffff,35.098837,-106.481364,d2f34cf4-b394-4156-a9a1-79ec3ab49fa2
+13,2026-11-15 16:41:05-07:00,T-Mobile,download,5G,1.237,Mbps,5G-NR 7/1,1,-90,7.0,-5.763,0.18,False,True,False,8948d882a2fffff,35.098837,-106.481364,d2f34cf4-b394-4156-a9a1-79ec3ab49fa2
+13,2026-11-15 16:41:05-07:00,T-Mobile,download,5G,1.237,Mbps,5G-NR 35/3,0,-90,35.0,-33.763,0.04,False,True,False,8948d882a2fffff,35.098837,-106.481364,d2f34cf4-b394-4156-a9a1-79ec3ab49fa2
+13,2026-11-15 16:41:05-07:00,T-Mobile,upload,5G,0.0,Mbps,4G LTE 5/1,1,-90,1.0,-1.0,0.0,False,True,False,8948d882a2fffff,35.098837,-106.481364,d2f34cf4-b394-4156-a9a1-79ec3ab49fa2
+13,2026-11-15 16:41:05-07:00,T-Mobile,upload,5G,0.0,Mbps,5G-NR 7/1,1,-90,1.0,-1.0,0.0,False,True,False,8948d882a2fffff,35.098837,-106.481364,d2f34cf4-b394-4156-a9a1-79ec3ab49fa2
+13,2026-11-15 16:41:05-07:00,T-Mobile,upload,5G,0.0,Mbps,5G-NR 35/3,0,-90,3.0,-3.0,0.0,False,True,False,8948d882a2fffff,35.098837,-106.481364,d2f34cf4-b394-4156-a9a1-79ec3ab49fa2
+13,2026-11-24 08:30:00-07:00,Verizon,download,4G,4.826,Mbps,4G LTE 5/1,1,-80,5.0,-0.174,0.97,False,True,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-verizon
+13,2026-11-24 08:30:00-07:00,Verizon,download,4G,4.826,Mbps,5G-NR 7/1,1,-90,7.0,-2.174,0.69,False,False,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-verizon
+13,2026-11-24 08:30:00-07:00,Verizon,download,4G,4.826,Mbps,5G-NR 35/3,0,-90,35.0,-30.174,0.14,False,False,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-verizon
+13,2026-11-24 08:30:00-07:00,Verizon,upload,4G,0.582,Mbps,4G LTE 5/1,1,-80,1.0,-0.418,0.58,False,True,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-verizon
+13,2026-11-24 08:30:00-07:00,Verizon,upload,4G,0.582,Mbps,5G-NR 7/1,1,-90,1.0,-0.418,0.58,False,False,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-verizon
+13,2026-11-24 08:30:00-07:00,Verizon,upload,4G,0.582,Mbps,5G-NR 35/3,0,-90,3.0,-2.418,0.19,False,False,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-verizon
+13,2026-11-24 08:30:30-07:00,T-Mobile,download,5G,1.263,Mbps,4G LTE 5/1,1,-90,5.0,-3.737,0.25,False,True,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-tmobile
+13,2026-11-24 08:30:30-07:00,T-Mobile,download,5G,1.263,Mbps,5G-NR 7/1,1,-90,7.0,-5.737,0.18,False,True,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-tmobile
+13,2026-11-24 08:30:30-07:00,T-Mobile,download,5G,1.263,Mbps,5G-NR 35/3,0,-90,35.0,-33.737,0.04,False,True,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-tmobile
+13,2026-11-24 08:30:30-07:00,T-Mobile,upload,5G,0.0,Mbps,4G LTE 5/1,1,-90,1.0,-1.0,0.0,False,True,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-tmobile
+13,2026-11-24 08:30:30-07:00,T-Mobile,upload,5G,0.0,Mbps,5G-NR 7/1,1,-90,1.0,-1.0,0.0,False,True,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-tmobile
+13,2026-11-24 08:30:30-07:00,T-Mobile,upload,5G,0.0,Mbps,5G-NR 35/3,0,-90,3.0,-3.0,0.0,False,True,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-tmobile
+13,2026-11-24 08:31:00-07:00,AT&T,download,4G,2.841,Mbps,4G LTE 5/1,1,-110,5.0,-2.159,0.57,False,True,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-att
+13,2026-11-24 08:31:00-07:00,AT&T,download,4G,2.841,Mbps,5G-NR 7/1,0,-120,7.0,-4.159,0.41,False,False,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-att
+13,2026-11-24 08:31:00-07:00,AT&T,upload,4G,0.0,Mbps,4G LTE 5/1,1,-110,1.0,-1.0,0.0,False,True,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-att
+13,2026-11-24 08:31:00-07:00,AT&T,upload,4G,0.0,Mbps,5G-NR 7/1,0,-120,1.0,-1.0,0.0,False,False,False,8948d882a2fffff,35.098838,-106.481368,s13-morning-att
+13,2026-11-24 13:12:00-07:00,Verizon,download,4G,4.441,Mbps,4G LTE 5/1,1,-80,5.0,-0.559,0.89,False,True,False,8948d882a2fffff,35.098833,-106.481379,s13-day-verizon
+13,2026-11-24 13:12:00-07:00,Verizon,download,4G,4.441,Mbps,5G-NR 7/1,1,-90,7.0,-2.559,0.63,False,False,False,8948d882a2fffff,35.098833,-106.481379,s13-day-verizon
+13,2026-11-24 13:12:00-07:00,Verizon,download,4G,4.441,Mbps,5G-NR 35/3,0,-90,35.0,-30.559,0.13,False,False,False,8948d882a2fffff,35.098833,-106.481379,s13-day-verizon
+13,2026-11-24 13:12:00-07:00,Verizon,upload,4G,0.534,Mbps,4G LTE 5/1,1,-80,1.0,-0.466,0.53,False,True,False,8948d882a2fffff,35.098833,-106.481379,s13-day-verizon
+13,2026-11-24 13:12:00-07:00,Verizon,upload,4G,0.534,Mbps,5G-NR 7/1,1,-90,1.0,-0.466,0.53,False,False,False,8948d882a2fffff,35.098833,-106.481379,s13-day-verizon
+13,2026-11-24 13:12:00-07:00,Verizon,upload,4G,0.534,Mbps,5G-NR 35/3,0,-90,3.0,-2.466,0.18,False,False,False,8948d882a2fffff,35.098833,-106.481379,s13-day-verizon
+13,2026-11-24 13:12:30-07:00,T-Mobile,download,5G,1.162,Mbps,4G LTE 5/1,1,-90,5.0,-3.838,0.23,False,True,False,8948d882a2fffff,35.098833,-106.481379,s13-day-tmobile
+13,2026-11-24 13:12:30-07:00,T-Mobile,download,5G,1.162,Mbps,5G-NR 7/1,1,-90,7.0,-5.838,0.17,False,True,False,8948d882a2fffff,35.098833,-106.481379,s13-day-tmobile
+13,2026-11-24 13:12:30-07:00,T-Mobile,download,5G,1.162,Mbps,5G-NR 35/3,0,-90,35.0,-33.838,0.03,False,True,False,8948d882a2fffff,35.098833,-106.481379,s13-day-tmobile
+13,2026-11-24 13:12:30-07:00,T-Mobile,upload,5G,0.0,Mbps,4G LTE 5/1,1,-90,1.0,-1.0,0.0,False,True,False,8948d882a2fffff,35.098833,-106.481379,s13-day-tmobile
+13,2026-11-24 13:12:30-07:00,T-Mobile,upload,5G,0.0,Mbps,5G-NR 7/1,1,-90,1.0,-1.0,0.0,False,True,False,8948d882a2fffff,35.098833,-106.481379,s13-day-tmobile
+13,2026-11-24 13:12:30-07:00,T-Mobile,upload,5G,0.0,Mbps,5G-NR 35/3,0,-90,3.0,-3.0,0.0,False,True,False,8948d882a2fffff,35.098833,-106.481379,s13-day-tmobile
+13,2026-11-24 13:13:00-07:00,AT&T,download,4G,2.614,Mbps,4G LTE 5/1,1,-110,5.0,-2.386,0.52,False,True,False,8948d882a2fffff,35.098833,-106.481379,s13-day-att
+13,2026-11-24 13:13:00-07:00,AT&T,download,4G,2.614,Mbps,5G-NR 7/1,0,-120,7.0,-4.386,0.37,False,False,False,8948d882a2fffff,35.098833,-106.481379,s13-day-att
+13,2026-11-24 13:13:00-07:00,AT&T,upload,4G,0.0,Mbps,4G LTE 5/1,1,-110,1.0,-1.0,0.0,False,True,False,8948d882a2fffff,35.098833,-106.481379,s13-day-att
+13,2026-11-24 13:13:00-07:00,AT&T,upload,4G,0.0,Mbps,5G-NR 7/1,0,-120,1.0,-1.0,0.0,False,False,False,8948d882a2fffff,35.098833,-106.481379,s13-day-att
+14,2026-11-15 16:58:22-07:00,Verizon,download,4G,22.999,Mbps,4G LTE 5/1,1,-80,5.0,17.999,4.6,True,True,True,8948d88735bffff,35.149308,-106.528387,3d4ada0d-8a2b-47ec-8b15-70fb0a939ea7
+14,2026-11-15 16:58:22-07:00,Verizon,download,4G,22.999,Mbps,5G-NR 7/1,1,-70,7.0,15.999,3.29,True,False,False,8948d88735bffff,35.149308,-106.528387,3d4ada0d-8a2b-47ec-8b15-70fb0a939ea7
+14,2026-11-15 16:58:22-07:00,Verizon,download,4G,22.999,Mbps,5G-NR 35/3,1,-70,35.0,-12.001,0.66,False,False,False,8948d88735bffff,35.149308,-106.528387,3d4ada0d-8a2b-47ec-8b15-70fb0a939ea7
+14,2026-11-15 16:58:22-07:00,Verizon,upload,4G,18.205,Mbps,4G LTE 5/1,1,-80,1.0,17.205,18.2,True,True,True,8948d88735bffff,35.149308,-106.528387,3d4ada0d-8a2b-47ec-8b15-70fb0a939ea7
+14,2026-11-15 16:58:22-07:00,Verizon,upload,4G,18.205,Mbps,5G-NR 7/1,1,-70,1.0,17.205,18.2,True,False,False,8948d88735bffff,35.149308,-106.528387,3d4ada0d-8a2b-47ec-8b15-70fb0a939ea7
+14,2026-11-15 16:58:22-07:00,Verizon,upload,4G,18.205,Mbps,5G-NR 35/3,1,-70,3.0,15.205,6.07,True,False,False,8948d88735bffff,35.149308,-106.528387,3d4ada0d-8a2b-47ec-8b15-70fb0a939ea7
+14,2026-11-15 16:58:26-07:00,T-Mobile,download,5G,155.759,Mbps,4G LTE 5/1,1,-80,5.0,150.759,31.15,True,True,True,8948d88735bffff,35.149308,-106.528387,dc1b09cf-4ab8-4d09-b407-800cb072b68d
+14,2026-11-15 16:58:26-07:00,T-Mobile,download,5G,155.759,Mbps,5G-NR 7/1,1,-80,7.0,148.759,22.25,True,True,True,8948d88735bffff,35.149308,-106.528387,dc1b09cf-4ab8-4d09-b407-800cb072b68d
+14,2026-11-15 16:58:26-07:00,T-Mobile,download,5G,155.759,Mbps,5G-NR 35/3,1,-80,35.0,120.759,4.45,True,True,True,8948d88735bffff,35.149308,-106.528387,dc1b09cf-4ab8-4d09-b407-800cb072b68d
+14,2026-11-15 16:58:26-07:00,T-Mobile,upload,5G,6.623,Mbps,4G LTE 5/1,1,-80,1.0,5.623,6.62,True,True,True,8948d88735bffff,35.149308,-106.528387,dc1b09cf-4ab8-4d09-b407-800cb072b68d
+14,2026-11-15 16:58:26-07:00,T-Mobile,upload,5G,6.623,Mbps,5G-NR 7/1,1,-80,1.0,5.623,6.62,True,True,True,8948d88735bffff,35.149308,-106.528387,dc1b09cf-4ab8-4d09-b407-800cb072b68d
+14,2026-11-15 16:58:26-07:00,T-Mobile,upload,5G,6.623,Mbps,5G-NR 35/3,1,-80,3.0,3.623,2.21,True,True,True,8948d88735bffff,35.149308,-106.528387,dc1b09cf-4ab8-4d09-b407-800cb072b68d
+14,2026-11-15 16:59:09-07:00,AT&T,download,4G,14.386,Mbps,4G LTE 5/1,1,-90,5.0,9.386,2.88,True,True,True,8948d88735bffff,35.149308,-106.528387,2f974be6-ea16-40f5-9235-3ce98fdd44dd
+14,2026-11-15 16:59:09-07:00,AT&T,download,4G,14.386,Mbps,5G-NR 7/1,1,-110,7.0,7.386,2.06,True,False,False,8948d88735bffff,35.149308,-106.528387,2f974be6-ea16-40f5-9235-3ce98fdd44dd
+14,2026-11-15 16:59:09-07:00,AT&T,upload,4G,0.221,Mbps,4G LTE 5/1,1,-90,1.0,-0.779,0.22,False,True,False,8948d88735bffff,35.149308,-106.528387,2f974be6-ea16-40f5-9235-3ce98fdd44dd
+14,2026-11-15 16:59:09-07:00,AT&T,upload,4G,0.221,Mbps,5G-NR 7/1,1,-110,1.0,-0.779,0.22,False,False,False,8948d88735bffff,35.149308,-106.528387,2f974be6-ea16-40f5-9235-3ce98fdd44dd
+14,2026-11-24 08:40:00-07:00,Verizon,download,4G,25.438,Mbps,4G LTE 5/1,1,-80,5.0,20.438,5.09,True,True,True,8948d88735bffff,35.149307,-106.528411,s14-morning-verizon
+14,2026-11-24 08:40:00-07:00,Verizon,download,4G,25.438,Mbps,5G-NR 7/1,1,-70,7.0,18.438,3.63,True,False,False,8948d88735bffff,35.149307,-106.528411,s14-morning-verizon
+14,2026-11-24 08:40:00-07:00,Verizon,download,4G,25.438,Mbps,5G-NR 35/3,1,-70,35.0,-9.562,0.73,False,False,False,8948d88735bffff,35.149307,-106.528411,s14-morning-verizon
+14,2026-11-24 08:40:00-07:00,Verizon,upload,4G,18.884,Mbps,4G LTE 5/1,1,-80,1.0,17.884,18.88,True,True,True,8948d88735bffff,35.149307,-106.528411,s14-morning-verizon
+14,2026-11-24 08:40:00-07:00,Verizon,upload,4G,18.884,Mbps,5G-NR 7/1,1,-70,1.0,17.884,18.88,True,False,False,8948d88735bffff,35.149307,-106.528411,s14-morning-verizon
+14,2026-11-24 08:40:00-07:00,Verizon,upload,4G,18.884,Mbps,5G-NR 35/3,1,-70,3.0,15.884,6.29,True,False,False,8948d88735bffff,35.149307,-106.528411,s14-morning-verizon
+14,2026-11-24 08:40:30-07:00,T-Mobile,download,5G,172.275,Mbps,4G LTE 5/1,1,-80,5.0,167.275,34.46,True,True,True,8948d88735bffff,35.149307,-106.528411,s14-morning-tmobile
+14,2026-11-24 08:40:30-07:00,T-Mobile,download,5G,172.275,Mbps,5G-NR 7/1,1,-80,7.0,165.275,24.61,True,True,True,8948d88735bffff,35.149307,-106.528411,s14-morning-tmobile
+14,2026-11-24 08:40:30-07:00,T-Mobile,download,5G,172.275,Mbps,5G-NR 35/3,1,-80,35.0,137.275,4.92,True,True,True,8948d88735bffff,35.149307,-106.528411,s14-morning-tmobile
+14,2026-11-24 08:40:30-07:00,T-Mobile,upload,5G,6.87,Mbps,4G LTE 5/1,1,-80,1.0,5.87,6.87,True,True,True,8948d88735bffff,35.149307,-106.528411,s14-morning-tmobile
+14,2026-11-24 08:40:30-07:00,T-Mobile,upload,5G,6.87,Mbps,5G-NR 7/1,1,-80,1.0,5.87,6.87,True,True,True,8948d88735bffff,35.149307,-106.528411,s14-morning-tmobile
+14,2026-11-24 08:40:30-07:00,T-Mobile,upload,5G,6.87,Mbps,5G-NR 35/3,1,-80,3.0,3.87,2.29,True,True,True,8948d88735bffff,35.149307,-106.528411,s14-morning-tmobile
+14,2026-11-24 08:41:00-07:00,AT&T,download,4G,15.911,Mbps,4G LTE 5/1,1,-90,5.0,10.911,3.18,True,True,True,8948d88735bffff,35.149307,-106.528411,s14-morning-att
+14,2026-11-24 08:41:00-07:00,AT&T,download,4G,15.911,Mbps,5G-NR 7/1,1,-110,7.0,8.911,2.27,True,False,False,8948d88735bffff,35.149307,-106.528411,s14-morning-att
+14,2026-11-24 08:41:00-07:00,AT&T,upload,4G,0.23,Mbps,4G LTE 5/1,1,-90,1.0,-0.77,0.23,False,True,False,8948d88735bffff,35.149307,-106.528411,s14-morning-att
+14,2026-11-24 08:41:00-07:00,AT&T,upload,4G,0.23,Mbps,5G-NR 7/1,1,-110,1.0,-0.77,0.23,False,False,False,8948d88735bffff,35.149307,-106.528411,s14-morning-att
+14,2026-11-24 13:23:00-07:00,Verizon,download,4G,22.61,Mbps,4G LTE 5/1,1,-80,5.0,17.61,4.52,True,True,True,8948d88735bffff,35.149306,-106.528363,s14-day-verizon
+14,2026-11-24 13:23:00-07:00,Verizon,download,4G,22.61,Mbps,5G-NR 7/1,1,-70,7.0,15.61,3.23,True,False,False,8948d88735bffff,35.149306,-106.528363,s14-day-verizon
+14,2026-11-24 13:23:00-07:00,Verizon,download,4G,22.61,Mbps,5G-NR 35/3,1,-70,35.0,-12.39,0.65,False,False,False,8948d88735bffff,35.149306,-106.528363,s14-day-verizon
+14,2026-11-24 13:23:00-07:00,Verizon,upload,4G,17.693,Mbps,4G LTE 5/1,1,-80,1.0,16.693,17.69,True,True,True,8948d88735bffff,35.149306,-106.528363,s14-day-verizon
+14,2026-11-24 13:23:00-07:00,Verizon,upload,4G,17.693,Mbps,5G-NR 7/1,1,-70,1.0,16.693,17.69,True,False,False,8948d88735bffff,35.149306,-106.528363,s14-day-verizon
+14,2026-11-24 13:23:00-07:00,Verizon,upload,4G,17.693,Mbps,5G-NR 35/3,1,-70,3.0,14.693,5.9,True,False,False,8948d88735bffff,35.149306,-106.528363,s14-day-verizon
+14,2026-11-24 13:23:30-07:00,T-Mobile,download,5G,153.12,Mbps,4G LTE 5/1,1,-80,5.0,148.12,30.62,True,True,True,8948d88735bffff,35.149306,-106.528363,s14-day-tmobile
+14,2026-11-24 13:23:30-07:00,T-Mobile,download,5G,153.12,Mbps,5G-NR 7/1,1,-80,7.0,146.12,21.87,True,True,True,8948d88735bffff,35.149306,-106.528363,s14-day-tmobile
+14,2026-11-24 13:23:30-07:00,T-Mobile,download,5G,153.12,Mbps,5G-NR 35/3,1,-80,35.0,118.12,4.37,True,True,True,8948d88735bffff,35.149306,-106.528363,s14-day-tmobile
+14,2026-11-24 13:23:30-07:00,T-Mobile,upload,5G,6.437,Mbps,4G LTE 5/1,1,-80,1.0,5.437,6.44,True,True,True,8948d88735bffff,35.149306,-106.528363,s14-day-tmobile
+14,2026-11-24 13:23:30-07:00,T-Mobile,upload,5G,6.437,Mbps,5G-NR 7/1,1,-80,1.0,5.437,6.44,True,True,True,8948d88735bffff,35.149306,-106.528363,s14-day-tmobile
+14,2026-11-24 13:23:30-07:00,T-Mobile,upload,5G,6.437,Mbps,5G-NR 35/3,1,-80,3.0,3.437,2.15,True,True,True,8948d88735bffff,35.149306,-106.528363,s14-day-tmobile
+14,2026-11-24 13:24:00-07:00,AT&T,download,4G,14.142,Mbps,4G LTE 5/1,1,-90,5.0,9.142,2.83,True,True,True,8948d88735bffff,35.149306,-106.528363,s14-day-att
+14,2026-11-24 13:24:00-07:00,AT&T,download,4G,14.142,Mbps,5G-NR 7/1,1,-110,7.0,7.142,2.02,True,False,False,8948d88735bffff,35.149306,-106.528363,s14-day-att
+14,2026-11-24 13:24:00-07:00,AT&T,upload,4G,0.216,Mbps,4G LTE 5/1,1,-90,1.0,-0.784,0.22,False,True,False,8948d88735bffff,35.149306,-106.528363,s14-day-att
+14,2026-11-24 13:24:00-07:00,AT&T,upload,4G,0.216,Mbps,5G-NR 7/1,1,-110,1.0,-0.784,0.22,False,False,False,8948d88735bffff,35.149306,-106.528363,s14-day-att
+15,2026-11-22 14:18:26-07:00,AT&T,download,5G,64.0,Mbps,4G LTE 5/1,1,-90,5.0,59.0,12.8,True,True,True,8948d882d2fffff,35.078491,-106.530843,screenshot-att-20261122-141748
+15,2026-11-22 14:18:26-07:00,AT&T,download,5G,64.0,Mbps,5G-NR 7/1,1,-100,7.0,57.0,9.14,True,True,True,8948d882d2fffff,35.078491,-106.530843,screenshot-att-20261122-141748
+15,2026-11-22 14:18:26-07:00,AT&T,upload,5G,6.0,Mbps,4G LTE 5/1,1,-90,1.0,5.0,6.0,True,True,True,8948d882d2fffff,35.078491,-106.530843,screenshot-att-20261122-141748
+15,2026-11-22 14:18:26-07:00,AT&T,upload,5G,6.0,Mbps,5G-NR 7/1,1,-100,1.0,5.0,6.0,True,True,True,8948d882d2fffff,35.078491,-106.530843,screenshot-att-20261122-141748
+15,2026-11-22 14:18:35-07:00,T-Mobile,download,5G,89.0,Mbps,4G LTE 5/1,1,-70,5.0,84.0,17.8,True,True,True,8948d882d2fffff,35.078491,-106.530843,screenshot-t-mobile-20261122-141810
+15,2026-11-22 14:18:35-07:00,T-Mobile,download,5G,89.0,Mbps,5G-NR 7/1,1,-70,7.0,82.0,12.71,True,True,True,8948d882d2fffff,35.078491,-106.530843,screenshot-t-mobile-20261122-141810
+15,2026-11-22 14:18:35-07:00,T-Mobile,download,5G,89.0,Mbps,5G-NR 35/3,1,-70,35.0,54.0,2.54,True,True,True,8948d882d2fffff,35.078491,-106.530843,screenshot-t-mobile-20261122-141810
+15,2026-11-22 14:18:35-07:00,T-Mobile,upload,5G,2.0,Mbps,4G LTE 5/1,1,-70,1.0,1.0,2.0,True,True,True,8948d882d2fffff,35.078491,-106.530843,screenshot-t-mobile-20261122-141810
+15,2026-11-22 14:18:35-07:00,T-Mobile,upload,5G,2.0,Mbps,5G-NR 7/1,1,-70,1.0,1.0,2.0,True,True,True,8948d882d2fffff,35.078491,-106.530843,screenshot-t-mobile-20261122-141810
+15,2026-11-22 14:18:35-07:00,T-Mobile,upload,5G,2.0,Mbps,5G-NR 35/3,1,-70,3.0,-1.0,0.67,False,True,False,8948d882d2fffff,35.078491,-106.530843,screenshot-t-mobile-20261122-141810
+15,2026-11-22 14:19:05-07:00,Verizon,download,4G,76.905,Mbps,4G LTE 5/1,1,-70,5.0,71.905,15.38,True,True,True,8948d882d2fffff,35.078491,-106.530843,s15-p20-verizon
+15,2026-11-22 14:19:05-07:00,Verizon,download,4G,76.905,Mbps,5G-NR 7/1,1,-70,7.0,69.905,10.99,True,False,False,8948d882d2fffff,35.078491,-106.530843,s15-p20-verizon
+15,2026-11-22 14:19:05-07:00,Verizon,download,4G,76.905,Mbps,5G-NR 35/3,1,-70,35.0,41.905,2.2,True,False,False,8948d882d2fffff,35.078491,-106.530843,s15-p20-verizon
+15,2026-11-22 14:19:05-07:00,Verizon,upload,4G,4.048,Mbps,4G LTE 5/1,1,-70,1.0,3.048,4.05,True,True,True,8948d882d2fffff,35.078491,-106.530843,s15-p20-verizon
+15,2026-11-22 14:19:05-07:00,Verizon,upload,4G,4.048,Mbps,5G-NR 7/1,1,-70,1.0,3.048,4.05,True,False,False,8948d882d2fffff,35.078491,-106.530843,s15-p20-verizon
+15,2026-11-22 14:19:05-07:00,Verizon,upload,4G,4.048,Mbps,5G-NR 35/3,1,-70,3.0,1.048,1.35,True,False,False,8948d882d2fffff,35.078491,-106.530843,s15-p20-verizon
+15,2026-11-24 08:50:00-07:00,Verizon,download,4G,84.453,Mbps,4G LTE 5/1,1,-70,5.0,79.453,16.89,True,True,True,8948d882d2fffff,35.078472,-106.530841,s15-morning-verizon
+15,2026-11-24 08:50:00-07:00,Verizon,download,4G,84.453,Mbps,5G-NR 7/1,1,-70,7.0,77.453,12.06,True,False,False,8948d882d2fffff,35.078472,-106.530841,s15-morning-verizon
+15,2026-11-24 08:50:00-07:00,Verizon,download,4G,84.453,Mbps,5G-NR 35/3,1,-70,35.0,49.453,2.41,True,False,False,8948d882d2fffff,35.078472,-106.530841,s15-morning-verizon
+15,2026-11-24 08:50:00-07:00,Verizon,upload,4G,4.207,Mbps,4G LTE 5/1,1,-70,1.0,3.207,4.21,True,True,True,8948d882d2fffff,35.078472,-106.530841,s15-morning-verizon
+15,2026-11-24 08:50:00-07:00,Verizon,upload,4G,4.207,Mbps,5G-NR 7/1,1,-70,1.0,3.207,4.21,True,False,False,8948d882d2fffff,35.078472,-106.530841,s15-morning-verizon
+15,2026-11-24 08:50:00-07:00,Verizon,upload,4G,4.207,Mbps,5G-NR 35/3,1,-70,3.0,1.207,1.4,True,False,False,8948d882d2fffff,35.078472,-106.530841,s15-morning-verizon
+15,2026-11-24 08:50:30-07:00,T-Mobile,download,5G,97.736,Mbps,4G LTE 5/1,1,-70,5.0,92.736,19.55,True,True,True,8948d882d2fffff,35.078472,-106.530841,s15-morning-tmobile
+15,2026-11-24 08:50:30-07:00,T-Mobile,download,5G,97.736,Mbps,5G-NR 7/1,1,-70,7.0,90.736,13.96,True,True,True,8948d882d2fffff,35.078472,-106.530841,s15-morning-tmobile
+15,2026-11-24 08:50:30-07:00,T-Mobile,download,5G,97.736,Mbps,5G-NR 35/3,1,-70,35.0,62.736,2.79,True,True,True,8948d882d2fffff,35.078472,-106.530841,s15-morning-tmobile
+15,2026-11-24 08:50:30-07:00,T-Mobile,upload,5G,2.079,Mbps,4G LTE 5/1,1,-70,1.0,1.079,2.08,True,True,True,8948d882d2fffff,35.078472,-106.530841,s15-morning-tmobile
+15,2026-11-24 08:50:30-07:00,T-Mobile,upload,5G,2.079,Mbps,5G-NR 7/1,1,-70,1.0,1.079,2.08,True,True,True,8948d882d2fffff,35.078472,-106.530841,s15-morning-tmobile
+15,2026-11-24 08:50:30-07:00,T-Mobile,upload,5G,2.079,Mbps,5G-NR 35/3,1,-70,3.0,-0.921,0.69,False,True,False,8948d882d2fffff,35.078472,-106.530841,s15-morning-tmobile
+15,2026-11-24 08:51:00-07:00,AT&T,download,5G,70.282,Mbps,4G LTE 5/1,1,-90,5.0,65.282,14.06,True,True,True,8948d882d2fffff,35.078472,-106.530841,s15-morning-att
+15,2026-11-24 08:51:00-07:00,AT&T,download,5G,70.282,Mbps,5G-NR 7/1,1,-100,7.0,63.282,10.04,True,True,True,8948d882d2fffff,35.078472,-106.530841,s15-morning-att
+15,2026-11-24 08:51:00-07:00,AT&T,upload,5G,6.236,Mbps,4G LTE 5/1,1,-90,1.0,5.236,6.24,True,True,True,8948d882d2fffff,35.078472,-106.530841,s15-morning-att
+15,2026-11-24 08:51:00-07:00,AT&T,upload,5G,6.236,Mbps,5G-NR 7/1,1,-100,1.0,5.236,6.24,True,True,True,8948d882d2fffff,35.078472,-106.530841,s15-morning-att
+15,2026-11-24 18:34:00-07:00,Verizon,download,4G,79.213,Mbps,4G LTE 5/1,1,-70,5.0,74.213,15.84,True,True,True,8948d882d2fffff,35.078505,-106.530878,s15-evening-verizon
+15,2026-11-24 18:34:00-07:00,Verizon,download,4G,79.213,Mbps,5G-NR 7/1,1,-70,7.0,72.213,11.32,True,False,False,8948d882d2fffff,35.078505,-106.530878,s15-evening-verizon
+15,2026-11-24 18:34:00-07:00,Verizon,download,4G,79.213,Mbps,5G-NR 35/3,1,-70,35.0,44.213,2.26,True,False,False,8948d882d2fffff,35.078505,-106.530878,s15-evening-verizon
+15,2026-11-24 18:34:00-07:00,Verizon,upload,4G,4.348,Mbps,4G LTE 5/1,1,-70,1.0,3.348,4.35,True,True,True,8948d882d2fffff,35.078505,-106.530878,s15-evening-verizon
+15,2026-11-24 18:34:00-07:00,Verizon,upload,4G,4.348,Mbps,5G-NR 7/1,1,-70,1.0,3.348,4.35,True,False,False,8948d882d2fffff,35.078505,-106.530878,s15-evening-verizon
+15,2026-11-24 18:34:00-07:00,Verizon,upload,4G,4.348,Mbps,5G-NR 35/3,1,-70,3.0,1.348,1.45,True,False,False,8948d882d2fffff,35.078505,-106.530878,s15-evening-verizon
+15,2026-11-24 18:34:30-07:00,T-Mobile,download,5G,91.671,Mbps,4G LTE 5/1,1,-70,5.0,86.671,18.33,True,True,True,8948d882d2fffff,35.078505,-106.530878,s15-evening-tmobile
+15,2026-11-24 18:34:30-07:00,T-Mobile,download,5G,91.671,Mbps,5G-NR 7/1,1,-70,7.0,84.671,13.1,True,True,True,8948d882d2fffff,35.078505,-106.530878,s15-evening-tmobile
+15,2026-11-24 18:34:30-07:00,T-Mobile,download,5G,91.671,Mbps,5G-NR 35/3,1,-70,35.0,56.671,2.62,True,True,True,8948d882d2fffff,35.078505,-106.530878,s15-evening-tmobile
+15,2026-11-24 18:34:30-07:00,T-Mobile,upload,5G,2.148,Mbps,4G LTE 5/1,1,-70,1.0,1.148,2.15,True,True,True,8948d882d2fffff,35.078505,-106.530878,s15-evening-tmobile
+15,2026-11-24 18:34:30-07:00,T-Mobile,upload,5G,2.148,Mbps,5G-NR 7/1,1,-70,1.0,1.148,2.15,True,True,True,8948d882d2fffff,35.078505,-106.530878,s15-evening-tmobile
+15,2026-11-24 18:34:30-07:00,T-Mobile,upload,5G,2.148,Mbps,5G-NR 35/3,1,-70,3.0,-0.852,0.72,False,True,False,8948d882d2fffff,35.078505,-106.530878,s15-evening-tmobile
+15,2026-11-24 18:35:00-07:00,AT&T,download,5G,65.921,Mbps,4G LTE 5/1,1,-90,5.0,60.921,13.18,True,True,True,8948d882d2fffff,35.078505,-106.530878,s15-evening-att
+15,2026-11-24 18:35:00-07:00,AT&T,download,5G,65.921,Mbps,5G-NR 7/1,1,-100,7.0,58.921,9.42,True,True,True,8948d882d2fffff,35.078505,-106.530878,s15-evening-att
+15,2026-11-24 18:35:00-07:00,AT&T,upload,5G,6.444,Mbps,4G LTE 5/1,1,-90,1.0,5.444,6.44,True,True,True,8948d882d2fffff,35.078505,-106.530878,s15-evening-att
+15,2026-11-24 18:35:00-07:00,AT&T,upload,5G,6.444,Mbps,5G-NR 7/1,1,-100,1.0,5.444,6.44,True,True,True,8948d882d2fffff,35.078505,-106.530878,s15-evening-att
+16,2026-11-22 15:06:40-07:00,AT&T,download,5G,39.0,Mbps,4G LTE 5/1,1,-80,5.0,34.0,7.8,True,True,True,8948d894a0bffff,35.075297,-106.620863,screenshot-att-20261122-150611
+16,2026-11-22 15:06:40-07:00,AT&T,download,5G,39.0,Mbps,5G-NR 7/1,1,-100,7.0,32.0,5.57,True,True,True,8948d894a0bffff,35.075297,-106.620863,screenshot-att-20261122-150611
+16,2026-11-22 15:06:40-07:00,AT&T,upload,5G,4.0,Mbps,4G LTE 5/1,1,-80,1.0,3.0,4.0,True,True,True,8948d894a0bffff,35.075297,-106.620863,screenshot-att-20261122-150611
+16,2026-11-22 15:06:40-07:00,AT&T,upload,5G,4.0,Mbps,5G-NR 7/1,1,-100,1.0,3.0,4.0,True,True,True,8948d894a0bffff,35.075297,-106.620863,screenshot-att-20261122-150611
+16,2026-11-22 15:06:50-07:00,T-Mobile,download,5G,153.0,Mbps,4G LTE 5/1,1,-70,5.0,148.0,30.6,True,True,True,8948d894a0bffff,35.075297,-106.620863,screenshot-t-mobile-20261122-150551
+16,2026-11-22 15:06:50-07:00,T-Mobile,download,5G,153.0,Mbps,5G-NR 7/1,1,-70,7.0,146.0,21.86,True,True,True,8948d894a0bffff,35.075297,-106.620863,screenshot-t-mobile-20261122-150551
+16,2026-11-22 15:06:50-07:00,T-Mobile,download,5G,153.0,Mbps,5G-NR 35/3,1,-70,35.0,118.0,4.37,True,True,True,8948d894a0bffff,35.075297,-106.620863,screenshot-t-mobile-20261122-150551
+16,2026-11-22 15:06:50-07:00,T-Mobile,upload,5G,27.0,Mbps,4G LTE 5/1,1,-70,1.0,26.0,27.0,True,True,True,8948d894a0bffff,35.075297,-106.620863,screenshot-t-mobile-20261122-150551
+16,2026-11-22 15:06:50-07:00,T-Mobile,upload,5G,27.0,Mbps,5G-NR 7/1,1,-70,1.0,26.0,27.0,True,True,True,8948d894a0bffff,35.075297,-106.620863,screenshot-t-mobile-20261122-150551
+16,2026-11-22 15:06:50-07:00,T-Mobile,upload,5G,27.0,Mbps,5G-NR 35/3,1,-70,3.0,24.0,9.0,True,True,True,8948d894a0bffff,35.075297,-106.620863,screenshot-t-mobile-20261122-150551
+16,2026-11-22 15:07:20-07:00,Verizon,download,4G,99.626,Mbps,4G LTE 5/1,1,-70,5.0,94.626,19.93,True,True,True,8948d894a0bffff,35.075297,-106.620863,s16-p21-verizon
+16,2026-11-22 15:07:20-07:00,Verizon,download,4G,99.626,Mbps,5G-NR 7/1,1,-80,7.0,92.626,14.23,True,False,False,8948d894a0bffff,35.075297,-106.620863,s16-p21-verizon
+16,2026-11-22 15:07:20-07:00,Verizon,download,4G,99.626,Mbps,5G-NR 35/3,1,-80,35.0,64.626,2.85,True,False,False,8948d894a0bffff,35.075297,-106.620863,s16-p21-verizon
+16,2026-11-22 15:07:20-07:00,Verizon,upload,4G,17.486,Mbps,4G LTE 5/1,1,-70,1.0,16.486,17.49,True,True,True,8948d894a0bffff,35.075297,-106.620863,s16-p21-verizon
+16,2026-11-22 15:07:20-07:00,Verizon,upload,4G,17.486,Mbps,5G-NR 7/1,1,-80,1.0,16.486,17.49,True,False,False,8948d894a0bffff,35.075297,-106.620863,s16-p21-verizon
+16,2026-11-22 15:07:20-07:00,Verizon,upload,4G,17.486,Mbps,5G-NR 35/3,1,-80,3.0,14.486,5.83,True,False,False,8948d894a0bffff,35.075297,-106.620863,s16-p21-verizon
+16,2026-11-24 09:00:00-07:00,Verizon,download,4G,108.21,Mbps,4G LTE 5/1,1,-70,5.0,103.21,21.64,True,True,True,8948d894a0bffff,35.075301,-106.620875,s16-morning-verizon
+16,2026-11-24 09:00:00-07:00,Verizon,download,4G,108.21,Mbps,5G-NR 7/1,1,-80,7.0,101.21,15.46,True,False,False,8948d894a0bffff,35.075301,-106.620875,s16-morning-verizon
+16,2026-11-24 09:00:00-07:00,Verizon,download,4G,108.21,Mbps,5G-NR 35/3,1,-80,35.0,73.21,3.09,True,False,False,8948d894a0bffff,35.075301,-106.620875,s16-morning-verizon
+16,2026-11-24 09:00:00-07:00,Verizon,upload,4G,19.226,Mbps,4G LTE 5/1,1,-70,1.0,18.226,19.23,True,True,True,8948d894a0bffff,35.075301,-106.620875,s16-morning-verizon
+16,2026-11-24 09:00:00-07:00,Verizon,upload,4G,19.226,Mbps,5G-NR 7/1,1,-80,1.0,18.226,19.23,True,False,False,8948d894a0bffff,35.075301,-106.620875,s16-morning-verizon
+16,2026-11-24 09:00:00-07:00,Verizon,upload,4G,19.226,Mbps,5G-NR 35/3,1,-80,3.0,16.226,6.41,True,False,False,8948d894a0bffff,35.075301,-106.620875,s16-morning-verizon
+16,2026-11-24 09:00:30-07:00,T-Mobile,download,5G,166.182,Mbps,4G LTE 5/1,1,-70,5.0,161.182,33.24,True,True,True,8948d894a0bffff,35.075301,-106.620875,s16-morning-tmobile
+16,2026-11-24 09:00:30-07:00,T-Mobile,download,5G,166.182,Mbps,5G-NR 7/1,1,-70,7.0,159.182,23.74,True,True,True,8948d894a0bffff,35.075301,-106.620875,s16-morning-tmobile
+16,2026-11-24 09:00:30-07:00,T-Mobile,download,5G,166.182,Mbps,5G-NR 35/3,1,-70,35.0,131.182,4.75,True,True,True,8948d894a0bffff,35.075301,-106.620875,s16-morning-tmobile
+16,2026-11-24 09:00:30-07:00,T-Mobile,upload,5G,29.686,Mbps,4G LTE 5/1,1,-70,1.0,28.686,29.69,True,True,True,8948d894a0bffff,35.075301,-106.620875,s16-morning-tmobile
+16,2026-11-24 09:00:30-07:00,T-Mobile,upload,5G,29.686,Mbps,5G-NR 7/1,1,-70,1.0,28.686,29.69,True,True,True,8948d894a0bffff,35.075301,-106.620875,s16-morning-tmobile
+16,2026-11-24 09:00:30-07:00,T-Mobile,upload,5G,29.686,Mbps,5G-NR 35/3,1,-70,3.0,26.686,9.9,True,True,True,8948d894a0bffff,35.075301,-106.620875,s16-morning-tmobile
+16,2026-11-24 09:01:00-07:00,AT&T,download,5G,42.36,Mbps,4G LTE 5/1,1,-80,5.0,37.36,8.47,True,True,True,8948d894a0bffff,35.075301,-106.620875,s16-morning-att
+16,2026-11-24 09:01:00-07:00,AT&T,download,5G,42.36,Mbps,5G-NR 7/1,1,-100,7.0,35.36,6.05,True,True,True,8948d894a0bffff,35.075301,-106.620875,s16-morning-att
+16,2026-11-24 09:01:00-07:00,AT&T,upload,5G,4.398,Mbps,4G LTE 5/1,1,-80,1.0,3.398,4.4,True,True,True,8948d894a0bffff,35.075301,-106.620875,s16-morning-att
+16,2026-11-24 09:01:00-07:00,AT&T,upload,5G,4.398,Mbps,5G-NR 7/1,1,-100,1.0,3.398,4.4,True,True,True,8948d894a0bffff,35.075301,-106.620875,s16-morning-att
+16,2026-11-24 18:45:00-07:00,Verizon,download,4G,104.82,Mbps,4G LTE 5/1,1,-70,5.0,99.82,20.96,True,True,True,8948d894a0bffff,35.075257,-106.620866,s16-evening-verizon
+16,2026-11-24 18:45:00-07:00,Verizon,download,4G,104.82,Mbps,5G-NR 7/1,1,-80,7.0,97.82,14.97,True,False,False,8948d894a0bffff,35.075257,-106.620866,s16-evening-verizon
+16,2026-11-24 18:45:00-07:00,Verizon,download,4G,104.82,Mbps,5G-NR 35/3,1,-80,35.0,69.82,2.99,True,False,False,8948d894a0bffff,35.075257,-106.620866,s16-evening-verizon
+16,2026-11-24 18:45:00-07:00,Verizon,upload,4G,18.219,Mbps,4G LTE 5/1,1,-70,1.0,17.219,18.22,True,True,True,8948d894a0bffff,35.075257,-106.620866,s16-evening-verizon
+16,2026-11-24 18:45:00-07:00,Verizon,upload,4G,18.219,Mbps,5G-NR 7/1,1,-80,1.0,17.219,18.22,True,False,False,8948d894a0bffff,35.075257,-106.620866,s16-evening-verizon
+16,2026-11-24 18:45:00-07:00,Verizon,upload,4G,18.219,Mbps,5G-NR 35/3,1,-80,3.0,15.219,6.07,True,False,False,8948d894a0bffff,35.075257,-106.620866,s16-evening-verizon
+16,2026-11-24 18:45:30-07:00,T-Mobile,download,5G,160.976,Mbps,4G LTE 5/1,1,-70,5.0,155.976,32.2,True,True,True,8948d894a0bffff,35.075257,-106.620866,s16-evening-tmobile
+16,2026-11-24 18:45:30-07:00,T-Mobile,download,5G,160.976,Mbps,5G-NR 7/1,1,-70,7.0,153.976,23.0,True,True,True,8948d894a0bffff,35.075257,-106.620866,s16-evening-tmobile
+16,2026-11-24 18:45:30-07:00,T-Mobile,download,5G,160.976,Mbps,5G-NR 35/3,1,-70,35.0,125.976,4.6,True,True,True,8948d894a0bffff,35.075257,-106.620866,s16-evening-tmobile
+16,2026-11-24 18:45:30-07:00,T-Mobile,upload,5G,28.132,Mbps,4G LTE 5/1,1,-70,1.0,27.132,28.13,True,True,True,8948d894a0bffff,35.075257,-106.620866,s16-evening-tmobile
+16,2026-11-24 18:45:30-07:00,T-Mobile,upload,5G,28.132,Mbps,5G-NR 7/1,1,-70,1.0,27.132,28.13,True,True,True,8948d894a0bffff,35.075257,-106.620866,s16-evening-tmobile
+16,2026-11-24 18:45:30-07:00,T-Mobile,upload,5G,28.132,Mbps,5G-NR 35/3,1,-70,3.0,25.132,9.38,True,True,True,8948d894a0bffff,35.075257,-106.620866,s16-evening-tmobile
+16,2026-11-24 18:46:00-07:00,AT&T,download,5G,41.033,Mbps,4G LTE 5/1,1,-80,5.0,36.033,8.21,True,True,True,8948d894a0bffff,35.075257,-106.620866,s16-evening-att
+16,2026-11-24 18:46:00-07:00,AT&T,download,5G,41.033,Mbps,5G-NR 7/1,1,-100,7.0,34.033,5.86,True,True,True,8948d894a0bffff,35.075257,-106.620866,s16-evening-att
+16,2026-11-24 18:46:00-07:00,AT&T,upload,5G,4.168,Mbps,4G LTE 5/1,1,-80,1.0,3.168,4.17,True,True,True,8948d894a0bffff,35.075257,-106.620866,s16-evening-att
+16,2026-11-24 18:46:00-07:00,AT&T,upload,5G,4.168,Mbps,5G-NR 7/1,1,-100,1.0,3.168,4.17,True,True,True,8948d894a0bffff,35.075257,-106.620866,s16-evening-att
+17,2026-11-22 15:57:27-07:00,AT&T,download,5G,433.0,Mbps,4G LTE 5/1,1,-90,5.0,428.0,86.6,True,True,True,8948d8844c3ffff,35.147154,-106.585266,screenshot-att-20261122-155646
+17,2026-11-22 15:57:27-07:00,AT&T,download,5G,433.0,Mbps,5G-NR 7/1,1,-110,7.0,426.0,61.86,True,True,True,8948d8844c3ffff,35.147154,-106.585266,screenshot-att-20261122-155646
+17,2026-11-22 15:57:27-07:00,AT&T,download,5G,433.0,Mbps,5G-NR 35/3,1,-110,35.0,398.0,12.37,True,True,True,8948d8844c3ffff,35.147154,-106.585266,screenshot-att-20261122-155646
+17,2026-11-22 15:57:27-07:00,AT&T,upload,5G,34.0,Mbps,4G LTE 5/1,1,-90,1.0,33.0,34.0,True,True,True,8948d8844c3ffff,35.147154,-106.585266,screenshot-att-20261122-155646
+17,2026-11-22 15:57:27-07:00,AT&T,upload,5G,34.0,Mbps,5G-NR 7/1,1,-110,1.0,33.0,34.0,True,True,True,8948d8844c3ffff,35.147154,-106.585266,screenshot-att-20261122-155646
+17,2026-11-22 15:57:27-07:00,AT&T,upload,5G,34.0,Mbps,5G-NR 35/3,1,-110,3.0,31.0,11.33,True,True,True,8948d8844c3ffff,35.147154,-106.585266,screenshot-att-20261122-155646
+17,2026-11-22 15:58:01-07:00,T-Mobile,download,5G,71.0,Mbps,4G LTE 5/1,1,-80,5.0,66.0,14.2,True,True,True,8948d8844c3ffff,35.147154,-106.585266,screenshot-t-mobile-20261122-155717
+17,2026-11-22 15:58:01-07:00,T-Mobile,download,5G,71.0,Mbps,5G-NR 7/1,1,-80,7.0,64.0,10.14,True,True,True,8948d8844c3ffff,35.147154,-106.585266,screenshot-t-mobile-20261122-155717
+17,2026-11-22 15:58:01-07:00,T-Mobile,download,5G,71.0,Mbps,5G-NR 35/3,1,-80,35.0,36.0,2.03,True,True,True,8948d8844c3ffff,35.147154,-106.585266,screenshot-t-mobile-20261122-155717
+17,2026-11-22 15:58:01-07:00,T-Mobile,upload,5G,29.0,Mbps,4G LTE 5/1,1,-80,1.0,28.0,29.0,True,True,True,8948d8844c3ffff,35.147154,-106.585266,screenshot-t-mobile-20261122-155717
+17,2026-11-22 15:58:01-07:00,T-Mobile,upload,5G,29.0,Mbps,5G-NR 7/1,1,-80,1.0,28.0,29.0,True,True,True,8948d8844c3ffff,35.147154,-106.585266,screenshot-t-mobile-20261122-155717
+17,2026-11-22 15:58:01-07:00,T-Mobile,upload,5G,29.0,Mbps,5G-NR 35/3,1,-80,3.0,26.0,9.67,True,True,True,8948d8844c3ffff,35.147154,-106.585266,screenshot-t-mobile-20261122-155717
+17,2026-11-22 15:58:31-07:00,Verizon,download,4G,270.304,Mbps,4G LTE 5/1,1,-60,5.0,265.304,54.06,True,True,True,8948d8844c3ffff,35.147154,-106.585266,s17-p22-verizon
+17,2026-11-22 15:58:31-07:00,Verizon,download,4G,270.304,Mbps,5G-NR 7/1,1,-70,7.0,263.304,38.61,True,False,False,8948d8844c3ffff,35.147154,-106.585266,s17-p22-verizon
+17,2026-11-22 15:58:31-07:00,Verizon,download,4G,270.304,Mbps,5G-NR 35/3,1,-70,35.0,235.304,7.72,True,False,False,8948d8844c3ffff,35.147154,-106.585266,s17-p22-verizon
+17,2026-11-22 15:58:31-07:00,Verizon,upload,4G,31.745,Mbps,4G LTE 5/1,1,-60,1.0,30.745,31.74,True,True,True,8948d8844c3ffff,35.147154,-106.585266,s17-p22-verizon
+17,2026-11-22 15:58:31-07:00,Verizon,upload,4G,31.745,Mbps,5G-NR 7/1,1,-70,1.0,30.745,31.74,True,False,False,8948d8844c3ffff,35.147154,-106.585266,s17-p22-verizon
+17,2026-11-22 15:58:31-07:00,Verizon,upload,4G,31.745,Mbps,5G-NR 35/3,1,-70,3.0,28.745,10.58,True,False,False,8948d8844c3ffff,35.147154,-106.585266,s17-p22-verizon
+17,2026-11-24 09:10:00-07:00,Verizon,download,4G,287.326,Mbps,4G LTE 5/1,1,-60,5.0,282.326,57.47,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-verizon
+17,2026-11-24 09:10:00-07:00,Verizon,download,4G,287.326,Mbps,5G-NR 7/1,1,-70,7.0,280.326,41.05,True,False,False,8948d8844c3ffff,35.147154,-106.585294,s17-morning-verizon
+17,2026-11-24 09:10:00-07:00,Verizon,download,4G,287.326,Mbps,5G-NR 35/3,1,-70,35.0,252.326,8.21,True,False,False,8948d8844c3ffff,35.147154,-106.585294,s17-morning-verizon
+17,2026-11-24 09:10:00-07:00,Verizon,upload,4G,34.555,Mbps,4G LTE 5/1,1,-60,1.0,33.555,34.56,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-verizon
+17,2026-11-24 09:10:00-07:00,Verizon,upload,4G,34.555,Mbps,5G-NR 7/1,1,-70,1.0,33.555,34.56,True,False,False,8948d8844c3ffff,35.147154,-106.585294,s17-morning-verizon
+17,2026-11-24 09:10:00-07:00,Verizon,upload,4G,34.555,Mbps,5G-NR 35/3,1,-70,3.0,31.555,11.52,True,False,False,8948d8844c3ffff,35.147154,-106.585294,s17-morning-verizon
+17,2026-11-24 09:10:30-07:00,T-Mobile,download,5G,75.471,Mbps,4G LTE 5/1,1,-80,5.0,70.471,15.09,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-tmobile
+17,2026-11-24 09:10:30-07:00,T-Mobile,download,5G,75.471,Mbps,5G-NR 7/1,1,-80,7.0,68.471,10.78,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-tmobile
+17,2026-11-24 09:10:30-07:00,T-Mobile,download,5G,75.471,Mbps,5G-NR 35/3,1,-80,35.0,40.471,2.16,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-tmobile
+17,2026-11-24 09:10:30-07:00,T-Mobile,upload,5G,31.568,Mbps,4G LTE 5/1,1,-80,1.0,30.568,31.57,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-tmobile
+17,2026-11-24 09:10:30-07:00,T-Mobile,upload,5G,31.568,Mbps,5G-NR 7/1,1,-80,1.0,30.568,31.57,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-tmobile
+17,2026-11-24 09:10:30-07:00,T-Mobile,upload,5G,31.568,Mbps,5G-NR 35/3,1,-80,3.0,28.568,10.52,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-tmobile
+17,2026-11-24 09:11:00-07:00,AT&T,download,5G,460.267,Mbps,4G LTE 5/1,1,-90,5.0,455.267,92.05,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-att
+17,2026-11-24 09:11:00-07:00,AT&T,download,5G,460.267,Mbps,5G-NR 7/1,1,-110,7.0,453.267,65.75,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-att
+17,2026-11-24 09:11:00-07:00,AT&T,download,5G,460.267,Mbps,5G-NR 35/3,1,-110,35.0,425.267,13.15,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-att
+17,2026-11-24 09:11:00-07:00,AT&T,upload,5G,37.01,Mbps,4G LTE 5/1,1,-90,1.0,36.01,37.01,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-att
+17,2026-11-24 09:11:00-07:00,AT&T,upload,5G,37.01,Mbps,5G-NR 7/1,1,-110,1.0,36.01,37.01,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-att
+17,2026-11-24 09:11:00-07:00,AT&T,upload,5G,37.01,Mbps,5G-NR 35/3,1,-110,3.0,34.01,12.34,True,True,True,8948d8844c3ffff,35.147154,-106.585294,s17-morning-att
+17,2026-11-24 18:56:00-07:00,Verizon,download,4G,280.877,Mbps,4G LTE 5/1,1,-60,5.0,275.877,56.18,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-verizon
+17,2026-11-24 18:56:00-07:00,Verizon,download,4G,280.877,Mbps,5G-NR 7/1,1,-70,7.0,273.877,40.13,True,False,False,8948d8844c3ffff,35.147142,-106.585287,s17-evening-verizon
+17,2026-11-24 18:56:00-07:00,Verizon,download,4G,280.877,Mbps,5G-NR 35/3,1,-70,35.0,245.877,8.03,True,False,False,8948d8844c3ffff,35.147142,-106.585287,s17-evening-verizon
+17,2026-11-24 18:56:00-07:00,Verizon,upload,4G,32.783,Mbps,4G LTE 5/1,1,-60,1.0,31.783,32.78,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-verizon
+17,2026-11-24 18:56:00-07:00,Verizon,upload,4G,32.783,Mbps,5G-NR 7/1,1,-70,1.0,31.783,32.78,True,False,False,8948d8844c3ffff,35.147142,-106.585287,s17-evening-verizon
+17,2026-11-24 18:56:00-07:00,Verizon,upload,4G,32.783,Mbps,5G-NR 35/3,1,-70,3.0,29.783,10.93,True,False,False,8948d8844c3ffff,35.147142,-106.585287,s17-evening-verizon
+17,2026-11-24 18:56:30-07:00,T-Mobile,download,5G,73.777,Mbps,4G LTE 5/1,1,-80,5.0,68.777,14.76,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-tmobile
+17,2026-11-24 18:56:30-07:00,T-Mobile,download,5G,73.777,Mbps,5G-NR 7/1,1,-80,7.0,66.777,10.54,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-tmobile
+17,2026-11-24 18:56:30-07:00,T-Mobile,download,5G,73.777,Mbps,5G-NR 35/3,1,-80,35.0,38.777,2.11,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-tmobile
+17,2026-11-24 18:56:30-07:00,T-Mobile,upload,5G,29.949,Mbps,4G LTE 5/1,1,-80,1.0,28.949,29.95,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-tmobile
+17,2026-11-24 18:56:30-07:00,T-Mobile,upload,5G,29.949,Mbps,5G-NR 7/1,1,-80,1.0,28.949,29.95,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-tmobile
+17,2026-11-24 18:56:30-07:00,T-Mobile,upload,5G,29.949,Mbps,5G-NR 35/3,1,-80,3.0,26.949,9.98,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-tmobile
+17,2026-11-24 18:57:00-07:00,AT&T,download,5G,449.937,Mbps,4G LTE 5/1,1,-90,5.0,444.937,89.99,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-att
+17,2026-11-24 18:57:00-07:00,AT&T,download,5G,449.937,Mbps,5G-NR 7/1,1,-110,7.0,442.937,64.28,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-att
+17,2026-11-24 18:57:00-07:00,AT&T,download,5G,449.937,Mbps,5G-NR 35/3,1,-110,35.0,414.937,12.86,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-att
+17,2026-11-24 18:57:00-07:00,AT&T,upload,5G,35.112,Mbps,4G LTE 5/1,1,-90,1.0,34.112,35.11,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-att
+17,2026-11-24 18:57:00-07:00,AT&T,upload,5G,35.112,Mbps,5G-NR 7/1,1,-110,1.0,34.112,35.11,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-att
+17,2026-11-24 18:57:00-07:00,AT&T,upload,5G,35.112,Mbps,5G-NR 35/3,1,-110,3.0,32.112,11.7,True,True,True,8948d8844c3ffff,35.147142,-106.585287,s17-evening-att
+18,2026-11-22 16:04:08-07:00,T-Mobile,download,5G,436.0,Mbps,4G LTE 5/1,1,-60,5.0,431.0,87.2,True,True,True,8948d8873b3ffff,35.146582,-106.555084,screenshot-t-mobile-20261122-160339
+18,2026-11-22 16:04:08-07:00,T-Mobile,download,5G,436.0,Mbps,5G-NR 7/1,1,-60,7.0,429.0,62.29,True,True,True,8948d8873b3ffff,35.146582,-106.555084,screenshot-t-mobile-20261122-160339
+18,2026-11-22 16:04:08-07:00,T-Mobile,download,5G,436.0,Mbps,5G-NR 35/3,1,-60,35.0,401.0,12.46,True,True,True,8948d8873b3ffff,35.146582,-106.555084,screenshot-t-mobile-20261122-160339
+18,2026-11-22 16:04:08-07:00,T-Mobile,upload,5G,27.0,Mbps,4G LTE 5/1,1,-60,1.0,26.0,27.0,True,True,True,8948d8873b3ffff,35.146582,-106.555084,screenshot-t-mobile-20261122-160339
+18,2026-11-22 16:04:08-07:00,T-Mobile,upload,5G,27.0,Mbps,5G-NR 7/1,1,-60,1.0,26.0,27.0,True,True,True,8948d8873b3ffff,35.146582,-106.555084,screenshot-t-mobile-20261122-160339
+18,2026-11-22 16:04:08-07:00,T-Mobile,upload,5G,27.0,Mbps,5G-NR 35/3,1,-60,3.0,24.0,9.0,True,True,True,8948d8873b3ffff,35.146582,-106.555084,screenshot-t-mobile-20261122-160339
+18,2026-11-22 16:04:11-07:00,AT&T,download,5G,503.0,Mbps,4G LTE 5/1,1,-90,5.0,498.0,100.6,True,True,True,8948d8873b3ffff,35.146582,-106.555084,screenshot-att-20261122-160330
+18,2026-11-22 16:04:11-07:00,AT&T,download,5G,503.0,Mbps,5G-NR 7/1,1,-100,7.0,496.0,71.86,True,True,True,8948d8873b3ffff,35.146582,-106.555084,screenshot-att-20261122-160330
+18,2026-11-22 16:04:11-07:00,AT&T,download,5G,503.0,Mbps,5G-NR 35/3,1,-100,35.0,468.0,14.37,True,True,True,8948d8873b3ffff,35.146582,-106.555084,screenshot-att-20261122-160330
+18,2026-11-22 16:04:11-07:00,AT&T,upload,5G,30.0,Mbps,4G LTE 5/1,1,-90,1.0,29.0,30.0,True,True,True,8948d8873b3ffff,35.146582,-106.555084,screenshot-att-20261122-160330
+18,2026-11-22 16:04:11-07:00,AT&T,upload,5G,30.0,Mbps,5G-NR 7/1,1,-100,1.0,29.0,30.0,True,True,True,8948d8873b3ffff,35.146582,-106.555084,screenshot-att-20261122-160330
+18,2026-11-22 16:04:11-07:00,AT&T,upload,5G,30.0,Mbps,5G-NR 35/3,1,-100,3.0,27.0,10.0,True,True,True,8948d8873b3ffff,35.146582,-106.555084,screenshot-att-20261122-160330
+18,2026-11-22 16:04:41-07:00,Verizon,download,4G,468.876,Mbps,4G LTE 5/1,1,-80,5.0,463.876,93.78,True,True,True,8948d8873b3ffff,35.146582,-106.555084,s18-p23-verizon
+18,2026-11-22 16:04:41-07:00,Verizon,download,4G,468.876,Mbps,5G-NR 7/1,1,-70,7.0,461.876,66.98,True,False,False,8948d8873b3ffff,35.146582,-106.555084,s18-p23-verizon
+18,2026-11-22 16:04:41-07:00,Verizon,download,4G,468.876,Mbps,5G-NR 35/3,1,-70,35.0,433.876,13.4,True,False,False,8948d8873b3ffff,35.146582,-106.555084,s18-p23-verizon
+18,2026-11-22 16:04:41-07:00,Verizon,upload,4G,27.536,Mbps,4G LTE 5/1,1,-80,1.0,26.536,27.54,True,True,True,8948d8873b3ffff,35.146582,-106.555084,s18-p23-verizon
+18,2026-11-22 16:04:41-07:00,Verizon,upload,4G,27.536,Mbps,5G-NR 7/1,1,-70,1.0,26.536,27.54,True,False,False,8948d8873b3ffff,35.146582,-106.555084,s18-p23-verizon
+18,2026-11-22 16:04:41-07:00,Verizon,upload,4G,27.536,Mbps,5G-NR 35/3,1,-70,3.0,24.536,9.18,True,False,False,8948d8873b3ffff,35.146582,-106.555084,s18-p23-verizon
+18,2026-11-24 09:20:00-07:00,Verizon,download,4G,515.696,Mbps,4G LTE 5/1,1,-80,5.0,510.696,103.14,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-verizon
+18,2026-11-24 09:20:00-07:00,Verizon,download,4G,515.696,Mbps,5G-NR 7/1,1,-70,7.0,508.696,73.67,True,False,False,8948d8873b3ffff,35.146592,-106.555078,s18-morning-verizon
+18,2026-11-24 09:20:00-07:00,Verizon,download,4G,515.696,Mbps,5G-NR 35/3,1,-70,35.0,480.696,14.73,True,False,False,8948d8873b3ffff,35.146592,-106.555078,s18-morning-verizon
+18,2026-11-24 09:20:00-07:00,Verizon,upload,4G,27.576,Mbps,4G LTE 5/1,1,-80,1.0,26.576,27.58,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-verizon
+18,2026-11-24 09:20:00-07:00,Verizon,upload,4G,27.576,Mbps,5G-NR 7/1,1,-70,1.0,26.576,27.58,True,False,False,8948d8873b3ffff,35.146592,-106.555078,s18-morning-verizon
+18,2026-11-24 09:20:00-07:00,Verizon,upload,4G,27.576,Mbps,5G-NR 35/3,1,-70,3.0,24.576,9.19,True,False,False,8948d8873b3ffff,35.146592,-106.555078,s18-morning-verizon
+18,2026-11-24 09:20:30-07:00,T-Mobile,download,5G,479.538,Mbps,4G LTE 5/1,1,-60,5.0,474.538,95.91,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-tmobile
+18,2026-11-24 09:20:30-07:00,T-Mobile,download,5G,479.538,Mbps,5G-NR 7/1,1,-60,7.0,472.538,68.51,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-tmobile
+18,2026-11-24 09:20:30-07:00,T-Mobile,download,5G,479.538,Mbps,5G-NR 35/3,1,-60,35.0,444.538,13.7,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-tmobile
+18,2026-11-24 09:20:30-07:00,T-Mobile,upload,5G,27.039,Mbps,4G LTE 5/1,1,-60,1.0,26.039,27.04,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-tmobile
+18,2026-11-24 09:20:30-07:00,T-Mobile,upload,5G,27.039,Mbps,5G-NR 7/1,1,-60,1.0,26.039,27.04,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-tmobile
+18,2026-11-24 09:20:30-07:00,T-Mobile,upload,5G,27.039,Mbps,5G-NR 35/3,1,-60,3.0,24.039,9.01,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-tmobile
+18,2026-11-24 09:21:00-07:00,AT&T,download,5G,553.228,Mbps,4G LTE 5/1,1,-90,5.0,548.228,110.65,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-att
+18,2026-11-24 09:21:00-07:00,AT&T,download,5G,553.228,Mbps,5G-NR 7/1,1,-100,7.0,546.228,79.03,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-att
+18,2026-11-24 09:21:00-07:00,AT&T,download,5G,553.228,Mbps,5G-NR 35/3,1,-100,35.0,518.228,15.81,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-att
+18,2026-11-24 09:21:00-07:00,AT&T,upload,5G,30.044,Mbps,4G LTE 5/1,1,-90,1.0,29.044,30.04,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-att
+18,2026-11-24 09:21:00-07:00,AT&T,upload,5G,30.044,Mbps,5G-NR 7/1,1,-100,1.0,29.044,30.04,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-att
+18,2026-11-24 09:21:00-07:00,AT&T,upload,5G,30.044,Mbps,5G-NR 35/3,1,-100,3.0,27.044,10.01,True,True,True,8948d8873b3ffff,35.146592,-106.555078,s18-morning-att
+18,2026-11-24 14:07:00-07:00,Verizon,download,4G,447.455,Mbps,4G LTE 5/1,1,-80,5.0,442.455,89.49,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-verizon
+18,2026-11-24 14:07:00-07:00,Verizon,download,4G,447.455,Mbps,5G-NR 7/1,1,-70,7.0,440.455,63.92,True,False,False,8948d8873b3ffff,35.146584,-106.555085,s18-day-verizon
+18,2026-11-24 14:07:00-07:00,Verizon,download,4G,447.455,Mbps,5G-NR 35/3,1,-70,35.0,412.455,12.78,True,False,False,8948d8873b3ffff,35.146584,-106.555085,s18-day-verizon
+18,2026-11-24 14:07:00-07:00,Verizon,upload,4G,26.775,Mbps,4G LTE 5/1,1,-80,1.0,25.775,26.78,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-verizon
+18,2026-11-24 14:07:00-07:00,Verizon,upload,4G,26.775,Mbps,5G-NR 7/1,1,-70,1.0,25.775,26.78,True,False,False,8948d8873b3ffff,35.146584,-106.555085,s18-day-verizon
+18,2026-11-24 14:07:00-07:00,Verizon,upload,4G,26.775,Mbps,5G-NR 35/3,1,-70,3.0,23.775,8.92,True,False,False,8948d8873b3ffff,35.146584,-106.555085,s18-day-verizon
+18,2026-11-24 14:07:30-07:00,T-Mobile,download,5G,416.081,Mbps,4G LTE 5/1,1,-60,5.0,411.081,83.22,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-tmobile
+18,2026-11-24 14:07:30-07:00,T-Mobile,download,5G,416.081,Mbps,5G-NR 7/1,1,-60,7.0,409.081,59.44,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-tmobile
+18,2026-11-24 14:07:30-07:00,T-Mobile,download,5G,416.081,Mbps,5G-NR 35/3,1,-60,35.0,381.081,11.89,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-tmobile
+18,2026-11-24 14:07:30-07:00,T-Mobile,upload,5G,26.253,Mbps,4G LTE 5/1,1,-60,1.0,25.253,26.25,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-tmobile
+18,2026-11-24 14:07:30-07:00,T-Mobile,upload,5G,26.253,Mbps,5G-NR 7/1,1,-60,1.0,25.253,26.25,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-tmobile
+18,2026-11-24 14:07:30-07:00,T-Mobile,upload,5G,26.253,Mbps,5G-NR 35/3,1,-60,3.0,23.253,8.75,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-tmobile
+18,2026-11-24 14:08:00-07:00,AT&T,download,5G,480.021,Mbps,4G LTE 5/1,1,-90,5.0,475.021,96.0,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-att
+18,2026-11-24 14:08:00-07:00,AT&T,download,5G,480.021,Mbps,5G-NR 7/1,1,-100,7.0,473.021,68.57,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-att
+18,2026-11-24 14:08:00-07:00,AT&T,download,5G,480.021,Mbps,5G-NR 35/3,1,-100,35.0,445.021,13.71,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-att
+18,2026-11-24 14:08:00-07:00,AT&T,upload,5G,29.17,Mbps,4G LTE 5/1,1,-90,1.0,28.17,29.17,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-att
+18,2026-11-24 14:08:00-07:00,AT&T,upload,5G,29.17,Mbps,5G-NR 7/1,1,-100,1.0,28.17,29.17,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-att
+18,2026-11-24 14:08:00-07:00,AT&T,upload,5G,29.17,Mbps,5G-NR 35/3,1,-100,3.0,26.17,9.72,True,True,True,8948d8873b3ffff,35.146584,-106.555085,s18-day-att
+19,2026-11-23 16:06:14-07:00,T-Mobile,download,5G,14.0,Mbps,4G LTE 5/1,1,-80,5.0,9.0,2.8,True,True,True,8948d895837ffff,35.076452,-106.585677,screenshot-t-mobile-20261123-160552
+19,2026-11-23 16:06:14-07:00,T-Mobile,download,5G,14.0,Mbps,5G-NR 7/1,1,-80,7.0,7.0,2.0,True,True,True,8948d895837ffff,35.076452,-106.585677,screenshot-t-mobile-20261123-160552
+19,2026-11-23 16:06:14-07:00,T-Mobile,download,5G,14.0,Mbps,5G-NR 35/3,1,-80,35.0,-21.0,0.4,False,True,False,8948d895837ffff,35.076452,-106.585677,screenshot-t-mobile-20261123-160552
+19,2026-11-23 16:06:14-07:00,T-Mobile,upload,5G,10.0,Mbps,4G LTE 5/1,1,-80,1.0,9.0,10.0,True,True,True,8948d895837ffff,35.076452,-106.585677,screenshot-t-mobile-20261123-160552
+19,2026-11-23 16:06:14-07:00,T-Mobile,upload,5G,10.0,Mbps,5G-NR 7/1,1,-80,1.0,9.0,10.0,True,True,True,8948d895837ffff,35.076452,-106.585677,screenshot-t-mobile-20261123-160552
+19,2026-11-23 16:06:14-07:00,T-Mobile,upload,5G,10.0,Mbps,5G-NR 35/3,1,-80,3.0,7.0,3.33,True,True,True,8948d895837ffff,35.076452,-106.585677,screenshot-t-mobile-20261123-160552
+19,2026-11-23 16:06:43-07:00,AT&T,download,4G,10.0,Mbps,4G LTE 5/1,1,-80,5.0,5.0,2.0,True,True,True,8948d895837ffff,35.076452,-106.585677,screenshot-att-20261123-160606
+19,2026-11-23 16:06:43-07:00,AT&T,download,4G,10.0,Mbps,5G-NR 7/1,1,-110,7.0,3.0,1.43,True,False,False,8948d895837ffff,35.076452,-106.585677,screenshot-att-20261123-160606
+19,2026-11-23 16:06:43-07:00,AT&T,download,4G,10.0,Mbps,5G-NR 35/3,1,-110,35.0,-25.0,0.29,False,False,False,8948d895837ffff,35.076452,-106.585677,screenshot-att-20261123-160606
+19,2026-11-23 16:06:43-07:00,AT&T,upload,4G,34.0,Mbps,4G LTE 5/1,1,-80,1.0,33.0,34.0,True,True,True,8948d895837ffff,35.076452,-106.585677,screenshot-att-20261123-160606
+19,2026-11-23 16:06:43-07:00,AT&T,upload,4G,34.0,Mbps,5G-NR 7/1,1,-110,1.0,33.0,34.0,True,False,False,8948d895837ffff,35.076452,-106.585677,screenshot-att-20261123-160606
+19,2026-11-23 16:06:43-07:00,AT&T,upload,4G,34.0,Mbps,5G-NR 35/3,1,-110,3.0,31.0,11.33,True,False,False,8948d895837ffff,35.076452,-106.585677,screenshot-att-20261123-160606
+19,2026-11-23 16:07:13-07:00,Verizon,download,4G,12.405,Mbps,4G LTE 5/1,1,-70,5.0,7.405,2.48,True,True,True,8948d895837ffff,35.076452,-106.585677,s19-p25-verizon
+19,2026-11-23 16:07:13-07:00,Verizon,download,4G,12.405,Mbps,5G-NR 7/1,1,-80,7.0,5.405,1.77,True,False,False,8948d895837ffff,35.076452,-106.585677,s19-p25-verizon
+19,2026-11-23 16:07:13-07:00,Verizon,download,4G,12.405,Mbps,5G-NR 35/3,1,-80,35.0,-22.595,0.35,False,False,False,8948d895837ffff,35.076452,-106.585677,s19-p25-verizon
+19,2026-11-23 16:07:13-07:00,Verizon,upload,4G,22.791,Mbps,4G LTE 5/1,1,-70,1.0,21.791,22.79,True,True,True,8948d895837ffff,35.076452,-106.585677,s19-p25-verizon
+19,2026-11-23 16:07:13-07:00,Verizon,upload,4G,22.791,Mbps,5G-NR 7/1,1,-80,1.0,21.791,22.79,True,False,False,8948d895837ffff,35.076452,-106.585677,s19-p25-verizon
+19,2026-11-23 16:07:13-07:00,Verizon,upload,4G,22.791,Mbps,5G-NR 35/3,1,-80,3.0,19.791,7.6,True,False,False,8948d895837ffff,35.076452,-106.585677,s19-p25-verizon
+19,2026-11-24 09:30:00-07:00,Verizon,download,4G,52.093,Mbps,4G LTE 5/1,1,-70,5.0,47.093,10.42,True,True,True,8948d895837ffff,35.076459,-106.585719,s19-morning-verizon
+19,2026-11-24 09:30:00-07:00,Verizon,download,4G,52.093,Mbps,5G-NR 7/1,1,-80,7.0,45.093,7.44,True,False,False,8948d895837ffff,35.076459,-106.585719,s19-morning-verizon
+19,2026-11-24 09:30:00-07:00,Verizon,download,4G,52.093,Mbps,5G-NR 35/3,1,-80,35.0,17.093,1.49,True,False,False,8948d895837ffff,35.076459,-106.585719,s19-morning-verizon
+19,2026-11-24 09:30:00-07:00,Verizon,upload,4G,23.432,Mbps,4G LTE 5/1,1,-70,1.0,22.432,23.43,True,True,True,8948d895837ffff,35.076459,-106.585719,s19-morning-verizon
+19,2026-11-24 09:30:00-07:00,Verizon,upload,4G,23.432,Mbps,5G-NR 7/1,1,-80,1.0,22.432,23.43,True,False,False,8948d895837ffff,35.076459,-106.585719,s19-morning-verizon
+19,2026-11-24 09:30:00-07:00,Verizon,upload,4G,23.432,Mbps,5G-NR 35/3,1,-80,3.0,20.432,7.81,True,False,False,8948d895837ffff,35.076459,-106.585719,s19-morning-verizon
+19,2026-11-24 09:30:30-07:00,T-Mobile,download,5G,77.71,Mbps,4G LTE 5/1,1,-80,5.0,72.71,15.54,True,True,True,8948d895837ffff,35.076459,-106.585719,s19-morning-tmobile
+19,2026-11-24 09:30:30-07:00,T-Mobile,download,5G,77.71,Mbps,5G-NR 7/1,1,-80,7.0,70.71,11.1,True,True,True,8948d895837ffff,35.076459,-106.585719,s19-morning-tmobile
+19,2026-11-24 09:30:30-07:00,T-Mobile,download,5G,77.71,Mbps,5G-NR 35/3,1,-80,35.0,42.71,2.22,True,True,True,8948d895837ffff,35.076459,-106.585719,s19-morning-tmobile
+19,2026-11-24 09:30:30-07:00,T-Mobile,upload,5G,34.656,Mbps,4G LTE 5/1,1,-80,1.0,33.656,34.66,True,True,True,8948d895837ffff,35.076459,-106.585719,s19-morning-tmobile
+19,2026-11-24 09:30:30-07:00,T-Mobile,upload,5G,34.656,Mbps,5G-NR 7/1,1,-80,1.0,33.656,34.66,True,True,True,8948d895837ffff,35.076459,-106.585719,s19-morning-tmobile
+19,2026-11-24 09:30:30-07:00,T-Mobile,upload,5G,34.656,Mbps,5G-NR 35/3,1,-80,3.0,31.656,11.55,True,True,True,8948d895837ffff,35.076459,-106.585719,s19-morning-tmobile
+19,2026-11-24 09:31:00-07:00,AT&T,download,4G,10.645,Mbps,4G LTE 5/1,1,-80,5.0,5.645,2.13,True,True,True,8948d895837ffff,35.076459,-106.585719,s19-morning-att
+19,2026-11-24 09:31:00-07:00,AT&T,download,4G,10.645,Mbps,5G-NR 7/1,1,-110,7.0,3.645,1.52,True,False,False,8948d895837ffff,35.076459,-106.585719,s19-morning-att
+19,2026-11-24 09:31:00-07:00,AT&T,download,4G,10.645,Mbps,5G-NR 35/3,1,-110,35.0,-24.355,0.3,False,False,False,8948d895837ffff,35.076459,-106.585719,s19-morning-att
+19,2026-11-24 09:31:00-07:00,AT&T,upload,4G,36.822,Mbps,4G LTE 5/1,1,-80,1.0,35.822,36.82,True,True,True,8948d895837ffff,35.076459,-106.585719,s19-morning-att
+19,2026-11-24 09:31:00-07:00,AT&T,upload,4G,36.822,Mbps,5G-NR 7/1,1,-110,1.0,35.822,36.82,True,False,False,8948d895837ffff,35.076459,-106.585719,s19-morning-att
+19,2026-11-24 09:31:00-07:00,AT&T,upload,4G,36.822,Mbps,5G-NR 35/3,1,-110,3.0,33.822,12.27,True,False,False,8948d895837ffff,35.076459,-106.585719,s19-morning-att
+19,2026-11-24 14:18:00-07:00,Verizon,download,4G,46.982,Mbps,4G LTE 5/1,1,-70,5.0,41.982,9.4,True,True,True,8948d895837ffff,35.076469,-106.585697,s19-day-verizon
+19,2026-11-24 14:18:00-07:00,Verizon,download,4G,46.982,Mbps,5G-NR 7/1,1,-80,7.0,39.982,6.71,True,False,False,8948d895837ffff,35.076469,-106.585697,s19-day-verizon
+19,2026-11-24 14:18:00-07:00,Verizon,download,4G,46.982,Mbps,5G-NR 35/3,1,-80,35.0,11.982,1.34,True,False,False,8948d895837ffff,35.076469,-106.585697,s19-day-verizon
+19,2026-11-24 14:18:00-07:00,Verizon,upload,4G,21.893,Mbps,4G LTE 5/1,1,-70,1.0,20.893,21.89,True,True,True,8948d895837ffff,35.076469,-106.585697,s19-day-verizon
+19,2026-11-24 14:18:00-07:00,Verizon,upload,4G,21.893,Mbps,5G-NR 7/1,1,-80,1.0,20.893,21.89,True,False,False,8948d895837ffff,35.076469,-106.585697,s19-day-verizon
+19,2026-11-24 14:18:00-07:00,Verizon,upload,4G,21.893,Mbps,5G-NR 35/3,1,-80,3.0,18.893,7.3,True,False,False,8948d895837ffff,35.076469,-106.585697,s19-day-verizon
+19,2026-11-24 14:18:30-07:00,T-Mobile,download,5G,70.085,Mbps,4G LTE 5/1,1,-80,5.0,65.085,14.02,True,True,True,8948d895837ffff,35.076469,-106.585697,s19-day-tmobile
+19,2026-11-24 14:18:30-07:00,T-Mobile,download,5G,70.085,Mbps,5G-NR 7/1,1,-80,7.0,63.085,10.01,True,True,True,8948d895837ffff,35.076469,-106.585697,s19-day-tmobile
+19,2026-11-24 14:18:30-07:00,T-Mobile,download,5G,70.085,Mbps,5G-NR 35/3,1,-80,35.0,35.085,2.0,True,True,True,8948d895837ffff,35.076469,-106.585697,s19-day-tmobile
+19,2026-11-24 14:18:30-07:00,T-Mobile,upload,5G,32.379,Mbps,4G LTE 5/1,1,-80,1.0,31.379,32.38,True,True,True,8948d895837ffff,35.076469,-106.585697,s19-day-tmobile
+19,2026-11-24 14:18:30-07:00,T-Mobile,upload,5G,32.379,Mbps,5G-NR 7/1,1,-80,1.0,31.379,32.38,True,True,True,8948d895837ffff,35.076469,-106.585697,s19-day-tmobile
+19,2026-11-24 14:18:30-07:00,T-Mobile,upload,5G,32.379,Mbps,5G-NR 35/3,1,-80,3.0,29.379,10.79,True,True,True,8948d895837ffff,35.076469,-106.585697,s19-day-tmobile
+19,2026-11-24 14:19:00-07:00,AT&T,download,4G,9.601,Mbps,4G LTE 5/1,1,-80,5.0,4.601,1.92,True,True,True,8948d895837ffff,35.076469,-106.585697,s19-day-att
+19,2026-11-24 14:19:00-07:00,AT&T,download,4G,9.601,Mbps,5G-NR 7/1,1,-110,7.0,2.601,1.37,True,False,False,8948d895837ffff,35.076469,-106.585697,s19-day-att
+19,2026-11-24 14:19:00-07:00,AT&T,download,4G,9.601,Mbps,5G-NR 35/3,1,-110,35.0,-25.399,0.27,False,False,False,8948d895837ffff,35.076469,-106.585697,s19-day-att
+19,2026-11-24 14:19:00-07:00,AT&T,upload,4G,34.403,Mbps,4G LTE 5/1,1,-80,1.0,33.403,34.4,True,True,True,8948d895837ffff,35.076469,-106.585697,s19-day-att
+19,2026-11-24 14:19:00-07:00,AT&T,upload,4G,34.403,Mbps,5G-NR 7/1,1,-110,1.0,33.403,34.4,True,False,False,8948d895837ffff,35.076469,-106.585697,s19-day-att
+19,2026-11-24 14:19:00-07:00,AT&T,upload,4G,34.403,Mbps,5G-NR 35/3,1,-110,3.0,31.403,11.47,True,False,False,8948d895837ffff,35.076469,-106.585697,s19-day-att
+20,2026-11-23 16:12:07-07:00,T-Mobile,download,5G,418.0,Mbps,4G LTE 5/1,1,-50,5.0,413.0,83.6,True,True,True,8948d895b83ffff,35.086764,-106.578184,screenshot-t-mobile-20261123-161138
+20,2026-11-23 16:12:07-07:00,T-Mobile,download,5G,418.0,Mbps,5G-NR 7/1,1,-50,7.0,411.0,59.71,True,True,True,8948d895b83ffff,35.086764,-106.578184,screenshot-t-mobile-20261123-161138
+20,2026-11-23 16:12:07-07:00,T-Mobile,download,5G,418.0,Mbps,5G-NR 35/3,1,-50,35.0,383.0,11.94,True,True,True,8948d895b83ffff,35.086764,-106.578184,screenshot-t-mobile-20261123-161138
+20,2026-11-23 16:12:07-07:00,T-Mobile,upload,5G,70.0,Mbps,4G LTE 5/1,1,-50,1.0,69.0,70.0,True,True,True,8948d895b83ffff,35.086764,-106.578184,screenshot-t-mobile-20261123-161138
+20,2026-11-23 16:12:07-07:00,T-Mobile,upload,5G,70.0,Mbps,5G-NR 7/1,1,-50,1.0,69.0,70.0,True,True,True,8948d895b83ffff,35.086764,-106.578184,screenshot-t-mobile-20261123-161138
+20,2026-11-23 16:12:07-07:00,T-Mobile,upload,5G,70.0,Mbps,5G-NR 35/3,1,-50,3.0,67.0,23.33,True,True,True,8948d895b83ffff,35.086764,-106.578184,screenshot-t-mobile-20261123-161138
+20,2026-11-23 16:12:54-07:00,AT&T,download,5G,388.0,Mbps,4G LTE 5/1,1,-80,5.0,383.0,77.6,True,True,True,8948d895b83ffff,35.086764,-106.578184,screenshot-att-20261123-161203
+20,2026-11-23 16:12:54-07:00,AT&T,download,5G,388.0,Mbps,5G-NR 7/1,1,-80,7.0,381.0,55.43,True,True,True,8948d895b83ffff,35.086764,-106.578184,screenshot-att-20261123-161203
+20,2026-11-23 16:12:54-07:00,AT&T,download,5G,388.0,Mbps,5G-NR 35/3,1,-80,35.0,353.0,11.09,True,True,True,8948d895b83ffff,35.086764,-106.578184,screenshot-att-20261123-161203
+20,2026-11-23 16:12:54-07:00,AT&T,upload,5G,93.0,Mbps,4G LTE 5/1,1,-80,1.0,92.0,93.0,True,True,True,8948d895b83ffff,35.086764,-106.578184,screenshot-att-20261123-161203
+20,2026-11-23 16:12:54-07:00,AT&T,upload,5G,93.0,Mbps,5G-NR 7/1,1,-80,1.0,92.0,93.0,True,True,True,8948d895b83ffff,35.086764,-106.578184,screenshot-att-20261123-161203
+20,2026-11-23 16:12:54-07:00,AT&T,upload,5G,93.0,Mbps,5G-NR 35/3,1,-80,3.0,90.0,31.0,True,True,True,8948d895b83ffff,35.086764,-106.578184,screenshot-att-20261123-161203
+20,2026-11-23 16:13:24-07:00,Verizon,download,4G,422.614,Mbps,4G LTE 5/1,1,-60,5.0,417.614,84.52,True,True,True,8948d895b83ffff,35.086764,-106.578184,s20-p26-verizon
+20,2026-11-23 16:13:24-07:00,Verizon,download,4G,422.614,Mbps,5G-NR 7/1,1,-50,7.0,415.614,60.37,True,False,False,8948d895b83ffff,35.086764,-106.578184,s20-p26-verizon
+20,2026-11-23 16:13:24-07:00,Verizon,download,4G,422.614,Mbps,5G-NR 35/3,1,-50,35.0,387.614,12.07,True,False,False,8948d895b83ffff,35.086764,-106.578184,s20-p26-verizon
+20,2026-11-23 16:13:24-07:00,Verizon,upload,4G,87.078,Mbps,4G LTE 5/1,1,-60,1.0,86.078,87.08,True,True,True,8948d895b83ffff,35.086764,-106.578184,s20-p26-verizon
+20,2026-11-23 16:13:24-07:00,Verizon,upload,4G,87.078,Mbps,5G-NR 7/1,1,-50,1.0,86.078,87.08,True,False,False,8948d895b83ffff,35.086764,-106.578184,s20-p26-verizon
+20,2026-11-23 16:13:24-07:00,Verizon,upload,4G,87.078,Mbps,5G-NR 35/3,1,-50,3.0,84.078,29.03,True,False,False,8948d895b83ffff,35.086764,-106.578184,s20-p26-verizon
+20,2026-11-24 09:40:00-07:00,Verizon,download,4G,453.767,Mbps,4G LTE 5/1,1,-60,5.0,448.767,90.75,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-verizon
+20,2026-11-24 09:40:00-07:00,Verizon,download,4G,453.767,Mbps,5G-NR 7/1,1,-50,7.0,446.767,64.82,True,False,False,8948d895b83ffff,35.08676,-106.578204,s20-morning-verizon
+20,2026-11-24 09:40:00-07:00,Verizon,download,4G,453.767,Mbps,5G-NR 35/3,1,-50,35.0,418.767,12.96,True,False,False,8948d895b83ffff,35.08676,-106.578204,s20-morning-verizon
+20,2026-11-24 09:40:00-07:00,Verizon,upload,4G,96.537,Mbps,4G LTE 5/1,1,-60,1.0,95.537,96.54,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-verizon
+20,2026-11-24 09:40:00-07:00,Verizon,upload,4G,96.537,Mbps,5G-NR 7/1,1,-50,1.0,95.537,96.54,True,False,False,8948d895b83ffff,35.08676,-106.578204,s20-morning-verizon
+20,2026-11-24 09:40:00-07:00,Verizon,upload,4G,96.537,Mbps,5G-NR 35/3,1,-50,3.0,93.537,32.18,True,False,False,8948d895b83ffff,35.08676,-106.578204,s20-morning-verizon
+20,2026-11-24 09:40:30-07:00,T-Mobile,download,5G,448.812,Mbps,4G LTE 5/1,1,-50,5.0,443.812,89.76,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-tmobile
+20,2026-11-24 09:40:30-07:00,T-Mobile,download,5G,448.812,Mbps,5G-NR 7/1,1,-50,7.0,441.812,64.12,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-tmobile
+20,2026-11-24 09:40:30-07:00,T-Mobile,download,5G,448.812,Mbps,5G-NR 35/3,1,-50,35.0,413.812,12.82,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-tmobile
+20,2026-11-24 09:40:30-07:00,T-Mobile,upload,5G,77.604,Mbps,4G LTE 5/1,1,-50,1.0,76.604,77.6,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-tmobile
+20,2026-11-24 09:40:30-07:00,T-Mobile,upload,5G,77.604,Mbps,5G-NR 7/1,1,-50,1.0,76.604,77.6,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-tmobile
+20,2026-11-24 09:40:30-07:00,T-Mobile,upload,5G,77.604,Mbps,5G-NR 35/3,1,-50,3.0,74.604,25.87,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-tmobile
+20,2026-11-24 09:41:00-07:00,AT&T,download,5G,416.601,Mbps,4G LTE 5/1,1,-80,5.0,411.601,83.32,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-att
+20,2026-11-24 09:41:00-07:00,AT&T,download,5G,416.601,Mbps,5G-NR 7/1,1,-80,7.0,409.601,59.51,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-att
+20,2026-11-24 09:41:00-07:00,AT&T,download,5G,416.601,Mbps,5G-NR 35/3,1,-80,35.0,381.601,11.9,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-att
+20,2026-11-24 09:41:00-07:00,AT&T,upload,5G,103.103,Mbps,4G LTE 5/1,1,-80,1.0,102.103,103.1,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-att
+20,2026-11-24 09:41:00-07:00,AT&T,upload,5G,103.103,Mbps,5G-NR 7/1,1,-80,1.0,102.103,103.1,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-att
+20,2026-11-24 09:41:00-07:00,AT&T,upload,5G,103.103,Mbps,5G-NR 35/3,1,-80,3.0,100.103,34.37,True,True,True,8948d895b83ffff,35.08676,-106.578204,s20-morning-att
+20,2026-11-24 14:29:00-07:00,Verizon,download,4G,409.121,Mbps,4G LTE 5/1,1,-60,5.0,404.121,81.82,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-verizon
+20,2026-11-24 14:29:00-07:00,Verizon,download,4G,409.121,Mbps,5G-NR 7/1,1,-50,7.0,402.121,58.45,True,False,False,8948d895b83ffff,35.086768,-106.578186,s20-day-verizon
+20,2026-11-24 14:29:00-07:00,Verizon,download,4G,409.121,Mbps,5G-NR 35/3,1,-50,35.0,374.121,11.69,True,False,False,8948d895b83ffff,35.086768,-106.578186,s20-day-verizon
+20,2026-11-24 14:29:00-07:00,Verizon,upload,4G,86.982,Mbps,4G LTE 5/1,1,-60,1.0,85.982,86.98,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-verizon
+20,2026-11-24 14:29:00-07:00,Verizon,upload,4G,86.982,Mbps,5G-NR 7/1,1,-50,1.0,85.982,86.98,True,False,False,8948d895b83ffff,35.086768,-106.578186,s20-day-verizon
+20,2026-11-24 14:29:00-07:00,Verizon,upload,4G,86.982,Mbps,5G-NR 35/3,1,-50,3.0,83.982,28.99,True,False,False,8948d895b83ffff,35.086768,-106.578186,s20-day-verizon
+20,2026-11-24 14:29:30-07:00,T-Mobile,download,5G,404.654,Mbps,4G LTE 5/1,1,-50,5.0,399.654,80.93,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-tmobile
+20,2026-11-24 14:29:30-07:00,T-Mobile,download,5G,404.654,Mbps,5G-NR 7/1,1,-50,7.0,397.654,57.81,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-tmobile
+20,2026-11-24 14:29:30-07:00,T-Mobile,download,5G,404.654,Mbps,5G-NR 35/3,1,-50,35.0,369.654,11.56,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-tmobile
+20,2026-11-24 14:29:30-07:00,T-Mobile,upload,5G,69.923,Mbps,4G LTE 5/1,1,-50,1.0,68.923,69.92,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-tmobile
+20,2026-11-24 14:29:30-07:00,T-Mobile,upload,5G,69.923,Mbps,5G-NR 7/1,1,-50,1.0,68.923,69.92,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-tmobile
+20,2026-11-24 14:29:30-07:00,T-Mobile,upload,5G,69.923,Mbps,5G-NR 35/3,1,-50,3.0,66.923,23.31,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-tmobile
+20,2026-11-24 14:30:00-07:00,AT&T,download,5G,375.612,Mbps,4G LTE 5/1,1,-80,5.0,370.612,75.12,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-att
+20,2026-11-24 14:30:00-07:00,AT&T,download,5G,375.612,Mbps,5G-NR 7/1,1,-80,7.0,368.612,53.66,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-att
+20,2026-11-24 14:30:00-07:00,AT&T,download,5G,375.612,Mbps,5G-NR 35/3,1,-80,35.0,340.612,10.73,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-att
+20,2026-11-24 14:30:00-07:00,AT&T,upload,5G,92.897,Mbps,4G LTE 5/1,1,-80,1.0,91.897,92.9,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-att
+20,2026-11-24 14:30:00-07:00,AT&T,upload,5G,92.897,Mbps,5G-NR 7/1,1,-80,1.0,91.897,92.9,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-att
+20,2026-11-24 14:30:00-07:00,AT&T,upload,5G,92.897,Mbps,5G-NR 35/3,1,-80,3.0,89.897,30.97,True,True,True,8948d895b83ffff,35.086768,-106.578186,s20-day-att

@@ -7,7 +7,7 @@ Ookla as context.
 
 An FCC mobile claim is a minimum (download, upload) speed for one carrier and tier in
 one hexagon: 4G LTE 5/1, 5G-NR 7/1 or 5G-NR 35/3 Mbps. For every tier the measured
-carrier claims at a test's location, we report:
+carrier claims at a session's location, we report:
 
   margin_mbps  measured minus the claimed minimum. This is the headline number.
   ratio        measured / claimed minimum
@@ -17,9 +17,9 @@ carrier claims at a test's location, we report:
   meets_claim  speed_ok and tech_ok
 
 A session meets a tier only if its download AND upload both meet it, because the claim
-is the pair. Stationary tests are scored against every claimed hexagon; in-vehicle tests
-only against hexagons with environmnt == 1. Latency has no FCC claim and is compared
-with Ookla only.
+is the pair. A speed of 0 is a measured 0 and does not meet any claim. All sessions are
+scored as stationary, against every claimed hexagon.
+Latency has no FCC claim and is compared with Ookla only.
 
 Ookla tiles pool all carriers, so they say whether a result is typical for the spot,
 not whether a carrier's claim holds. Each session is compared with the test-weighted
@@ -62,21 +62,23 @@ def score_tests(meas, claims):
     scored = scored.drop_duplicates(["_row", "tier"])
     scored["claimed_mbps"] = scored["mindown"].where(scored["test"] == "download",
                                                      scored["minup"])
-    scored["margin_mbps"] = scored["value"] - scored["claimed_mbps"]
+    # Speeds are in 0.001 Mbps steps, so rounding the margin only removes float noise.
+    scored["margin_mbps"] = (scored["value"] - scored["claimed_mbps"]).round(3)
     scored["ratio"] = (scored["value"] / scored["claimed_mbps"]).round(2)
     scored["speed_ok"] = scored["value"] >= scored["claimed_mbps"]
     scored["tech_ok"] = scored["tech_rank"] >= scored["tier"].map(cfg.TIER_TECH)
     scored["meets_claim"] = scored["speed_ok"] & scored["tech_ok"]
     scored["tier"] = pd.Categorical(scored["tier"], cfg.TIERS, ordered=True)
 
-    cols = ["session_id", "carrier", "test", "technology", "value", "unit", "tier",
+    cols = ["site", "local_time", "carrier", "test", "technology", "value", "unit", "tier",
             "environmnt", "minsignal", "claimed_mbps", "margin_mbps", "ratio",
-            "speed_ok", "tech_ok", "meets_claim", "h3_res9_id", "lat", "lon"]
-    tests = scored[cols].sort_values(["session_id", "test", "tier"]).reset_index(drop=True)
+            "speed_ok", "tech_ok", "meets_claim", "h3_res9_id", "lat", "lon", "session_id"]
+    tests = (scored[cols].sort_values(["site", "local_time", "carrier", "test", "tier"])
+             .reset_index(drop=True))
     return tests, unclaimed
 
 
-def session_verdicts(tests, meas):
+def session_verdicts(tests, sessions):
     """Download and upload side by side per session and tier; meets_claim only if both
     meet it."""
     key = ["session_id", "carrier", "tier"]
@@ -85,31 +87,33 @@ def session_verdicts(tests, meas):
     dl = tests[tests["test"] == "download"].set_index(key)[cols].add_prefix("dl_")
     ul = tests[tests["test"] == "upload"].set_index(key)[cols].add_prefix("ul_")
 
-    # Outer join: a session whose upload failed, or drifted into a hexagon without this
-    # tier, still shows up, with the missing half blank and meets_claim False.
+    # Outer join: a session whose upload is missing, or drifted into a hexagon without
+    # this tier, still shows up, with the missing half blank and meets_claim False.
     s = dl.join(ul, how="outer").reset_index()
     for c in ("technology", "h3_res9_id", "environmnt"):
         s[f"dl_{c}"] = s[f"dl_{c}"].fillna(s[f"ul_{c}"])
-    s["latency_ms"] = s["session_id"].map(
-        meas[meas["test"] == "latency"].groupby("session_id")["value"].first())
+    info = sessions.set_index("session_id")
+    for c in ("site", "local_time", "latency_ms"):
+        s[c] = s["session_id"].map(info[c])
     # eq(True), not astype(bool): a missing half is NaN, and bool(NaN) is True.
     s["meets_claim"] = s["dl_meets_claim"].eq(True) & s["ul_meets_claim"].eq(True)
 
-    return s.rename(columns={
+    return (s.rename(columns={
         "dl_technology": "measured_tech", "dl_value": "dl_mbps", "ul_value": "ul_mbps",
         "dl_claimed_mbps": "dl_claim", "ul_claimed_mbps": "ul_claim",
         "dl_margin_mbps": "dl_margin", "ul_margin_mbps": "ul_margin",
         "dl_h3_res9_id": "h3_res9_id", "dl_environmnt": "environmnt",
-    })[["session_id", "carrier", "tier", "environmnt", "measured_tech",
+    })[["site", "local_time", "carrier", "tier", "environmnt", "measured_tech",
         "dl_mbps", "dl_claim", "dl_margin", "ul_mbps", "ul_claim", "ul_margin",
-        "latency_ms", "meets_claim", "h3_res9_id"]]
+        "latency_ms", "meets_claim", "h3_res9_id", "session_id"]]
+        .sort_values(["site", "local_time", "carrier", "tier"]).reset_index(drop=True))
 
 
-def ookla_context(sess):
+def ookla_context(sessions):
     """Per session and quarter: the Ookla tile the point is in (often 1-2 tests, or
     none) and the test-weighted average of all tiles within NEIGHBOURHOOD_M (steadier,
     so the *_vs_ookla ratios use it)."""
-    sess = sess.copy()
+    sess = sessions.copy()
     sess["quadkey"] = [common.tile_to_quadkey(*common.lonlat_to_tile(lon, lat, 16), 16)
                        for lon, lat in zip(sess["lon"], sess["lat"])]
     sess_utm = gpd.GeoDataFrame(sess, geometry=gpd.points_from_xy(sess["lon"], sess["lat"]),
@@ -142,21 +146,25 @@ def ookla_context(sess):
                 "nbhd_tests": int(w),
             })
 
-    out = pd.DataFrame(rows).merge(
-        sess[["session_id", "carrier", "technology", "download", "upload", "latency"]],
-        on="session_id")
+    info = ["site", "local_time", "carrier", "technology", "download_mbps",
+            "upload_mbps", "latency_ms", "session_id"]
+    out = sessions[info].merge(pd.DataFrame(rows), on="session_id")
     # Measured / Ookla: below 1 means our test was slower (for latency: faster) than
     # what Ookla users typically see nearby.
-    out["dl_vs_ookla"] = (out["download"] / out["nbhd_dl_mbps"]).round(2)
-    out["ul_vs_ookla"] = (out["upload"] / out["nbhd_ul_mbps"]).round(2)
-    out["lat_vs_ookla"] = (out["latency"] / out["nbhd_lat_ms"]).round(2)
-    return out
+    out["dl_vs_ookla"] = (out["download_mbps"] / out["nbhd_dl_mbps"]).round(2)
+    out["ul_vs_ookla"] = (out["upload_mbps"] / out["nbhd_ul_mbps"]).round(2)
+    out["lat_vs_ookla"] = (out["latency_ms"] / out["nbhd_lat_ms"]).round(2)
+    return out.sort_values(["site", "local_time", "carrier", "quarter"]).reset_index(drop=True)
 
 
-def print_summary(sessions, ookla):
-    for sid, g in sessions.groupby("session_id"):
+def print_summary(verdicts, ookla):
+    """Per session: each claimed tier, and the newest Ookla quarter (all quarters are in
+    sessions_vs_ookla.csv)."""
+    newest = cfg.OOKLA_QUARTERS[0]
+    for sid, g in verdicts.groupby("session_id", sort=False):
         s = g.iloc[0]
-        print(f"Session {sid}  |  {s['carrier']}  |  phone on {s['measured_tech']}")
+        print(f"Site {s['site']}  {s['local_time']:%Y-%m-%d %H:%M}  |  {s['carrier']}  |  "
+              f"phone on {s['measured_tech']}")
         print(f"  measured: {fmt_mbps(s['dl_mbps'])} down / {fmt_mbps(s['ul_mbps'])} up Mbps, "
               f"{s['latency_ms']:g} ms latency")
         for _, r in g.sort_values("tier").iterrows():
@@ -174,7 +182,7 @@ def print_summary(sessions, ookla):
             print(f"  {r['tier']:<11} {verdict:<13} "
                   f"(margin {fmt_signed(r['dl_margin'])} down, {fmt_signed(r['ul_margin'])} up)"
                   + (f"  <- {', '.join(why)}" if why else ""))
-        for _, o in ookla[ookla["session_id"] == sid].iterrows():
+        for _, o in ookla[(ookla["session_id"] == sid) & (ookla["quarter"] == newest)].iterrows():
             if o["nbhd_tests"]:
                 ratios = " / ".join("n/a" if pd.isna(o[c]) else f"{o[c]}x"
                                     for c in ("dl_vs_ookla", "ul_vs_ookla", "lat_vs_ookla"))
@@ -184,19 +192,39 @@ def print_summary(sessions, ookla):
         print()
 
 
+def carrier_summary(verdicts):
+    """Per carrier: sessions meeting the highest tier the carrier claims at their spot,
+    and the basic 4G LTE 5/1 tier."""
+    v = verdicts.assign(level=verdicts["tier"].astype(str).map(cfg.TIER_LEVEL))
+    top = v.sort_values("level").groupby("session_id").tail(1)
+    basic = v[v["tier"].astype(str) == "4G LTE 5/1"]
+
+    def share(d):
+        return f"{int(d['meets_claim'].sum())}/{len(d)}"
+
+    print("Sessions that meet the claim")
+    print(f"  {'':<9} {'top claimed tier':>16}   {'4G LTE 5/1':>10}")
+    for c in sorted(v["carrier"].unique()):
+        t, b = top[top["carrier"] == c], basic[basic["carrier"] == c]
+        print(f"  {c:<9} {share(t):>16}   {share(b):>10}")
+    print()
+
+
 def main():
     ap = argparse.ArgumentParser(description="Score CellWatch measurements against the "
                                              "FCC claims, with Ookla as context.")
     ap.add_argument("--csv", type=Path, default=cfg.MEASUREMENTS_CSV,
-                    help="measurements CSV from cellwatch_json_to_csv.py "
+                    help="cleaned measurements from clean_measurements.py "
                          "(default: measurements/cellwatch_measurements.csv)")
     ap.add_argument("--out-dir", type=Path, default=cfg.RESULTS,
                     help="tables go in <out-dir>/tables (default: results/)")
     args = ap.parse_args()
 
-    meas = common.load_measurements(args.csv)
-    print(f"{len(meas)} tests in {meas['session_id'].nunique()} session(s), "
-          f"carriers: {', '.join(sorted(meas['carrier'].unique()))}")
+    sessions = common.load_sessions(args.csv)
+    meas = common.session_tests(sessions)
+    print(f"{len(sessions)} sessions at "
+          f"{sessions['site'].nunique()} sites, carriers: "
+          f"{', '.join(sorted(sessions['carrier'].unique()))}")
     claims = common.load_claims()
 
     tests, unclaimed = score_tests(meas, claims)
@@ -204,17 +232,17 @@ def main():
           f"{len(tests)} (test x claimed tier) comparisons")
     if len(unclaimed):
         print(f"{len(unclaimed)} test(s) fall where their carrier claims NO coverage:")
-        print(unclaimed[["session_id", "carrier", "test", "value", "lat", "lon"]]
-              .to_string(index=False))
+        print(unclaimed[["site", "local_time", "carrier", "test", "value"]].to_string(index=False))
     print()
 
-    sessions = session_verdicts(tests, meas)
-    ookla = ookla_context(common.session_table(meas))
-    print_summary(sessions, ookla)
+    verdicts = session_verdicts(tests, sessions)
+    ookla = ookla_context(sessions)
+    print_summary(verdicts, ookla)
+    carrier_summary(verdicts)
 
     tables = args.out_dir / "tables"
     common.save_table(tests, tables / "tests_vs_fcc.csv")
-    common.save_table(sessions, tables / "sessions_vs_fcc.csv")
+    common.save_table(verdicts, tables / "sessions_vs_fcc.csv")
     common.save_table(ookla, tables / "sessions_vs_ookla.csv")
 
 

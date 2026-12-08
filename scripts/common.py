@@ -93,56 +93,46 @@ def load_claims():
     return gpd.GeoDataFrame(pd.concat(frames, ignore_index=True), crs=frames[0].crs)
 
 
-def load_measurements(csv_path):
-    """CellWatch tests as points, one row per test (latency, download, upload).
+def load_sessions(csv_path=cfg.MEASUREMENTS_CSV):
+    """Our cleaned measurements, one row per session (see clean_measurements.py).
 
-    Failed tests have no value (the converter leaves them blank); they are listed and
-    left out rather than scored.
+    lat / lon is the visit location shared by the phones measured together.
     """
-    require(csv_path, "convert the CellWatch exports first: "
-                      "python scripts/cellwatch_json_to_csv.py")
-    meas = pd.read_csv(csv_path)
+    require(csv_path, "clean the CellWatch exports first: "
+                      "python scripts/clean_measurements.py")
+    s = pd.read_csv(csv_path)
+    s["local_time"] = pd.to_datetime(s["local_time"]).dt.tz_localize(cfg.TIMEZONE)
+    s["tech_rank"] = s["technology"].map(tech_rank)
+    # All sessions are scored as stationary, against every claimed hexagon: the group
+    # chose not to separate stationary and in-vehicle tests.
+    s["in_vehicle"] = False
+    return s
 
-    meas["carrier"] = meas["carrier"].str.strip().str.lower().map(CARRIER_ALIASES)
-    if meas["carrier"].isna().any():
-        raise ValueError(f"Unrecognised carrier name(s) in {Path(csv_path).name}; "
-                         "add them to CARRIER_ALIASES in scripts/common.py.")
 
-    meas["test"] = meas["test"].str.strip().str.lower()
-    # utc=True, then back to local: September (-06:00) and November (-07:00) offsets in
-    # one column make a plain to_datetime raise under pandas 3.
-    meas["timestamp_local"] = (pd.to_datetime(meas["timestamp_local"], utc=True)
-                               .dt.tz_convert(cfg.TIMEZONE))
-    meas["tech_rank"] = meas["technology"].map(tech_rank)
-    meas["in_vehicle"] = meas["measurement_type"].str.contains("vehicle", case=False, na=False)
+# Test name -> (column in the sessions table, unit)
+TESTS = {"download": ("download_mbps", "Mbps"), "upload": ("upload_mbps", "Mbps"),
+         "latency": ("latency_ms", "ms")}
 
-    failed = meas[meas["value"].isna()]
-    if len(failed):
-        print(f"{len(failed)} test(s) with no result, left out of the scoring:")
-        print(failed[["session_id", "carrier", "test", "timestamp_local"]].to_string(index=False))
-        print()
-    meas = meas[meas["value"].notna()].reset_index(drop=True)
 
-    return gpd.GeoDataFrame(meas, geometry=gpd.points_from_xy(meas["lon"], meas["lat"]),
+def session_tests(sessions):
+    """One row per test (download, upload, latency) as points, for scoring each test
+    against the FCC claims. A missing value is listed and left out."""
+    keep = ["session_id", "site", "carrier", "technology", "tech_rank",
+            "in_vehicle", "local_time", "lat", "lon"]
+    frames = []
+    for test, (col, unit) in TESTS.items():
+        f = sessions[keep].copy()
+        f["test"], f["value"], f["unit"] = test, sessions[col], unit
+        frames.append(f)
+    t = pd.concat(frames, ignore_index=True)
+
+    missing = t[t["value"].isna()]
+    if len(missing):
+        print(f"{len(missing)} test(s) with no value, left out of the scoring:")
+        print(missing[["site", "carrier", "test", "local_time"]].to_string(index=False), "\n")
+    t = t[t["value"].notna()].reset_index(drop=True)
+    return gpd.GeoDataFrame(t, geometry=gpd.points_from_xy(t["lon"], t["lat"]),
                             crs="EPSG:4326")
-
-
-def session_table(meas):
-    """One row per session with its three results.
-
-    The location and technology come from the download test, so the maps and the FCC
-    verdict use the same point (CellWatch normally records one fix for all three tests).
-    """
-    order = {"download": 0, "upload": 1, "latency": 2}
-    sess = (meas.assign(_o=meas["test"].map(order)).sort_values(["session_id", "_o"])
-            .groupby("session_id")
-            .agg(carrier=("carrier", "first"), lat=("lat", "first"), lon=("lon", "first"),
-                 technology=("technology", "first"))
-            .reset_index())
-    for t in ("download", "upload", "latency"):
-        sess[t] = sess["session_id"].map(
-            meas[meas["test"] == t].groupby("session_id")["value"].first())
-    return sess
 
 
 # --- Ookla quadkeys -------------------------------------------------------------------
@@ -208,10 +198,11 @@ def bbox_quadkeys(bbox, z):
 # --- Output ---------------------------------------------------------------------------
 
 def fmt_mbps(v):
-    # Rounded DOWN for display, so a printed "35" always means at least 35 Mbps.
+    # Rounded DOWN for display, so a printed "35" always means at least 35 Mbps. The
+    # tiny epsilon stops float error (39.946 - 35 = 4.94599...) from losing 0.001.
     if pd.isna(v):
         return "n/a"
-    return f"{math.floor(v * 1000) / 1000:.3f}".rstrip("0").rstrip(".")
+    return f"{math.floor(v * 1000 + 1e-9) / 1000:.3f}".rstrip("0").rstrip(".")
 
 
 def fmt_signed(v):

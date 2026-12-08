@@ -25,9 +25,9 @@ secrets.py
 !/data/raw/MANIFEST.json
 *.part
 
-# Raw CellWatch exports hold the submitter's name, email and phone number.
-# scripts/cellwatch_json_to_csv.py drops those fields; the CSV it writes is committed.
-measurements/raw/
+# CellWatch exports go in data/raw/cellwatch/ (ignored above); the cleaned tables in
+# measurements/ are committed. Exports from the CellWatch app (JSON) also hold the
+# submitter's name, email and phone number: never commit them.
 *cellwatch*.json
 
 # --- Python, notebooks, LaTeX, macOS ------------------------------------------------

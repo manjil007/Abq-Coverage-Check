@@ -38,11 +38,13 @@ INTERIM = DATA_DIR / "interim"
 PROCESSED = DATA_DIR / "processed"
 MANIFEST = RAW / "MANIFEST.json"     # URL, size and SHA-256 of every download
 
-# Our CellWatch measurements. Raw JSON exports go in measurements/raw/, which is
-# gitignored because they hold the submitter's contact details. The CSV is committed.
+# Our CellWatch measurements. Exports downloaded from the CellWatch website go in
+# data/raw/cellwatch/; clean_measurements.py turns them into the tables in
+# measurements/, which are committed.
+CELLWATCH_RAW = RAW / "cellwatch"
 MEASUREMENTS = ROOT / "measurements"
-CELLWATCH_RAW = MEASUREMENTS / "raw"
-MEASUREMENTS_CSV = MEASUREMENTS / "cellwatch_measurements.csv"
+MEASUREMENTS_CSV = MEASUREMENTS / "cellwatch_measurements.csv"   # one row per session
+SITES_CSV = MEASUREMENTS / "sites.csv"                           # one row per site
 
 # Figures and tables written by the analysis scripts (committed, used in the report).
 RESULTS = ROOT / "results"

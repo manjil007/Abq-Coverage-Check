@@ -212,25 +212,22 @@ contains.}
 
 \subsection{Data Processing}
 \label{sec:processing}
-% scripts/cellwatch_json_to_csv.py:
-% - One CellWatch submission -> up to three rows (latency, download, upload),
-%   each with its own timestamp, GPS fix and technology.
-% - Exports from all phones are merged into one CSV; a session that appears in
-%   more than one export is kept once.
-% - Units: bytes/s x 8 / 10^6 -> Mbps; microseconds -> ms.
-% - Speeds are not rounded, so a value just below a tier cannot round up into it.
-% - Technology = highest generation reported by any visible cell (generous to
-%   the carrier, because 5G NSA lists the NR cell without a cell ID).
-% - Signal strength (RSRP) and band come from the serving cell (the one with a
-%   cell ID).
-% - Failed tests are kept with a blank value, not scored.
-\todo{Describe conversion of CellWatch exports to the analysis table
+% scripts/clean_measurements.py (CellWatch website export, one row per session):
+% - Exports merged; a session in more than one export is kept once.
+% - Visits: at each stop the three phones tested one after another; sessions
+%   less than 5 min apart form one visit. Every session in a visit gets the
+%   visit location = median of the phones' GPS points (the AT&T phone's GPS
+%   was often 400 m to 22 km off). Visits within 800 m are the same site.
+% - A speed of exactly 0 is kept as 0 Mbps (claim not met); the export has no
+%   failed-test flag.
+% - Speeds rounded down to 0.001 Mbps, so none rounds up across a threshold.
+% - All sessions are scored as outdoor stationary.
+\todo{Describe how the CellWatch export was cleaned
 (see \cref{app:dictionary} for the columns).}
 
 \paragraph{Privacy.}
-CellWatch exports include the submitter's contact details and device
-identifiers. Our conversion script drops these fields; the raw exports are not
-shared or committed to the repository. \todo{Confirm and add any other steps.}
+The CellWatch export we analyse contains no names, contact details or device
+identifiers. \todo{Confirm and add any other steps.}
 
 \subsection{Comparison with FCC Claims}
 \label{sec:scoring}
@@ -407,12 +404,12 @@ why claims were not met (speed, technology, or both).}
         multiple tests over a larger area, which our sample does not meet.
   \item \textbf{Sample size.} \todo{Number of sessions, sites and carriers;
         what this does and does not allow us to conclude.}
-  \item \textbf{GPS accuracy.} Reported accuracy of tens of metres is a
-        substantial fraction of a hexagon ($\approx$350\,m across), so a point
-        near an edge may be assigned to a neighboring hexagon.
-  \item \textbf{Technology label.} We take the highest generation of any visible
-        cell, which favors the carrier and may count an unused 5G neighbor as
-        5G service.
+  \item \textbf{Location.} The phones' GPS fixes at one stop disagreed by up to
+        1.8\,km (twice by 22\,km), so each session is placed at the median of the
+        phones' positions. A site near a hexagon edge ($\approx$350\,m across)
+        may still be assigned to a neighboring hexagon.
+  \item \textbf{Technology label.} 4G or 5G is the network type the phone
+        reported; we cannot verify it.
   \item \textbf{Timing.} The FCC data reflect coverage as of \todo{date}, while
         our measurements were taken in \todo{months}; networks change in between.
   \item \textbf{Ookla.} Tiles pool all carriers and are self-selected tests, so
@@ -450,8 +447,9 @@ comparison, demographic analysis.}
 
 \section{Measurement Data Dictionary}
 \label{app:dictionary}
-Columns of the CSV produced by \texttt{scripts/cellwatch\_json\_to\_csv.py}.
-One row per test; the three tests of one session share a \texttt{session\_id}.
+{\sloppy One row per session. These are the columns of
+\texttt{cellwatch\_measurements.csv} in the \texttt{measurements} folder,
+written by \texttt{clean\_measurements.py}.\par}
 
 \begin{table}[h]
   \centering
@@ -460,20 +458,15 @@ One row per test; the three tests of one session share a \texttt{session\_id}.
     \toprule
     Column & Description \\
     \midrule
-    \texttt{session\_id}, \texttt{test\_id} & CellWatch submission ID \\
-    \texttt{carrier} & Carrier name reported by the phone \\
-    \texttt{measurement\_type} & Submission category and Stationary/In-Vehicle \\
-    \texttt{uploaded\_local} & Time the submission reached the server (local time) \\
-    \texttt{test} & \texttt{latency}, \texttt{download} or \texttt{upload} \\
-    \texttt{value}, \texttt{unit} & Result in ms (latency) or Mbps (speed); blank if the test failed \\
-    \texttt{timestamp\_local} & Time of the test (local time) \\
-    \texttt{lat}, \texttt{lon}, \texttt{horizontal\_accuracy\_m} & First GPS fix during the test and its accuracy \\
-    \texttt{technology} & Highest generation reported by any visible cell (4G/5G) \\
-    \texttt{roaming} & Whether the phone was roaming \\
-    \texttt{jitter\_ms}, \texttt{packet\_loss\_pct} & Latency test only \\
-    \texttt{rsrp\_dbm}, \texttt{band} & Serving-cell signal strength and band(s) \\
-    \texttt{device\_model}, \texttt{os}, \texttt{app\_version} & Phone and app details \\
-    \texttt{success} & CellWatch success flag for the test \\
+    \texttt{site}, \texttt{visit} & Site number, and visit number (the three phones measured together at each visit) \\
+    \texttt{local\_time} & Time of the session (Albuquerque time) \\
+    \texttt{carrier} & AT\&T, T-Mobile or Verizon \\
+    \texttt{technology} & 4G or 5G, as reported by the phone \\
+    \texttt{download\_mbps}, \texttt{upload\_mbps} & Throughput, rounded down to 0.001\,Mbps; 0 means no data got through \\
+    \texttt{latency\_ms}, \texttt{jitter\_ms}, \texttt{packet\_loss\_pct} & Ping, jitter and packet loss \\
+    \texttt{lat}, \texttt{lon} & Visit location (median of the phones' GPS points); used in the analysis \\
+    \texttt{gps\_lat}, \texttt{gps\_lon}, \texttt{gps\_offset\_m} & This phone's own GPS point, and its distance from the visit location \\
+    \texttt{session\_id} & CellWatch session ID \\
     \bottomrule
   \end{tabularx}
 \end{table}
@@ -483,7 +476,7 @@ One row per test; the three tests of one session share a \texttt{session\_id}.
 % Run order (README.md has the details; settings are in scripts/config.py):
 %   scripts/download_data.py          download FCC, Ookla, Census and tower data
 %   scripts/analyze_coverage.py       what the FCC map claims; candidate sites
-%   scripts/cellwatch_json_to_csv.py  convert CellWatch exports into one CSV
+%   scripts/clean_measurements.py     clean the CellWatch exports into one table
 %   scripts/compare_measurements.py   score measurements against FCC claims
 %   scripts/make_maps.py              claimed vs. measured maps
 % Data are not in the repository; data/raw/MANIFEST.json records the URL, time,

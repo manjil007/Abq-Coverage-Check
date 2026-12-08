@@ -50,7 +50,5 @@ run_all.sh      runs the whole analysis
 scripts/        the pipeline (settings in config.py)
 measurements/   cleaned measurements: one row per session, and one per site
 results/        tables/ and figures/ (maps, site maps, pipeline figure)
-report/         final report (LaTeX)
-slides/         presentation material
 data/           downloaded data, about 1 GB (not committed)
 ```

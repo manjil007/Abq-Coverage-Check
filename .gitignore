@@ -44,3 +44,5 @@ report/*.out
 report/*.synctex.gz
 report/*.toc
 .DS_Store
+/report/
+/slides/
